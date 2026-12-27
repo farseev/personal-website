@@ -1,0 +1,59 @@
+title: Google's Gemini Agent Can Now Call Your Business
+dek: Google's free Gemini agent can phone local businesses for quotes and bookings. How the calls work, where they are available and how to get your business ready.
+news: Google launches a free Gemini agent that can call businesses, watch for deals and check out with Google Pay
+news_date: 2026-12-14
+published: 2026-12-29
+topic: Agents
+source: Meet the new Gemini agent, built to stay steps ahead | Google | 2026-12-14 | https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+source: About automated calls and texts from Google to your business | Google Business Profile Help (accessed) | 2026-12-23 | https://support.google.com/business/answer/7690269?hl=en
+source: Google turns Gemini into a free agent that shops, calls and nudges you | The Next Web | 2026-12-14 | https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses
+---
+Most advice about AI agents is about websites: clean data, clear prices, readable pages. Google's new agent adds an older channel to the list. It can pick up the phone and ask your staff for a quote.
+
+## What happened
+
+On 14 December Google launched [a new Gemini agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) that works in one continuous conversation inside the Gemini app. It connects to Google apps such as Gmail and Calendar, keeps working in the background and asks the user to approve important steps, such as sending a message or completing a purchase, by voice or with one tap. [The Next Web reports](https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses) that it is free and carries no ads for now, with a paid tier planned for heavy users.
+
+The agent starts in the US, Canada, Australia and South Korea, and Google expects more countries early next year. Two abilities matter most to businesses, and each has its own map:
+
+- **Calling businesses.** Gemini can phone a business to compare repair quotes, check stock or book an appointment, then summarise the answer in the chat. Google lists the US, Canada, Australia and New Zealand.
+- **Paying.** Gemini can watch for a deal and check out with Google Pay. For now this works only in the US.
+
+Google's [help page for businesses](https://support.google.com/business/answer/7690269?hl=en) adds the details that owners need. Calls made for customers are monitored and recorded for quality. In the US they are not available in Indiana, Louisiana, Minnesota, Montana and Nebraska. A business can opt out in the advanced settings of its Business Profile, or simply tell the caller to stop calling.
+
+## Why it matters
+
+An agent that calls three garages for the same repair turns a phone conversation into a comparison table. The customer will read three short summaries side by side. Your friendly receptionist, your reputation and your patience on the phone all shrink into one line: price, earliest slot, conditions.
+
+That favours businesses that can answer clearly. "It depends, bring it in" is an honest reply to a person and a useless one in a summary. "Between 80 and 120 dollars, inspection is free, first slot on Thursday" survives the trip.
+
+It also changes the cost of asking. A person rarely calls ten shops. An agent does not mind. Some businesses will receive more calls with less intent behind each one, and they will need a quick, polite way to handle them.
+
+If you are in Singapore or elsewhere in Southeast Asia, the agent and its calls have not reached you yet. South Korea is the only Asian market in the first group, and it already has its own [free public AI agents](/blog/korea-ai-for-all-free-agents/). Treat the next few months as preparation time.
+
+## What my research says
+
+I have written in Forbes about [the many uses of AI agents in marketing](https://www.forbes.com/councils/forbestechcouncil/2025/07/22/18-powerful-applications-of-ai-agents-in-marketing/). The pattern I keep coming back to is that agents fail less from a lack of intelligence than from a lack of context: the specific data and the specific procedure for the job. A phone call is a request for exactly that context. If your staff do not have the price range and the rules in front of them, the agent will go home with nothing.
+
+The other lesson comes from explainability. In [Against Opacity](https://doi.org/10.1145/3581783.3612817) (ACM Multimedia 2023) we paired a prediction with an explanation, because a score without a reason is hard to trust. A quote works the same way. When Gemini reports three prices, the business that also gave a reason for its price has given the customer something to choose with.
+
+## What businesses should do now
+
+- Decide your policy. Accept automated calls, limit them or opt out, and tell everyone who answers the phone.
+- Write a one-page call sheet: price ranges for the ten most common requests, what is included, the earliest slot and what you need to know before quoting.
+- Put the same facts online. If hours, services and price ranges are already on your site and Business Profile, some calls will not be needed.
+- Keep one version of the truth. If the website, the call sheet and the person on the phone disagree, the agent will report the disagreement for you.
+- Ask callers how they found you, and count the automated calls separately. You will want to know whether they become customers.
+
+Meta's [Muse](/blog/meta-muse-personal-ai-agent/) showed that customers can send an agent to your website. Gemini shows that they can also send one to your phone line. The preparation is the same: know your own facts, and make them easy to repeat.
+
+## FAQ
+
+? Can Google's Gemini agent call my business?
+Google says business calling is available in the US, Canada, Australia and New Zealand. In the US, its help page excludes Indiana, Louisiana, Minnesota, Montana and Nebraska.
+
+? How can a business opt out of automated calls from Google?
+In Business Profile settings, open Advanced settings and look for Google automated calls and text messages. You can also tell the caller to stop calling. Google says it may still call manually now and then to confirm business details.
+
+? Can the Gemini agent buy things without asking?
+No. Google says the user confirms steps such as completing a purchase by voice or with one tap. Checkout with Google Pay is available only in the US for now.

@@ -1,0 +1,56 @@
+title: Bots Send 60% of Web Page Requests. Who Reads Your Site?
+dek: Cloudflare says bots made about 60% of web page requests on its network in 2026. How to tell crawlers, agents and people apart, and what to fix on your site.
+news: Cloudflare's 2026 Year in Review finds that automated traffic grew 94% and bots sent about 60% of HTML requests
+news_date: 2026-12-16
+published: 2026-12-31
+topic: AI search
+source: Cloudflare Publishes Top Internet Trends for 2026 | Cloudflare (Business Wire) | 2026-12-16 | https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html
+source: Cloudflare Radar 2026: Bots Outnumber Humans | InfoQ | 2026-12-26 | https://infoq.com/news/2026/12/cloudflare-radar-2026/
+source: Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network | Unite.AI | 2026-12-16 | https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/
+---
+If your website had a front door with a counter on it, most of the clicks this year would have come from machines. That is the headline of Cloudflare's review of 2026. The more useful part is underneath: the machines come for different reasons, and each reason asks something different of your site.
+
+## What happened
+
+On 16 December [Cloudflare published its yearly review](https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html) of the traffic on its network. Bots sent about three in five requests for web pages. Automated traffic grew 94% over the year, while human activity grew 27%. In the words of Lai Yi Ohlsen, who heads Cloudflare Radar, "Humans didn't leave the party."
+
+[InfoQ's summary](https://infoq.com/news/2026/12/cloudflare-radar-2026/) breaks down the verified bots, meaning crawlers tied to a known operator. In November search crawlers made up about 19% of their requests, with Googlebot left out of that slice, and AI training crawlers about 18%. Real-time agents, which fetch a page because a person has just asked a question, were the smallest slice at 1%.
+
+A separate Cloudflare study, [described by Unite.AI](https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/), looked at waste. Over two weeks in November, 32% of crawler requests repeated work that had already been done.
+
+One caution applies to all of this. The figures describe Cloudflare's network, and the growth rates come from a set of sites with stable traffic. Your own mix may look quite different.
+
+## Why it matters
+
+Marketers tend to hear "bots" and think of fraud. Fraud exists, but these numbers are mostly about readers of another kind. A search crawler decides whether you can be found. A training crawler decides whether a future model has heard of you. A real-time agent, such as one fetching a page for [a personal assistant like Muse](/blog/meta-muse-personal-ai-agent/), is standing in for a customer at that moment.
+
+That last group is tiny, and I would watch it the most closely. A thousand visits from a training crawler may never touch a sale. One visit from an agent can be the whole research phase of a purchase. We have already seen from [Adobe's retail data](/blog/adobe-ai-traffic-retail-conversion-2026/) that people who arrive from AI answers convert well.
+
+There is a plain reporting problem too. If a dashboard counts requests rather than people, a year of bot growth looks like a year of success.
+
+## What my research says
+
+Knowing who is behind an account or a visit is an old question in my field. In [our EGOSE 2018 work](https://doi.org/10.1007/978-3-030-13283-5_9) we studied how to tell apart personal, organisational and celebrity accounts on social media. The motivation was that you cannot interpret behaviour correctly if you do not know what kind of actor produced it. Web traffic has now reached the same point. "Visits" is a mixture, and an average over a mixture describes nobody.
+
+It also supports something I argued on e27 about [dashboards that are green while nobody can say what worked](https://e27.co/every-dashboard-is-green-so-why-cant-anyone-say-what-worked-20261012/). Split the actors first, and only then ask what your content achieved.
+
+## What to do about each kind of visitor
+
+- **People.** Report them separately, using analytics that filter known bots. Make this the only number called "visitors" in a management report.
+- **Search crawlers.** Keep the sitemap current and the important pages quick and linked. Being crawled well is still the entry ticket to being found.
+- **Training crawlers.** Decide on purpose. Allowing them may help future models describe you. Blocking them protects content you sell. Write the decision down, with a reason and an owner.
+- **Real-time agents.** Put prices, availability, specifications and policies in plain text on the page. An agent that cannot find the answer will take it from someone else.
+- **Wasteful repeats.** Ask your developer about the Last-Modified date. [Unite.AI reports](https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/) that only 16% of pages sent to crawlers from the publisher's own server carried one. An accurate date tells a crawler that nothing has changed.
+
+You can do the first step this week. Ask whoever runs your site for one month of server or CDN logs, sorted into those five groups. For many teams it will be the first honest picture of their audience.
+
+## FAQ
+
+? What share of web traffic comes from bots in 2026?
+Cloudflare says bots sent about 60% of requests for web pages on its network in 2026. This counts requests rather than visitors, and it describes Cloudflare's network, not the whole internet.
+
+? What is the difference between an AI training crawler and an AI agent?
+A training crawler collects pages to build a model. A real-time agent fetches a page because someone has just asked a question. In November, training crawlers made about 18% of verified bot requests on Cloudflare's network and real-time agents about 1%.
+
+? Should I block AI crawlers from my website?
+It depends on what your content is for. If you want AI assistants to know and describe your brand, blocking can work against you. If you sell the content itself, blocking may make sense. Decide for each type of crawler, not for all bots at once.

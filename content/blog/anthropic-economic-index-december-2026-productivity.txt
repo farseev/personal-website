@@ -1,0 +1,56 @@
+title: AI Productivity Is Up 20% in Exposed Industries. Now What?
+dek: Anthropic's December Economic Index finds faster productivity growth in AI-exposed US industries and no visible job losses. How marketing teams should read it.
+news: Anthropic publishes its December 2026 Economic Index report on productivity, jobs and pay
+news_date: 2026-12-15
+published: 2027-01-01
+topic: Work and skills
+source: Anthropic Economic Index report: Undercurrents | Anthropic | 2026-12-15 | https://www.anthropic.com/research/economic-index-december-2026-report
+---
+The first working week of a new year is when teams promise to "use AI more". Anthropic's latest Economic Index is a good text to read before making that promise. It has encouraging numbers, and it is unusually open about how little they prove.
+
+## What happened
+
+On 15 December Anthropic published [Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report), the new edition of its Economic Index, which focuses on the US labour market. Labour productivity in the industries most exposed to AI is up more than 20% since late 2022, compared with 3% in less exposed industries. The authors turn that into a cautious estimate: since 2025, AI may have added 0.3 to 1 percentage point a year to US productivity growth.
+
+The feared effect on jobs is not visible in the totals. The gap in unemployment between exposed and other workers has stayed steady, and hourly pay has moved almost in step for both groups. A quarter of US firms now report using AI for work, up from 17% a year earlier.
+
+The report also asks workers. Among Claude users in exposed jobs, the share who say AI raises their productivity "a lot" or "enormously" went from 73% in April to 84% in October. On average, workers said AI could do 44% of their tasks entirely on its own, up from 36%.
+
+## How far to trust it
+
+The caveats are in the report, and they matter. The authors write that AI is likely not the only cause of the faster growth. They chose 2025 as the starting point partly after looking at the data, and earlier starting points show a smaller change. The survey covers people who use Claude on personal plans, so it describes enthusiasts better than it describes the average office. Anthropic also sells the product it is measuring. I would use the direction of the findings and leave the decimals alone.
+
+## Why it matters for marketing
+
+One small number caught my attention. Among sales workers, [34% of work conversations with Claude](https://www.anthropic.com/research/economic-index-december-2026-report) are about computing tasks, and only 6% are about sales itself. People are using AI to do things next to their job: a script, a spreadsheet, a small tool. I would expect a similar pattern in many marketing teams, although the report does not measure it.
+
+That has two sides. It is good news for a marketer who has waited three months for a developer. It also means that the core of the job, such as deciding what to say, to whom and why, may be changing much less than the usage statistics suggest.
+
+I have written before about [Anthropic's three scenarios for the economy](/blog/anthropic-economic-scenarios-knowledge-work/), and the gap between what AI can do and what is actually done with it, which I see mostly as [a people problem](/blog/claude-frontier-academy-ai-deployment-gap/). This report is a first look at that gap in real data. It is closing in some industries, and slowly.
+
+## What my research says
+
+A productivity figure tells you that more was produced per hour. It does not tell you whether the output was any good. In advertising that difference is everything, because ten times more average creative is mostly ten times more noise. Our SIGIR 2026 paper on [countering content homogenization](https://doi.org/10.1145/3805712.3808371) deals with this problem: when everyone uses the same assistants, the writing starts to look the same.
+
+So I would pair every productivity measure with a quality measure. In [MindFuse](https://doi.org/10.1145/3746027.3758167) (ACM Multimedia 2025) we combined creative scoring with language models, so that the system produces ideas and also gives a reason to prefer one of them. The marketer still makes the choice. Speed without that second step only moves the queue from production to approval.
+
+## Five resolutions for a marketing team
+
+- Pick three tasks, not thirty. Choose work that is frequent, takes real time and has a clear standard for "good".
+- Measure before you start. Note the hours and the error rate for two weeks, so that in March you have a comparison and not a feeling.
+- Track quality next to speed. For each task, decide who checks the output and against what.
+- Say what the saved time is for. If nobody decides, it will fill up with more versions of the same thing.
+- Let people build small tools, and keep a list of them. Someone should know what exists, what data it touches and who looks after it.
+
+The authors say the overall effect on jobs and pay is still unclear, and I think that is the honest answer. What happens in your team this year depends more on those five decisions than on any national average.
+
+## FAQ
+
+? What did Anthropic's December 2026 Economic Index find?
+Labour productivity in the US industries most exposed to AI has risen more than 20% since late 2022, compared with 3% in less exposed industries. The report found no visible widening of the unemployment gap between exposed and other workers.
+
+? Has AI caused unemployment to rise?
+Not visibly, according to this report. The difference in unemployment between AI-exposed and other workers has remained steady. The authors say the overall effect on employment and pay is still unclear.
+
+? How reliable are the figures?
+They are useful but limited. The authors say AI is likely not the only cause of faster productivity growth, and the survey covers Claude users on personal plans. Anthropic also makes the product being studied.
