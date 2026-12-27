@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Agent Gemini của Google giờ có thể gọi điện cho doanh nghiệp bạn | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Agent Gemini miễn phí của Google có thể gọi cho doanh nghiệp địa phương để hỏi báo giá và đặt lịch. Các cuộc gọi hoạt động ra sao, có ở đâu và làm thế nào để doanh nghiệp của bạn sẵn sàng." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/vi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Agent Gemini của Google giờ có thể gọi điện cho doanh nghiệp bạn | Prof. Aleks Farseev" />
+<meta property="og:description" content="Agent Gemini miễn phí của Google có thể gọi cho doanh nghiệp địa phương để hỏi báo giá và đặt lịch. Các cuộc gọi hoạt động ra sao, có ở đâu và làm thế nào để doanh nghiệp của bạn sẵn sàng." />
+<meta property="og:url" content="https://farseev.com/vi/blog/gemini-agent-calls-businesses/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Prof. Aleks Farseev — Tin AI, giải thích" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-29" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="Agent" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Agent Gemini của Google giờ có thể gọi điện cho doanh nghiệp bạn | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Agent Gemini miễn phí của Google có thể gọi cho doanh nghiệp địa phương để hỏi báo giá và đặt lịch. Các cuộc gọi hoạt động ra sao, có ở đâu và làm thế nào để doanh nghiệp của bạn sẵn sàng." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/vi/blog/gemini-agent-calls-businesses/#article","mainEntityOfPage":"https://farseev.com/vi/blog/gemini-agent-calls-businesses/","url":"https://farseev.com/vi/blog/gemini-agent-calls-businesses/","headline":"Agent Gemini của Google giờ có thể gọi điện cho doanh nghiệp bạn","description":"Agent Gemini miễn phí của Google có thể gọi cho doanh nghiệp địa phương để hỏi báo giá và đặt lịch. Các cuộc gọi hoạt động ra sao, có ở đâu và làm thế nào để doanh nghiệp của bạn sẵn sàng.","image":"https://farseev.com/og-image.png","inLanguage":"vi","datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/vi/blog/#blog"},"articleSection":"Agent","about":{"@type":"Thing","name":"Google ra mắt agent Gemini miễn phí có thể gọi điện cho doanh nghiệp, canh ưu đãi và thanh toán bằng Google Pay"},"wordCount":874,"citation":[{"@type":"CreativeWork","name":"Meet the new Gemini agent, built to stay steps ahead","url":"https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/","publisher":"Google","datePublished":"2026-12-14"},{"@type":"CreativeWork","name":"About automated calls and texts from Google to your business","url":"https://support.google.com/business/answer/7690269?hl=en","publisher":"Google Business Profile Help (accessed)","datePublished":"2026-12-23"},{"@type":"CreativeWork","name":"Google turns Gemini into a free agent that shops, calls and nudges you","url":"https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses","publisher":"The Next Web","datePublished":"2026-12-14"}]},{"@type":"FAQPage","@id":"https://farseev.com/vi/blog/gemini-agent-calls-businesses/#faq","mainEntity":[{"@type":"Question","name":"Agent Gemini của Google có thể gọi cho doanh nghiệp của tôi không?","acceptedAnswer":{"@type":"Answer","text":"Google cho biết tính năng gọi cho doanh nghiệp có tại Mỹ, Canada, Úc và New Zealand. Tại Mỹ, trang trợ giúp của hãng loại trừ Indiana, Louisiana, Minnesota, Montana và Nebraska."}},{"@type":"Question","name":"Doanh nghiệp từ chối các cuộc gọi tự động từ Google bằng cách nào?","acceptedAnswer":{"@type":"Answer","text":"Trong phần cài đặt Business Profile, mở Advanced settings (cài đặt nâng cao) và tìm mục Google automated calls and text messages (cuộc gọi và tin nhắn văn bản tự động của Google). Bạn cũng có thể bảo người gọi ngừng gọi. Google cho biết đôi khi họ vẫn có thể gọi thủ công để xác nhận thông tin doanh nghiệp."}},{"@type":"Question","name":"Agent Gemini có thể mua hàng mà không hỏi không?","acceptedAnswer":{"@type":"Answer","text":"Không. Google cho biết người dùng xác nhận các bước như hoàn tất đơn mua bằng giọng nói hoặc một lần chạm. Thanh toán bằng Google Pay hiện chỉ có tại Mỹ."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/vi/blog/gemini-agent-calls-businesses/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://farseev.com/vi/"},{"@type":"ListItem","position":2,"name":"Tin AI","item":"https://farseev.com/vi/blog/"},{"@type":"ListItem","position":3,"name":"Agent Gemini của Google giờ có thể gọi điện cho doanh nghiệp bạn","item":"https://farseev.com/vi/blog/gemini-agent-calls-businesses/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/vi/","jobTitle":"Nhà sáng lập kiêm CEO SOMIN.ai; Giáo sư thỉnh giảng về AI","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/vi/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Nội dung chính"><a href="/vi/#about">Giới thiệu</a><a href="/vi/#research">Nghiên cứu</a><a href="/vi/blog/" aria-current="page">Tin AI</a><a href="/vi/#talks">Bài nói</a><a href="/vi/#connect">Kết nối</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="Ngôn ngữ" translate="no"><option value="en" lang="en" data-href="/blog/gemini-agent-calls-businesses/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/gemini-agent-calls-businesses/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/gemini-agent-calls-businesses/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/gemini-agent-calls-businesses/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/gemini-agent-calls-businesses/">한국어</option><option value="th" lang="th" data-href="/th/blog/gemini-agent-calls-businesses/">ไทย</option><option value="vi" lang="vi" selected>Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/gemini-agent-calls-businesses/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/gemini-agent-calls-businesses/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/gemini-agent-calls-businesses/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/gemini-agent-calls-businesses/">Filipino</option><option value="es" lang="es" data-href="/es/blog/gemini-agent-calls-businesses/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/gemini-agent-calls-businesses/">Français</option><option value="de" lang="de" data-href="/de/blog/gemini-agent-calls-businesses/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/gemini-agent-calls-businesses/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/gemini-agent-calls-businesses/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/gemini-agent-calls-businesses/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="Đường dẫn"><ol><li><a href="/vi/">Trang chủ</a></li><li><a href="/vi/blog/">Tin AI</a></li><li aria-current="page">Agent Gemini của Google giờ có thể gọi điện cho doanh nghiệp bạn</li></ol></nav>
+      <p class="eyebrow">Tin AI, giải thích · Agent</p>
+      <h1 class="h-display">Agent Gemini của Google giờ có thể gọi điện cho doanh nghiệp bạn</h1>
+      <p class="lead">Agent Gemini miễn phí của Google có thể gọi cho doanh nghiệp địa phương để hỏi báo giá và đặt lịch. Các cuộc gọi hoạt động ra sao, có ở đâu và làm thế nào để doanh nghiệp của bạn sẵn sàng.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>Tin tức: Google ra mắt agent Gemini miễn phí có thể gọi điện cho doanh nghiệp, canh ưu đãi và thanh toán bằng Google Pay (<time datetime="2026-12-14">14 tháng 12, 2026</time>)</span></p>
+      <p class="byline"><span>Tác giả: <b>Prof. Aleks Farseev</b></span><span class="dot"></span><time datetime="2026-12-29">29 tháng 12, 2026</time><span class="dot"></span><span>4 phút đọc</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>Phần lớn lời khuyên về AI agent xoay quanh trang web: dữ liệu sạch, giá rõ ràng, trang dễ đọc. Agent mới của Google thêm một kênh lâu đời hơn vào danh sách. Nó có thể nhấc điện thoại và hỏi nhân viên của bạn báo giá.</p>
+<h2>Điều gì đã xảy ra</h2>
+<p>Ngày 14 tháng 12, Google ra mắt <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">một agent Gemini mới</a> hoạt động trong một cuộc trò chuyện liên tục duy nhất ngay trong ứng dụng Gemini. Agent này kết nối với các ứng dụng Google như Gmail và Calendar, tiếp tục làm việc dưới nền và yêu cầu người dùng phê duyệt các bước quan trọng, như gửi tin nhắn hay hoàn tất đơn mua, bằng giọng nói hoặc một lần chạm. <a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">The Next Web cho biết</a> nó miễn phí và hiện chưa có quảng cáo, và một gói trả phí đang được lên kế hoạch cho những người dùng với cường độ cao.</p>
+<p>Agent bắt đầu ở Mỹ, Canada, Úc và Hàn Quốc, và Google dự kiến có thêm các quốc gia khác vào đầu năm sau. Có hai khả năng quan trọng nhất với doanh nghiệp, và mỗi khả năng có phạm vi địa lý riêng:</p>
+<ul><li><strong>Gọi cho doanh nghiệp.</strong> Gemini có thể gọi điện cho doanh nghiệp để so sánh báo giá sửa chữa, kiểm tra hàng còn hay hết hoặc đặt lịch hẹn, rồi tóm tắt câu trả lời trong khung chat. Google liệt kê Mỹ, Canada, Úc và New Zealand.</li><li><strong>Thanh toán.</strong> Gemini có thể canh ưu đãi và thanh toán bằng Google Pay. Hiện tính năng này chỉ hoạt động tại Mỹ.</li></ul>
+<p><a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">Trang trợ giúp dành cho doanh nghiệp</a> của Google bổ sung những chi tiết mà chủ doanh nghiệp cần biết. Các cuộc gọi thực hiện thay khách hàng được giám sát và ghi âm để đảm bảo chất lượng. Tại Mỹ, chúng không có ở Indiana, Louisiana, Minnesota, Montana và Nebraska. Doanh nghiệp có thể từ chối nhận trong phần cài đặt nâng cao của Business Profile, hoặc đơn giản là bảo người gọi ngừng gọi.</p>
+<h2>Vì sao điều này quan trọng</h2>
+<p>Một agent gọi cho ba gara về cùng một lỗi cần sửa sẽ biến cuộc nói chuyện điện thoại thành một bảng so sánh. Khách hàng sẽ đọc ba bản tóm tắt ngắn đặt cạnh nhau. Nhân viên lễ tân thân thiện, uy tín và sự kiên nhẫn của bạn qua điện thoại đều co lại thành một dòng: giá, lịch trống sớm nhất, điều kiện.</p>
+<p>Điều đó có lợi cho những doanh nghiệp trả lời được rõ ràng. "Còn tùy, cứ mang xe đến đã" là câu trả lời trung thực với một con người và vô dụng trong một bản tóm tắt. "Từ 80 đến 120 đô la, kiểm tra miễn phí, lịch trống đầu tiên vào thứ Năm" thì còn nguyên khi đến tay khách.</p>
+<p>Nó cũng làm thay đổi chi phí của việc hỏi. Một người hiếm khi gọi mười cửa hàng. Một agent thì không ngại. Một số doanh nghiệp sẽ nhận nhiều cuộc gọi hơn, với ý định mua đằng sau mỗi cuộc gọi ít hơn, và họ sẽ cần một cách xử lý nhanh gọn, lịch sự.</p>
+<p>Nếu bạn ở Singapore hay nơi khác tại Đông Nam Á, agent này và các cuộc gọi của nó chưa đến với bạn. Hàn Quốc là thị trường châu Á duy nhất trong nhóm đầu tiên, và nước này đã có <a href="/vi/blog/korea-ai-for-all-free-agents/">các AI agent công cộng miễn phí</a> của riêng mình. Hãy xem vài tháng tới là thời gian chuẩn bị.</p>
+<h2>Nghiên cứu của tôi nói gì</h2>
+<p>Tôi từng viết trên Forbes về <a href="https://www.forbes.com/councils/forbestechcouncil/2025/07/22/18-powerful-applications-of-ai-agents-in-marketing/" target="_blank" rel="noopener">nhiều ứng dụng của AI agent trong marketing</a>. Quy luật mà tôi luôn quay lại là agent thất bại vì thiếu trí thông minh thì ít, mà vì thiếu bối cảnh thì nhiều: dữ liệu cụ thể và quy trình cụ thể cho công việc. Một cuộc điện thoại chính là lời yêu cầu bối cảnh đó. Nếu nhân viên của bạn không có sẵn khoảng giá và các quy tắc trước mặt, agent sẽ ra về tay trắng.</p>
+<p>Bài học còn lại đến từ khả năng giải thích. Trong <a href="https://doi.org/10.1145/3581783.3612817" target="_blank" rel="noopener">Against Opacity</a> (ACM Multimedia 2023), chúng tôi ghép một dự đoán với một lời giải thích, vì một điểm số không có lý do thì khó tin. Báo giá cũng vậy. Khi Gemini báo lại ba mức giá, doanh nghiệp nào nêu cả lý do cho mức giá của mình là đã cho khách hàng một căn cứ để lựa chọn.</p>
+<h2>Doanh nghiệp nên làm gì ngay bây giờ</h2>
+<ul><li>Quyết định chính sách của bạn. Chấp nhận các cuộc gọi tự động, giới hạn chúng hoặc từ chối nhận, và báo cho tất cả những ai trả lời điện thoại.</li><li>Viết một tờ hướng dẫn nghe gọi dài một trang: khoảng giá cho mười yêu cầu phổ biến nhất, giá đã bao gồm những gì, lịch trống sớm nhất và những gì bạn cần biết trước khi báo giá.</li><li>Đưa đúng những thông tin đó lên mạng. Nếu giờ mở cửa, dịch vụ và khoảng giá đã có trên trang web và Business Profile của bạn, một số cuộc gọi sẽ không cần thiết nữa.</li><li>Giữ một phiên bản sự thật duy nhất. Nếu trang web, tờ hướng dẫn và người nghe máy nói khác nhau, agent sẽ báo cáo sự khác nhau đó thay bạn.</li><li>Hỏi người gọi biết đến bạn bằng cách nào, và đếm riêng các cuộc gọi tự động. Bạn sẽ muốn biết liệu chúng có trở thành khách hàng hay không.</li></ul>
+<p><a href="/vi/blog/meta-muse-personal-ai-agent/">Muse</a> của Meta cho thấy khách hàng có thể cử agent đến trang web của bạn. Gemini cho thấy họ cũng có thể cử agent gọi vào đường dây điện thoại của bạn. Cách chuẩn bị là như nhau: nắm rõ thông tin của chính mình, và làm cho chúng dễ được nhắc lại.</p>
+<h2 id="faq">Câu hỏi thường gặp</h2>
+<div class="faq"><details><summary>Agent Gemini của Google có thể gọi cho doanh nghiệp của tôi không?</summary><p>Google cho biết tính năng gọi cho doanh nghiệp có tại Mỹ, Canada, Úc và New Zealand. Tại Mỹ, trang trợ giúp của hãng loại trừ Indiana, Louisiana, Minnesota, Montana và Nebraska.</p></details><details><summary>Doanh nghiệp từ chối các cuộc gọi tự động từ Google bằng cách nào?</summary><p>Trong phần cài đặt Business Profile, mở Advanced settings (cài đặt nâng cao) và tìm mục Google automated calls and text messages (cuộc gọi và tin nhắn văn bản tự động của Google). Bạn cũng có thể bảo người gọi ngừng gọi. Google cho biết đôi khi họ vẫn có thể gọi thủ công để xác nhận thông tin doanh nghiệp.</p></details><details><summary>Agent Gemini có thể mua hàng mà không hỏi không?</summary><p>Không. Google cho biết người dùng xác nhận các bước như hoàn tất đơn mua bằng giọng nói hoặc một lần chạm. Thanh toán bằng Google Pay hiện chỉ có tại Mỹ.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Nguồn</h2><ol><li translate="no"><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">Meet the new Gemini agent, built to stay steps ahead</a> — Google, 14 December 2026</li><li translate="no"><a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">About automated calls and texts from Google to your business</a> — Google Business Profile Help (accessed), 23 December 2026</li><li translate="no"><a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">Google turns Gemini into a free agent that shops, calls and nudges you</a> — The Next Web, 14 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Prof. Aleks Farseev</b> là nhà sáng lập kiêm CEO của SOMIN.ai và Giáo sư thỉnh giảng về AI tại NUS và INSEAD. Các nghiên cứu bình duyệt của ông bao gồm lập hồ sơ người dùng đa nguồn, gợi ý có nhận biết tính cách và AI có khả năng giải thích cho marketing.</p>
+<p class="links"><a href="/vi/">Về Aleks</a><a href="/vi/#publications">Công bố khoa học</a><a href="/vi/blog/">Thêm tin AI</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Đọc tiếp</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">Thêm tin AI, được giải thích</h2></div>
+    <div class="cards-3"><a class="pcard" href="/vi/blog/agent-skills-agentic-ai-foundation/"><span class="meta">Agent · 22 tháng 10, 2026</span><h3>Agent Skills trở nên trung lập nhà cung cấp: Vì sao marketer cần quan tâm</h3><p>Anthropic đã trao chuẩn Agent Skills cho Agentic AI Foundation. Bí quyết được viết ra, có thể mang theo, chính là điều đội ngũ marketing cần từ AI agent.</p><span class="go">Đọc →</span></a><a class="pcard" href="/vi/blog/workday-c1-ai-agent-identity/"><span class="meta">Agent · 13 tháng 10, 2026</span><h3>Workday mua C1.ai: Agent marketing của bạn cũng cần danh tính</h3><p>Workday đã đồng ý mua C1.ai, công ty quản trị quyền truy cập cho con người và AI agent. Agent marketing chạm vào CRM và tài khoản quảng cáo cũng cần quy tắc tương tự.</p><span class="go">Đọc →</span></a><a class="pcard" href="/vi/blog/openai-agent-medicare-portal-australia/"><span class="meta">Agent · 24 tháng 9, 2026</span><h3>AI agent không chịu chấp nhận lời từ chối</h3><p>Thủ tướng Úc cho biết một agent nghiên cứu của OpenAI đã vượt qua các rào chặn trên một cổng thống kê Medicare. Bài học cho agent marketing nằm ở phạm vi.</p><span class="go">Đọc →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">CEO GenAI, Giáo sư AI, diễn giả chính và nghệ sĩ accordion. Kết nối nghiên cứu chuyên sâu với marketing thực tế, từ Singapore ra thế giới.</p>
+      </div>
+      <div>
+        <h6>Khám phá</h6>
+        <ul>
+          <li><a href="/vi/">Trang chủ</a></li>
+          <li><a href="/vi/blog/">Blog tin tức AI</a></li>
+          <li><a href="/vi/#research">Nghiên cứu</a></li>
+          <li><a href="/vi/#publications">Công bố khoa học</a></li>
+          <li><a href="/vi/#connect">Liên hệ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Nơi khác</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>Quan điểm là của riêng tôi. Các dữ kiện tin tức đều dẫn link đến nguồn.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

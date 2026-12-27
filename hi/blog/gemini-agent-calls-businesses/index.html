@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Google का Gemini एजेंट अब आपके व्यवसाय को कॉल कर सकता है | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Google का मुफ़्त Gemini एजेंट क़ीमत पूछने और बुकिंग के लिए स्थानीय व्यवसायों को फ़ोन कर सकता है। ये कॉल कैसे काम करती हैं, कहाँ उपलब्ध हैं और अपने व्यवसाय को कैसे तैयार करें।" />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/hi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Google का Gemini एजेंट अब आपके व्यवसाय को कॉल कर सकता है | Prof. Aleks Farseev" />
+<meta property="og:description" content="Google का मुफ़्त Gemini एजेंट क़ीमत पूछने और बुकिंग के लिए स्थानीय व्यवसायों को फ़ोन कर सकता है। ये कॉल कैसे काम करती हैं, कहाँ उपलब्ध हैं और अपने व्यवसाय को कैसे तैयार करें।" />
+<meta property="og:url" content="https://farseev.com/hi/blog/gemini-agent-calls-businesses/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="प्रो. Aleks Farseev — एआई समाचार की व्याख्या" />
+<meta property="og:locale" content="hi_IN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-29" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="एजेंट" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Google का Gemini एजेंट अब आपके व्यवसाय को कॉल कर सकता है | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Google का मुफ़्त Gemini एजेंट क़ीमत पूछने और बुकिंग के लिए स्थानीय व्यवसायों को फ़ोन कर सकता है। ये कॉल कैसे काम करती हैं, कहाँ उपलब्ध हैं और अपने व्यवसाय को कैसे तैयार करें।" />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/hi/blog/gemini-agent-calls-businesses/#article","mainEntityOfPage":"https://farseev.com/hi/blog/gemini-agent-calls-businesses/","url":"https://farseev.com/hi/blog/gemini-agent-calls-businesses/","headline":"Google का Gemini एजेंट अब आपके व्यवसाय को कॉल कर सकता है","description":"Google का मुफ़्त Gemini एजेंट क़ीमत पूछने और बुकिंग के लिए स्थानीय व्यवसायों को फ़ोन कर सकता है। ये कॉल कैसे काम करती हैं, कहाँ उपलब्ध हैं और अपने व्यवसाय को कैसे तैयार करें।","image":"https://farseev.com/og-image.png","inLanguage":"hi","datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/hi/blog/#blog"},"articleSection":"एजेंट","about":{"@type":"Thing","name":"Google ने एक मुफ़्त Gemini एजेंट लॉन्च किया जो व्यवसायों को कॉल कर सकता है, डील पर नज़र रख सकता है और Google Pay से चेकआउट कर सकता है"},"wordCount":874,"citation":[{"@type":"CreativeWork","name":"Meet the new Gemini agent, built to stay steps ahead","url":"https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/","publisher":"Google","datePublished":"2026-12-14"},{"@type":"CreativeWork","name":"About automated calls and texts from Google to your business","url":"https://support.google.com/business/answer/7690269?hl=en","publisher":"Google Business Profile Help (accessed)","datePublished":"2026-12-23"},{"@type":"CreativeWork","name":"Google turns Gemini into a free agent that shops, calls and nudges you","url":"https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses","publisher":"The Next Web","datePublished":"2026-12-14"}]},{"@type":"FAQPage","@id":"https://farseev.com/hi/blog/gemini-agent-calls-businesses/#faq","mainEntity":[{"@type":"Question","name":"क्या Google का Gemini एजेंट मेरे व्यवसाय को कॉल कर सकता है?","acceptedAnswer":{"@type":"Answer","text":"Google के अनुसार, व्यवसायों को कॉल करने की सुविधा अमेरिका, कनाडा, ऑस्ट्रेलिया और न्यूज़ीलैंड में उपलब्ध है। अमेरिका में उसका सहायता पेज इंडियाना, लुइज़ियाना, मिनेसोटा, मोंटाना और नेब्रास्का को इससे बाहर रखता है।"}},{"@type":"Question","name":"कोई व्यवसाय Google की स्वचालित कॉल से कैसे बाहर निकल सकता है?","acceptedAnswer":{"@type":"Answer","text":"Business Profile की सेटिंग में उन्नत सेटिंग खोलें और Google की स्वचालित कॉल और टेक्स्ट संदेशों वाला विकल्प देखें। आप कॉल करने वाले से यह भी कह सकते हैं कि वह कॉल करना बंद कर दे। Google का कहना है कि व्यवसाय के विवरण की पुष्टि के लिए वह इसके बाद भी कभी-कभार मैन्युअल रूप से कॉल कर सकता है।"}},{"@type":"Question","name":"क्या Gemini एजेंट बिना पूछे चीज़ें ख़रीद सकता है?","acceptedAnswer":{"@type":"Answer","text":"नहीं। Google का कहना है कि ख़रीदारी पूरी करने जैसे चरणों की पुष्टि उपयोगकर्ता बोलकर या एक टैप से करता है। Google Pay से चेकआउट फ़िलहाल केवल अमेरिका में उपलब्ध है।"}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/hi/blog/gemini-agent-calls-businesses/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"होम","item":"https://farseev.com/hi/"},{"@type":"ListItem","position":2,"name":"एआई समाचार","item":"https://farseev.com/hi/blog/"},{"@type":"ListItem","position":3,"name":"Google का Gemini एजेंट अब आपके व्यवसाय को कॉल कर सकता है","item":"https://farseev.com/hi/blog/gemini-agent-calls-businesses/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/hi/","jobTitle":"SOMIN.ai के संस्थापक और सीईओ; एआई में अतिथि प्रोफेसर","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/hi/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="मुख्य"><a href="/hi/#about">परिचय</a><a href="/hi/#research">अनुसंधान</a><a href="/hi/blog/" aria-current="page">एआई समाचार</a><a href="/hi/#talks">वार्ता</a><a href="/hi/#connect">संपर्क</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="भाषा" translate="no"><option value="en" lang="en" data-href="/blog/gemini-agent-calls-businesses/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/gemini-agent-calls-businesses/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/gemini-agent-calls-businesses/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/gemini-agent-calls-businesses/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/gemini-agent-calls-businesses/">한국어</option><option value="th" lang="th" data-href="/th/blog/gemini-agent-calls-businesses/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/gemini-agent-calls-businesses/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/gemini-agent-calls-businesses/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/gemini-agent-calls-businesses/">Bahasa Melayu</option><option value="hi" lang="hi" selected>हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/gemini-agent-calls-businesses/">Filipino</option><option value="es" lang="es" data-href="/es/blog/gemini-agent-calls-businesses/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/gemini-agent-calls-businesses/">Français</option><option value="de" lang="de" data-href="/de/blog/gemini-agent-calls-businesses/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/gemini-agent-calls-businesses/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/gemini-agent-calls-businesses/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/gemini-agent-calls-businesses/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="मेन्यू" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="ब्रेडक्रंब"><ol><li><a href="/hi/">होम</a></li><li><a href="/hi/blog/">एआई समाचार</a></li><li aria-current="page">Google का Gemini एजेंट अब आपके व्यवसाय को कॉल कर सकता है</li></ol></nav>
+      <p class="eyebrow">एआई समाचार की व्याख्या · एजेंट</p>
+      <h1 class="h-display">Google का Gemini एजेंट अब आपके व्यवसाय को कॉल कर सकता है</h1>
+      <p class="lead">Google का मुफ़्त Gemini एजेंट क़ीमत पूछने और बुकिंग के लिए स्थानीय व्यवसायों को फ़ोन कर सकता है। ये कॉल कैसे काम करती हैं, कहाँ उपलब्ध हैं और अपने व्यवसाय को कैसे तैयार करें।</p>
+      <p class="newsline"><span class="loc-dot"></span><span>समाचार: Google ने एक मुफ़्त Gemini एजेंट लॉन्च किया जो व्यवसायों को कॉल कर सकता है, डील पर नज़र रख सकता है और Google Pay से चेकआउट कर सकता है (<time datetime="2026-12-14">14 दिसंबर 2026</time>)</span></p>
+      <p class="byline"><span>लेखक: <b>प्रो. Aleks Farseev</b></span><span class="dot"></span><time datetime="2026-12-29">29 दिसंबर 2026</time><span class="dot"></span><span>4 मिनट में पढ़ें</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>एआई एजेंटों पर ज़्यादातर सलाह वेबसाइटों के बारे में होती है: साफ़ डेटा, स्पष्ट क़ीमतें, पढ़ने योग्य पेज। Google का नया एजेंट इस सूची में एक पुराना चैनल जोड़ता है। वह फ़ोन उठाकर आपके कर्मचारियों से क़ीमत पूछ सकता है।</p>
+<h2>क्या हुआ</h2>
+<p>14 दिसंबर को Google ने <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">एक नया Gemini एजेंट</a> लॉन्च किया जो Gemini ऐप के भीतर एक ही निरंतर बातचीत में काम करता है। यह Gmail और Calendar जैसे Google ऐप्स से जुड़ता है, बैकग्राउंड में काम करता रहता है और संदेश भेजने या ख़रीदारी पूरी करने जैसे महत्वपूर्ण चरणों के लिए उपयोगकर्ता से बोलकर या एक टैप से मंज़ूरी माँगता है। <a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">The Next Web की रिपोर्ट है</a> कि यह मुफ़्त है और फ़िलहाल इसमें कोई विज्ञापन नहीं है, जबकि ज़्यादा उपयोग करने वालों के लिए एक सशुल्क टियर की योजना है।</p>
+<p>एजेंट की शुरुआत अमेरिका, कनाडा, ऑस्ट्रेलिया और दक्षिण कोरिया में हो रही है, और Google को अगले साल की शुरुआत में और देशों के जुड़ने की उम्मीद है। व्यवसायों के लिए दो क्षमताएँ सबसे ज़्यादा मायने रखती हैं, और दोनों का नक़्शा अलग है:</p>
+<ul><li><strong>व्यवसायों को कॉल करना।</strong> Gemini मरम्मत की क़ीमतों की तुलना करने, स्टॉक जाँचने या अपॉइंटमेंट बुक करने के लिए किसी व्यवसाय को फ़ोन कर सकता है, फिर चैट में जवाब का सारांश दे सकता है। Google ने अमेरिका, कनाडा, ऑस्ट्रेलिया और न्यूज़ीलैंड के नाम दिए हैं।</li><li><strong>भुगतान करना।</strong> Gemini किसी डील पर नज़र रख सकता है और Google Pay से चेकआउट कर सकता है। फ़िलहाल यह केवल अमेरिका में काम करता है।</li></ul>
+<p>Google का <a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">व्यवसायों के लिए सहायता पेज</a> वे ब्योरे देता है जो मालिकों को चाहिए। ग्राहकों की ओर से की गई कॉल की गुणवत्ता के लिए निगरानी और रिकॉर्डिंग की जाती है। अमेरिका में ये इंडियाना, लुइज़ियाना, मिनेसोटा, मोंटाना और नेब्रास्का में उपलब्ध नहीं हैं। कोई व्यवसाय अपने Business Profile की उन्नत सेटिंग में जाकर इससे बाहर निकल सकता है, या कॉल करने वाले से सीधे कह सकता है कि वह कॉल करना बंद कर दे।</p>
+<h2>यह क्यों मायने रखता है</h2>
+<p>जो एजेंट एक ही मरम्मत के लिए तीन गैराज को कॉल करता है, वह फ़ोन की बातचीत को तुलना तालिका में बदल देता है। ग्राहक तीन छोटे सारांश साथ-साथ पढ़ेगा। आपका मिलनसार रिसेप्शनिस्ट, आपकी साख और फ़ोन पर आपका धैर्य, सब सिमटकर एक पंक्ति रह जाते हैं: क़ीमत, सबसे जल्दी मिलने वाला समय, शर्तें।</p>
+<p>इससे उन व्यवसायों को फ़ायदा होता है जो साफ़ जवाब दे सकते हैं। "देखना पड़ेगा, ले आइए" किसी इंसान के लिए ईमानदार जवाब है और सारांश में बेकार। "80 से 120 डॉलर के बीच, जाँच मुफ़्त, पहला समय गुरुवार को" यह सफ़र सही-सलामत पूरा कर लेता है।</p>
+<p>इससे पूछने की लागत भी बदल जाती है। कोई इंसान शायद ही कभी दस दुकानों को कॉल करता है। एजेंट को इससे फ़र्क नहीं पड़ता। कुछ व्यवसायों को ज़्यादा कॉल मिलेंगी, जिनमें से हर एक के पीछे ख़रीदने का इरादा कम होगा, और उन्हें सँभालने के लिए एक तेज़ और शिष्ट तरीक़े की ज़रूरत होगी।</p>
+<p>यदि आप सिंगापुर में या दक्षिण-पूर्व एशिया में कहीं और हैं, तो एजेंट और उसकी कॉल अभी आप तक नहीं पहुँची हैं। पहले समूह में दक्षिण कोरिया अकेला एशियाई बाज़ार है, और उसके पास पहले से अपने <a href="/hi/blog/korea-ai-for-all-free-agents/">मुफ़्त सार्वजनिक एआई एजेंट</a> हैं। अगले कुछ महीनों को तैयारी का समय मानें।</p>
+<h2>मेरा शोध क्या कहता है</h2>
+<p>मैंने Forbes में <a href="https://www.forbes.com/councils/forbestechcouncil/2025/07/22/18-powerful-applications-of-ai-agents-in-marketing/" target="_blank" rel="noopener">मार्केटिंग में एआई एजेंटों के कई उपयोगों</a> पर लिखा है। जिस पैटर्न पर मैं बार-बार लौटता हूँ, वह यह है कि एजेंट बुद्धिमत्ता की कमी से कम और संदर्भ की कमी से ज़्यादा विफल होते हैं: उस काम का विशिष्ट डेटा और विशिष्ट प्रक्रिया। फ़ोन कॉल ठीक इसी संदर्भ का अनुरोध है। यदि आपके कर्मचारियों के सामने क़ीमतों का दायरा और नियम नहीं हैं, तो एजेंट ख़ाली हाथ लौटेगा।</p>
+<p>दूसरा सबक़ व्याख्या-योग्यता से आता है। <a href="https://doi.org/10.1145/3581783.3612817" target="_blank" rel="noopener">Against Opacity</a> (ACM Multimedia 2023) में हमने पूर्वानुमान के साथ व्याख्या जोड़ी, क्योंकि बिना कारण के स्कोर पर भरोसा करना कठिन है। बताई गई क़ीमत भी इसी तरह काम करती है। जब Gemini तीन क़ीमतें बताता है, तो जिस व्यवसाय ने अपनी क़ीमत का कारण भी दिया, उसने ग्राहक को चुनने का एक आधार दे दिया है।</p>
+<h2>व्यवसायों को अभी क्या करना चाहिए</h2>
+<ul><li>अपनी नीति तय करें। स्वचालित कॉल स्वीकार करें, सीमित करें या उनसे बाहर निकलें, और फ़ोन उठाने वाले हर व्यक्ति को बता दें।</li><li>एक पेज की कॉल शीट लिखें: दस सबसे आम अनुरोधों के लिए क़ीमतों का दायरा, उसमें क्या शामिल है, सबसे जल्दी मिलने वाला समय और क़ीमत बताने से पहले आपको क्या जानना ज़रूरी है।</li><li>यही तथ्य ऑनलाइन भी रखें। यदि समय, सेवाएँ और क़ीमतों का दायरा पहले से आपकी साइट और Business Profile पर हैं, तो कुछ कॉल की ज़रूरत ही नहीं पड़ेगी।</li><li>सच का एक ही संस्करण रखें। यदि वेबसाइट, कॉल शीट और फ़ोन पर मौजूद व्यक्ति की बातें मेल नहीं खातीं, तो एजेंट इस बेमेल की रिपोर्ट आपकी ओर से कर देगा।</li><li>कॉल करने वालों से पूछें कि उन्हें आपका पता कैसे चला, और स्वचालित कॉल को अलग गिनें। आप जानना चाहेंगे कि वे ग्राहक बनते हैं या नहीं।</li></ul>
+<p>Meta के <a href="/hi/blog/meta-muse-personal-ai-agent/">Muse</a> ने दिखाया कि ग्राहक आपकी वेबसाइट पर एजेंट भेज सकते हैं। Gemini दिखाता है कि वे आपकी फ़ोन लाइन पर भी एक एजेंट भेज सकते हैं। तैयारी वही है: अपने तथ्य जानें, और उन्हें दोहराना आसान बनाएँ।</p>
+<h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
+<div class="faq"><details><summary>क्या Google का Gemini एजेंट मेरे व्यवसाय को कॉल कर सकता है?</summary><p>Google के अनुसार, व्यवसायों को कॉल करने की सुविधा अमेरिका, कनाडा, ऑस्ट्रेलिया और न्यूज़ीलैंड में उपलब्ध है। अमेरिका में उसका सहायता पेज इंडियाना, लुइज़ियाना, मिनेसोटा, मोंटाना और नेब्रास्का को इससे बाहर रखता है।</p></details><details><summary>कोई व्यवसाय Google की स्वचालित कॉल से कैसे बाहर निकल सकता है?</summary><p>Business Profile की सेटिंग में उन्नत सेटिंग खोलें और Google की स्वचालित कॉल और टेक्स्ट संदेशों वाला विकल्प देखें। आप कॉल करने वाले से यह भी कह सकते हैं कि वह कॉल करना बंद कर दे। Google का कहना है कि व्यवसाय के विवरण की पुष्टि के लिए वह इसके बाद भी कभी-कभार मैन्युअल रूप से कॉल कर सकता है।</p></details><details><summary>क्या Gemini एजेंट बिना पूछे चीज़ें ख़रीद सकता है?</summary><p>नहीं। Google का कहना है कि ख़रीदारी पूरी करने जैसे चरणों की पुष्टि उपयोगकर्ता बोलकर या एक टैप से करता है। Google Pay से चेकआउट फ़िलहाल केवल अमेरिका में उपलब्ध है।</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">स्रोत</h2><ol><li translate="no"><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">Meet the new Gemini agent, built to stay steps ahead</a> — Google, 14 December 2026</li><li translate="no"><a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">About automated calls and texts from Google to your business</a> — Google Business Profile Help (accessed), 23 December 2026</li><li translate="no"><a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">Google turns Gemini into a free agent that shops, calls and nudges you</a> — The Next Web, 14 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>प्रो. Aleks Farseev</b> SOMIN.ai के संस्थापक और सीईओ तथा NUS और INSEAD में एआई के अतिथि प्रोफेसर हैं। उनका सहकर्मी-समीक्षित शोध मल्टी-सोर्स यूज़र प्रोफाइलिंग, व्यक्तित्व-सजग अनुशंसा और मार्केटिंग के लिए व्याख्या-योग्य एआई पर केंद्रित है।</p>
+<p class="links"><a href="/hi/">Aleks के बारे में</a><a href="/hi/#publications">प्रकाशन</a><a href="/hi/blog/">और एआई समाचार</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">पढ़ना जारी रखें</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">और एआई समाचार, व्याख्या के साथ</h2></div>
+    <div class="cards-3"><a class="pcard" href="/hi/blog/agent-skills-agentic-ai-foundation/"><span class="meta">एजेंट · 22 अक्टूबर 2026</span><h3>Agent Skills वेंडर-न्यूट्रल हुआ: मार्केटर्स को क्यों परवाह करनी चाहिए</h3><p>Anthropic ने Agent Skills मानक Agentic AI Foundation को दान कर दिया। पोर्टेबल, लिखित जानकारी ठीक वही है जिसकी मार्केटिंग टीमों को एआई एजेंटों से ज़रूरत है।</p><span class="go">पढ़ें →</span></a><a class="pcard" href="/hi/blog/workday-c1-ai-agent-identity/"><span class="meta">एजेंट · 13 अक्टूबर 2026</span><h3>Workday ने C1.ai खरीदा: आपके मार्केटिंग एजेंटों को भी पहचान चाहिए</h3><p>Workday ने C1.ai को खरीदने पर सहमति दी, जो लोगों और एआई एजेंटों की पहुँच को नियंत्रित करता है। CRM और विज्ञापन खातों को छूने वाले मार्केटिंग एजेंटों पर भी यही नियम लागू होने चाहिए।</p><span class="go">पढ़ें →</span></a><a class="pcard" href="/hi/blog/openai-agent-medicare-portal-australia/"><span class="meta">एजेंट · 24 सितंबर 2026</span><h3>वह एआई एजेंट जिसने 'ना' नहीं मानी</h3><p>ऑस्ट्रेलिया के प्रधानमंत्री ने कहा कि OpenAI के एक रिसर्च एजेंट ने Medicare आँकड़ों के एक पोर्टल पर लगी रोक को दरकिनार कर दिया। मार्केटिंग एजेंटों के लिए सबक दायरे के बारे में है।</p><span class="go">पढ़ें →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">जेनएआई सीईओ, एआई प्रोफेसर, कीनोट वक्ता और अकॉर्डियन वादक। सिंगापुर से दुनिया तक, गहन शोध और वास्तविक मार्केटिंग को जोड़ते हुए।</p>
+      </div>
+      <div>
+        <h6>अन्वेषण</h6>
+        <ul>
+          <li><a href="/hi/">होम</a></li>
+          <li><a href="/hi/blog/">एआई समाचार ब्लॉग</a></li>
+          <li><a href="/hi/#research">अनुसंधान</a></li>
+          <li><a href="/hi/#publications">प्रकाशन</a></li>
+          <li><a href="/hi/#connect">संपर्क</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>अन्य जगहों पर</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>विचार मेरे अपने हैं। समाचार तथ्यों के साथ उनके स्रोतों के लिंक दिए गए हैं।</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

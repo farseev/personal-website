@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muse Interests: Meta превращает диалоги с ИИ в рекламные сигналы | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Агент Muse от Meta теперь может передавать сводку ваших интересов в Facebook и Instagram. Реклама на её основе появится не раньше 31 марта. Что подготовить рекламодателям." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/meta-muse-interests-chat-ad-signals/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Muse Interests: Meta превращает диалоги с ИИ в рекламные сигналы | Prof. Aleks Farseev" />
+<meta property="og:description" content="Агент Muse от Meta теперь может передавать сводку ваших интересов в Facebook и Instagram. Реклама на её основе появится не раньше 31 марта. Что подготовить рекламодателям." />
+<meta property="og:url" content="https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Проф. Алекс Фарсеев — новости ИИ с объяснениями" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="article:published_time" content="2026-12-28" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="Реклама и маркетинговый ИИ" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Muse Interests: Meta превращает диалоги с ИИ в рекламные сигналы | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Агент Muse от Meta теперь может передавать сводку ваших интересов в Facebook и Instagram. Реклама на её основе появится не раньше 31 марта. Что подготовить рекламодателям." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/#article","mainEntityOfPage":"https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/","url":"https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/","headline":"Muse Interests: Meta превращает диалоги с ИИ в рекламные сигналы","description":"Агент Muse от Meta теперь может передавать сводку ваших интересов в Facebook и Instagram. Реклама на её основе появится не раньше 31 марта. Что подготовить рекламодателям.","image":"https://farseev.com/og-image.png","inLanguage":"ru","datePublished":"2026-12-28","dateModified":"2026-12-28","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/ru/blog/#blog"},"articleSection":"Реклама и маркетинговый ИИ","about":{"@type":"Thing","name":"Meta представляет коннектор Muse Interests, который передаёт сводку диалогов с Muse другим её приложениям"},"wordCount":853,"citation":[{"@type":"CreativeWork","name":"Introducing the Muse Interests Connector","url":"https://muse.ai/blog/muse-interests-connector","publisher":"Meta (Muse)","datePublished":"2026-12-18"},{"@type":"CreativeWork","name":"Meta's AI ambitions circle back to advertising","url":"https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy","publisher":"Axios","datePublished":"2026-12-18"},{"@type":"CreativeWork","name":"Muse chat summaries head to Instagram, with ads no earlier than March 31","url":"https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/","publisher":"PPC Land","datePublished":"2026-12-20"}]},{"@type":"FAQPage","@id":"https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/#faq","mainEntity":[{"@type":"Question","name":"Что такое коннектор Muse Interests?","acceptedAnswer":{"@type":"Answer","text":"Это необязательная функция агента Muse от Meta, анонсированная 18 декабря 2026 года. Она передаёт сводку интересов и покупательских предпочтений пользователя, составленную по диалогам с Muse, другим приложениям Meta, таким как Facebook и Instagram."}},{"@type":"Question","name":"Когда диалоги с Muse начнут влиять на рекламу, которую видят люди?","acceptedAnswer":{"@type":"Answer","text":"Meta говорит, что не будет использовать Interests для персонализации рекламы до 31 марта. Сам коннектор начали развёртывать в первые дни после 18 декабря 2026 года."}},{"@type":"Question","name":"Могут ли пользователи запретить Muse делиться их интересами?","acceptedAnswer":{"@type":"Answer","text":"Да. Пользователи могут отредактировать сводку, задать правила или отключить коннектор. Axios сообщает, что отключение прекращает передачу новых данных, но Meta может продолжать использовать уже собранную информацию."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://farseev.com/ru/"},{"@type":"ListItem","position":2,"name":"Новости ИИ","item":"https://farseev.com/ru/blog/"},{"@type":"ListItem","position":3,"name":"Muse Interests: Meta превращает диалоги с ИИ в рекламные сигналы","item":"https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/ru/","jobTitle":"Основатель и CEO SOMIN.ai; приглашённый профессор ИИ","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/ru/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Основное"><a href="/ru/#about">О себе</a><a href="/ru/#research">Исследования</a><a href="/ru/blog/" aria-current="page">Новости ИИ</a><a href="/ru/#talks">Доклады</a><a href="/ru/#connect">Контакты</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="Язык" translate="no"><option value="en" lang="en" data-href="/blog/meta-muse-interests-chat-ad-signals/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/meta-muse-interests-chat-ad-signals/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/meta-muse-interests-chat-ad-signals/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/meta-muse-interests-chat-ad-signals/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/meta-muse-interests-chat-ad-signals/">한국어</option><option value="th" lang="th" data-href="/th/blog/meta-muse-interests-chat-ad-signals/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/meta-muse-interests-chat-ad-signals/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/meta-muse-interests-chat-ad-signals/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/meta-muse-interests-chat-ad-signals/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/meta-muse-interests-chat-ad-signals/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/meta-muse-interests-chat-ad-signals/">Filipino</option><option value="es" lang="es" data-href="/es/blog/meta-muse-interests-chat-ad-signals/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/meta-muse-interests-chat-ad-signals/">Français</option><option value="de" lang="de" data-href="/de/blog/meta-muse-interests-chat-ad-signals/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/meta-muse-interests-chat-ad-signals/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/meta-muse-interests-chat-ad-signals/">العربية</option><option value="ru" lang="ru" selected>Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="Навигационная цепочка"><ol><li><a href="/ru/">Главная</a></li><li><a href="/ru/blog/">Новости ИИ</a></li><li aria-current="page">Muse Interests: Meta превращает диалоги с ИИ в рекламные сигналы</li></ol></nav>
+      <p class="eyebrow">Новости ИИ с объяснениями · Реклама и маркетинговый ИИ</p>
+      <h1 class="h-display">Muse Interests: Meta превращает диалоги с ИИ в рекламные сигналы</h1>
+      <p class="lead">Агент Muse от Meta теперь может передавать сводку ваших интересов в Facebook и Instagram. Реклама на её основе появится не раньше 31 марта. Что подготовить рекламодателям.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>Новость: Meta представляет коннектор Muse Interests, который передаёт сводку диалогов с Muse другим её приложениям (<time datetime="2026-12-18">18 декабря 2026</time>)</span></p>
+      <p class="byline"><span>Автор: <b>проф. Алекс Фарсеев</b></span><span class="dot"></span><time datetime="2026-12-28">28 декабря 2026</time><span class="dot"></span><span>4 мин чтения</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>Персональному агенту люди рассказывают то, чего никогда не набрали бы в строке поиска. 18 декабря Meta сообщила, что сводка этих разговоров может передаваться от её агента Muse в Facebook и Instagram. Персонализированная реклама на её основе начнётся не раньше 31 марта. У рекламодателей есть около трёх месяцев, чтобы подумать, что это значит.</p>
+<h2>Что произошло</h2>
+<p>Meta представила <a href="https://muse.ai/blog/muse-interests-connector" target="_blank" rel="noopener">коннектор Muse Interests</a> — необязательную функцию, которая позволяет Muse передавать интересы и покупательские предпочтения пользователя другим приложениям Meta. По словам Meta, Muse составляет сводку из того, что сказал пользователь, и передаёт только её, а не весь разговор. Пример компании — походы: спросите о них Muse, и вам может попадаться больше Reels о маршрутах или рекламы походного снаряжения.</p>
+<p>Коннектор включён по умолчанию для новых пользователей Muse, у которых уже есть другие профили в Meta Account. <a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy" target="_blank" rel="noopener">Axios сообщает</a>, что существующие пользователи должны включить его сами. Любой может прочитать сводку в настройках, отредактировать её, задать правила о том, чем можно делиться, или отключить коннектор. Meta говорит, что особо личная информация исключена, хотя <a href="https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/" target="_blank" rel="noopener">PPC Land отмечает</a>, что в публикации эти категории не перечислены.</p>
+<p>Две детали из материала Axios заслуживают внимания. Vishal Shah, директор Meta по ИИ-продуктам, сказал, что отключение функции прекращает передачу новых данных, но Meta может продолжать использовать уже собранное. Кроме того, сводка может опираться на разговоры, которые велись до включения коннектора.</p>
+<h2>Почему это важно</h2>
+<p>Лайк или просмотр видео — это намёк. Фраза вроде «мне нужны ботинки для мокрой тропы в апреле» — прямо высказанная потребность, со сроком и ограничением. Если сводки сохранят хотя бы часть таких подробностей, это будет более сильный сигнал, чем большинство того, о чём рекламные платформы догадываются сегодня.</p>
+<p>К тому же этот сигнал рождается в отношениях другого рода. Когда я писал о <a href="/ru/blog/meta-muse-personal-ai-agent/">запуске Muse</a>, я говорил, что агент, действующий за пользователя, должен быть ему верен. Shah сказал Axios, что Muse останется доверенным лицом пользователя, обязанным действовать в его интересах, и что коммерческие интересы не должны направлять его рекомендации. Сам по себе Interests этого обещания не нарушает, потому что реклама появляется в другом месте. Но это значит, что у агента теперь есть второй читатель.</p>
+<p>Для рекламодателей есть и практическое ограничение. В анонсе не упоминается никакой возможности видеть эти сводки, таргетироваться на них напрямую или получать по ним отчёты. Я ожидаю, что сигнал будет работать внутри <a href="/ru/blog/meta-advertising-week-2026-ai-ad-tools/">автоматизированных рекламных инструментов Meta</a>, где вы почувствуете его в результатах, но не сможете на него указать.</p>
+<h2>Что говорят мои исследования</h2>
+<p>Это история о профилировании пользователей, а с профилирования и начались мои исследования. В <a href="https://doi.org/10.1145/2671188.2749381" target="_blank" rel="noopener">Harvesting Multiple Sources for User Profile Learning</a> (ICMR 2015) мы показали, что сочетание источников даёт более богатую картину человека, чем любой один источник. В <a href="https://doi.org/10.1609/aaai.v34i10.7258" target="_blank" rel="noopener">I Know Where You Are Coming From</a> (AAAI 2020) мы обнаружили, что точность модели зависит от того, на каком источнике она учится. Разговор с агентом — новый источник, и нет оснований считать, что он ведёт себя как прежние.</p>
+<p>Та же сила поднимает вопрос о согласии. Этику и приватность автоматизированного профилирования и рекламного таргетинга я разбирал в <a href="https://doi.org/10.1145/3539597.3575791" target="_blank" rel="noopener">статье на WSDM 2023</a>, а в Forbes выступал за <a href="https://www.forbes.com/councils/forbestechcouncil/2024/05/20/redemptive-marketing-the-path-to-resolving-transparency-and-performance-dilemmas-in-digital-advertising/" target="_blank" rel="noopener">искупительный маркетинг</a>, где прозрачность и эффективность поддерживают друг друга. Сводка интересов, которую можно прочитать и отредактировать, — хорошее решение. Настройка по умолчанию, которую многие так и не заметят, — решение послабее.</p>
+<h2>Что рекламодателям сделать до 31 марта</h2>
+<ul><li>Зафиксируйте исходный уровень сейчас. Сохраните результаты января и февраля по кампаниям, чтобы сравнить их с апрелем и следующими месяцами.</li><li>Пишите креативы под высказанные потребности. Выпишите целиком фразы, которыми клиенты просят о помощи, и сделайте хотя бы по одному объявлению, отвечающему на каждую.</li><li>Избегайте пугающе осведомлённой рекламы. Не пишите тексты, которые намекают, будто вы знаете, что человек рассказал своему ассистенту. Доверия это отнимет больше, чем принесёт.</li><li>Подготовьте честный ответ. Клиенты будут спрашивать, почему увидели вашу рекламу. Ваша команда должна уметь сказать, что знаете вы, а что решает платформа.</li><li>Задайте своему представителю в Meta два вопроса: будет ли по Interests отдельная отчётность и сможет ли рекламодатель исключить этот сигнал?</li></ul>
+<p>Разговор становится лучшим источником сведений для рекламного инвентаря. Выиграют те бренды, с которыми люди не прочь познакомиться.</p>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq"><details><summary>Что такое коннектор Muse Interests?</summary><p>Это необязательная функция агента Muse от Meta, анонсированная 18 декабря 2026 года. Она передаёт сводку интересов и покупательских предпочтений пользователя, составленную по диалогам с Muse, другим приложениям Meta, таким как Facebook и Instagram.</p></details><details><summary>Когда диалоги с Muse начнут влиять на рекламу, которую видят люди?</summary><p>Meta говорит, что не будет использовать Interests для персонализации рекламы до 31 марта. Сам коннектор начали развёртывать в первые дни после 18 декабря 2026 года.</p></details><details><summary>Могут ли пользователи запретить Muse делиться их интересами?</summary><p>Да. Пользователи могут отредактировать сводку, задать правила или отключить коннектор. Axios сообщает, что отключение прекращает передачу новых данных, но Meta может продолжать использовать уже собранную информацию.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Источники</h2><ol><li translate="no"><a href="https://muse.ai/blog/muse-interests-connector" target="_blank" rel="noopener">Introducing the Muse Interests Connector</a> — Meta (Muse), 18 December 2026</li><li translate="no"><a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy" target="_blank" rel="noopener">Meta's AI ambitions circle back to advertising</a> — Axios, 18 December 2026</li><li translate="no"><a href="https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/" target="_blank" rel="noopener">Muse chat summaries head to Instagram, with ads no earlier than March 31</a> — PPC Land, 20 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Проф. Алекс Фарсеев</b> — основатель и CEO SOMIN.ai, приглашённый профессор ИИ в NUS и INSEAD. Его рецензируемые исследования посвящены профилированию пользователей по нескольким источникам, рекомендациям с учётом личности и объяснимому ИИ для маркетинга.</p>
+<p class="links"><a href="/ru/">Об Алексе</a><a href="/ru/#publications">Публикации</a><a href="/ru/blog/">Другие новости ИИ</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Читайте также</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">Другие новости ИИ с объяснениями</h2></div>
+    <div class="cards-3"><a class="pcard" href="/ru/blog/wpp-q3-2026-agentic-agency/"><span class="meta">Реклама и маркетинговый ИИ · 29 октября 2026</span><h3>WPP в III квартале 2026: агентская модель под давлением ИИ</h3><p>Сопоставимая чистая выручка WPP снизилась, а CEO указал на спрос на ИИ-услуги через WPP Open. Что это говорит об агентствах.</p><span class="go">Читать →</span></a><a class="pcard" href="/ru/blog/meta-q3-2026-ai-ads-creators-apac/"><span class="meta">Реклама и маркетинговый ИИ · 21 октября 2026</span><h3>Meta в III квартале 2026: ИИ поднимает цены на рекламу, авторы становятся каналом</h3><p>Meta в III квартале 2026: рекламная выручка +26%, цена за объявление +14%, партнёрская реклама превысила годовой темп $15 млрд, и совсем другой АТР. Что это значит.</p><span class="go">Читать →</span></a><a class="pcard" href="/ru/blog/meta-advertising-week-2026-ai-ad-tools/"><span class="meta">Реклама и маркетинговый ИИ · 6 октября 2026</span><h3>Новые ИИ-инструменты рекламы Meta: автоматизации всё ещё нужны объяснения</h3><p>На Advertising Week New York Meta расширила ИИ-видео, рекламного ассистента, аудитории на простом языке и запустила Ads MCP server. Что маркетологам стоит оставить за собой.</p><span class="go">Читать →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">CEO в сфере генеративного ИИ, профессор ИИ, спикер и аккордеонист. Соединяет глубокие исследования и реальный маркетинг — от Сингапура до всего мира.</p>
+      </div>
+      <div>
+        <h6>Разделы</h6>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/blog/">Блог новостей ИИ</a></li>
+          <li><a href="/ru/#research">Исследования</a></li>
+          <li><a href="/ru/#publications">Публикации</a></li>
+          <li><a href="/ru/#connect">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>В сети</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Алекс Фарсеев · <span translate="no">法信夫</span></span>
+      <span>Мнения — мои собственные. Факты из новостей снабжены ссылками на источники.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

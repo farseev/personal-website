@@ -1,4 +1,4 @@
-title: AI Productivity Is Up 20% in Exposed Industries. Now What?
+title: Productivity Is Up 20% in AI-Exposed Industries. Now What?
 dek: Anthropic's December Economic Index finds faster productivity growth in AI-exposed US industries and no visible job losses. How marketing teams should read it.
 news: Anthropic publishes its December 2026 Economic Index report on productivity, jobs and pay
 news_date: 2026-12-15

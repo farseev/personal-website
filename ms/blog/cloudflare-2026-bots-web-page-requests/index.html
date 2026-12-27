@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bot Menghantar 60% Permintaan Halaman Web. Siapa Membaca Laman Anda? | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Cloudflare berkata bot membuat kira-kira 60% permintaan halaman web di rangkaiannya pada 2026. Cara membezakan perangkak, ejen dan manusia, serta apa yang perlu dibaiki di laman anda." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Bot Menghantar 60% Permintaan Halaman Web. Siapa Membaca Laman Anda? | Prof. Aleks Farseev" />
+<meta property="og:description" content="Cloudflare berkata bot membuat kira-kira 60% permintaan halaman web di rangkaiannya pada 2026. Cara membezakan perangkak, ejen dan manusia, serta apa yang perlu dibaiki di laman anda." />
+<meta property="og:url" content="https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Prof. Aleks Farseev — berita AI, dijelaskan" />
+<meta property="og:locale" content="ms_MY" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-31" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="Carian AI" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Bot Menghantar 60% Permintaan Halaman Web. Siapa Membaca Laman Anda? | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Cloudflare berkata bot membuat kira-kira 60% permintaan halaman web di rangkaiannya pada 2026. Cara membezakan perangkak, ejen dan manusia, serta apa yang perlu dibaiki di laman anda." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/#article","mainEntityOfPage":"https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/","url":"https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/","headline":"Bot Menghantar 60% Permintaan Halaman Web. Siapa Membaca Laman Anda?","description":"Cloudflare berkata bot membuat kira-kira 60% permintaan halaman web di rangkaiannya pada 2026. Cara membezakan perangkak, ejen dan manusia, serta apa yang perlu dibaiki di laman anda.","image":"https://farseev.com/og-image.png","inLanguage":"ms","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/ms/blog/#blog"},"articleSection":"Carian AI","about":{"@type":"Thing","name":"Year in Review 2026 daripada Cloudflare mendapati trafik automatik meningkat 94% dan bot menghantar kira-kira 60% permintaan HTML"},"wordCount":822,"citation":[{"@type":"CreativeWork","name":"Cloudflare Publishes Top Internet Trends for 2026","url":"https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html","publisher":"Cloudflare (Business Wire)","datePublished":"2026-12-16"},{"@type":"CreativeWork","name":"Cloudflare Radar 2026: Bots Outnumber Humans","url":"https://infoq.com/news/2026/12/cloudflare-radar-2026/","publisher":"InfoQ","datePublished":"2026-12-26"},{"@type":"CreativeWork","name":"Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network","url":"https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/","publisher":"Unite.AI","datePublished":"2026-12-16"}]},{"@type":"FAQPage","@id":"https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/#faq","mainEntity":[{"@type":"Question","name":"Berapakah bahagian trafik web yang datang daripada bot pada 2026?","acceptedAnswer":{"@type":"Answer","text":"Cloudflare berkata bot menghantar kira-kira 60% permintaan halaman web di rangkaiannya pada 2026. Angka ini mengira permintaan dan bukannya pelawat, dan ia menggambarkan rangkaian Cloudflare, bukan seluruh internet."}},{"@type":"Question","name":"Apakah perbezaan antara perangkak latihan AI dengan ejen AI?","acceptedAnswer":{"@type":"Answer","text":"Perangkak latihan mengumpulkan halaman untuk membina model. Ejen masa nyata mengambil halaman kerana seseorang baru sahaja bertanya soalan. Pada November, perangkak latihan membuat kira-kira 18% daripada permintaan bot yang disahkan di rangkaian Cloudflare dan ejen masa nyata kira-kira 1%."}},{"@type":"Question","name":"Patutkah saya menyekat perangkak AI daripada laman web saya?","acceptedAnswer":{"@type":"Answer","text":"Ia bergantung pada tujuan kandungan anda. Jika anda mahu pembantu AI mengenali dan menggambarkan jenama anda, sekatan boleh merugikan anda. Jika anda menjual kandungan itu sendiri, sekatan mungkin wajar. Buat keputusan bagi setiap jenis perangkak, bukan bagi semua bot sekali gus."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Utama","item":"https://farseev.com/ms/"},{"@type":"ListItem","position":2,"name":"Berita AI","item":"https://farseev.com/ms/blog/"},{"@type":"ListItem","position":3,"name":"Bot Menghantar 60% Permintaan Halaman Web. Siapa Membaca Laman Anda?","item":"https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/ms/","jobTitle":"Pengasas & CEO SOMIN.ai; Profesor Jemputan dalam AI","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/ms/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Utama"><a href="/ms/#about">Tentang</a><a href="/ms/#research">Penyelidikan</a><a href="/ms/blog/" aria-current="page">Berita AI</a><a href="/ms/#talks">Ceramah</a><a href="/ms/#connect">Hubungi</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="Bahasa" translate="no"><option value="en" lang="en" data-href="/blog/cloudflare-2026-bots-web-page-requests/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/cloudflare-2026-bots-web-page-requests/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/cloudflare-2026-bots-web-page-requests/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/cloudflare-2026-bots-web-page-requests/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/cloudflare-2026-bots-web-page-requests/">한국어</option><option value="th" lang="th" data-href="/th/blog/cloudflare-2026-bots-web-page-requests/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/cloudflare-2026-bots-web-page-requests/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Indonesia</option><option value="ms" lang="ms" selected>Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/cloudflare-2026-bots-web-page-requests/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/cloudflare-2026-bots-web-page-requests/">Filipino</option><option value="es" lang="es" data-href="/es/blog/cloudflare-2026-bots-web-page-requests/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/cloudflare-2026-bots-web-page-requests/">Français</option><option value="de" lang="de" data-href="/de/blog/cloudflare-2026-bots-web-page-requests/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/cloudflare-2026-bots-web-page-requests/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/cloudflare-2026-bots-web-page-requests/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/cloudflare-2026-bots-web-page-requests/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="Serbuk roti"><ol><li><a href="/ms/">Utama</a></li><li><a href="/ms/blog/">Berita AI</a></li><li aria-current="page">Bot Menghantar 60% Permintaan Halaman Web. Siapa Membaca Laman Anda?</li></ol></nav>
+      <p class="eyebrow">Berita AI, dijelaskan · Carian AI</p>
+      <h1 class="h-display">Bot Menghantar 60% Permintaan Halaman Web. Siapa Membaca Laman Anda?</h1>
+      <p class="lead">Cloudflare berkata bot membuat kira-kira 60% permintaan halaman web di rangkaiannya pada 2026. Cara membezakan perangkak, ejen dan manusia, serta apa yang perlu dibaiki di laman anda.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>Berita: Year in Review 2026 daripada Cloudflare mendapati trafik automatik meningkat 94% dan bot menghantar kira-kira 60% permintaan HTML (<time datetime="2026-12-16">16 Disember 2026</time>)</span></p>
+      <p class="byline"><span>Oleh <b>Prof. Aleks Farseev</b></span><span class="dot"></span><time datetime="2026-12-31">31 Disember 2026</time><span class="dot"></span><span>Bacaan 4 min</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>Jika laman web anda mempunyai pintu depan yang dipasang alat pembilang, kebanyakan bunyi kliknya tahun ini datang daripada mesin. Itulah tajuk utama ulasan Cloudflare tentang 2026. Bahagian yang lebih berguna ada di bawahnya: mesin datang atas sebab yang berbeza, dan setiap sebab menuntut sesuatu yang berbeza daripada laman anda.</p>
+<h2>Apa yang berlaku</h2>
+<p>Pada 16 Disember <a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare menerbitkan ulasan tahunannya</a> tentang trafik di rangkaiannya. Bot menghantar kira-kira tiga daripada lima permintaan halaman web. Trafik automatik meningkat 94% sepanjang tahun, manakala aktiviti manusia meningkat 27%. Menurut kata-kata Lai Yi Ohlsen, yang mengetuai Cloudflare Radar, "Manusia tidak meninggalkan majlis."</p>
+<p><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">Ringkasan InfoQ</a> memecahkan bot yang disahkan, iaitu perangkak yang dikaitkan dengan pengendali yang diketahui. Pada November, perangkak carian membentuk kira-kira 19% daripada permintaan kumpulan ini, dengan Googlebot tidak dimasukkan dalam bahagian itu, dan perangkak latihan AI kira-kira 18%. Ejen masa nyata, yang mengambil halaman kerana seseorang baru sahaja bertanya soalan, ialah bahagian terkecil pada 1%.</p>
+<p>Satu kajian Cloudflare yang berasingan, <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">yang dihuraikan oleh Unite.AI</a>, meneliti pembaziran. Dalam tempoh dua minggu pada November, 32% permintaan perangkak mengulangi kerja yang sudah pun dilakukan.</p>
+<p>Satu peringatan terpakai kepada semua ini. Angka-angka itu menggambarkan rangkaian Cloudflare, dan kadar pertumbuhannya datang daripada satu set laman dengan trafik yang stabil. Campuran trafik anda sendiri mungkin kelihatan jauh berbeza.</p>
+<h2>Mengapa ia penting</h2>
+<p>Pemasar cenderung mendengar perkataan "bot" lalu teringat akan penipuan. Penipuan memang wujud, tetapi angka ini kebanyakannya tentang pembaca jenis lain. Perangkak carian menentukan sama ada anda boleh ditemui. Perangkak latihan menentukan sama ada model masa depan pernah mendengar tentang anda. Ejen masa nyata, seperti yang mengambil halaman untuk <a href="/ms/blog/meta-muse-personal-ai-agent/">pembantu peribadi seperti Muse</a>, sedang mewakili seorang pelanggan pada saat itu.</p>
+<p>Kumpulan terakhir itu sangat kecil, dan itulah yang akan saya perhatikan paling rapi. Seribu lawatan daripada perangkak latihan mungkin tidak pernah menyentuh satu jualan pun. Satu lawatan daripada ejen boleh menjadi keseluruhan fasa penyelidikan sesuatu pembelian. Kita sudah melihat daripada <a href="/ms/blog/adobe-ai-traffic-retail-conversion-2026/">data runcit Adobe</a> bahawa orang yang datang daripada jawapan AI mempunyai kadar penukaran yang baik.</p>
+<p>Terdapat juga masalah pelaporan yang mudah. Jika papan pemuka mengira permintaan dan bukannya orang, setahun pertumbuhan bot kelihatan seperti setahun kejayaan.</p>
+<h2>Apa kata penyelidikan saya</h2>
+<p>Mengetahui siapa di sebalik sesuatu akaun atau lawatan ialah persoalan lama dalam bidang saya. Dalam <a href="https://doi.org/10.1007/978-3-030-13283-5_9" target="_blank" rel="noopener">kerja kami di EGOSE 2018</a> kami mengkaji cara membezakan akaun peribadi, organisasi dan selebriti di media sosial. Motivasinya ialah anda tidak dapat mentafsirkan tingkah laku dengan betul jika anda tidak tahu pelaku jenis apa yang menghasilkannya. Trafik web kini telah sampai ke titik yang sama. "Lawatan" ialah satu campuran, dan purata bagi satu campuran tidak menggambarkan sesiapa.</p>
+<p>Ia juga menyokong sesuatu yang pernah saya hujahkan di e27 tentang <a href="https://e27.co/every-dashboard-is-green-so-why-cant-anyone-say-what-worked-20261012/" target="_blank" rel="noopener">papan pemuka yang hijau sedangkan tiada siapa boleh mengatakan apa yang berkesan</a>. Asingkan pelakunya dahulu, dan hanya selepas itu tanya apa yang dicapai oleh kandungan anda.</p>
+<h2>Apa yang perlu dilakukan terhadap setiap jenis pelawat</h2>
+<ul><li><strong>Manusia.</strong> Laporkan secara berasingan, menggunakan analitik yang menapis bot yang diketahui. Jadikan ini satu-satunya angka yang dipanggil "pelawat" dalam laporan pengurusan.</li><li><strong>Perangkak carian.</strong> Pastikan peta laman sentiasa terkini serta halaman penting pantas dan berpaut. Dirangkak dengan baik masih menjadi tiket masuk untuk ditemui.</li><li><strong>Perangkak latihan.</strong> Buat keputusan dengan sengaja. Membenarkannya mungkin membantu model masa depan menggambarkan anda. Menyekatnya melindungi kandungan yang anda jual. Tuliskan keputusan itu, berserta sebab dan orang yang bertanggungjawab.</li><li><strong>Ejen masa nyata.</strong> Letakkan harga, ketersediaan, spesifikasi dan dasar dalam teks biasa di halaman. Ejen yang tidak menemui jawapannya akan mengambilnya daripada pihak lain.</li><li><strong>Ulangan yang membazir.</strong> Tanya pembangun anda tentang tarikh Last-Modified. <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Unite.AI melaporkan</a> bahawa hanya 16% daripada halaman yang dihantar kepada perangkak dari pelayan penerbit sendiri mempunyainya. Tarikh yang tepat memberitahu perangkak bahawa tiada apa-apa yang berubah.</li></ul>
+<p>Anda boleh melakukan langkah pertama minggu ini. Minta daripada sesiapa yang mengendalikan laman anda log pelayan atau CDN bagi tempoh sebulan, yang diasingkan mengikut lima kumpulan itu. Bagi banyak pasukan, itulah gambaran jujur pertama tentang khalayak mereka.</p>
+<h2 id="faq">Soalan Lazim</h2>
+<div class="faq"><details><summary>Berapakah bahagian trafik web yang datang daripada bot pada 2026?</summary><p>Cloudflare berkata bot menghantar kira-kira 60% permintaan halaman web di rangkaiannya pada 2026. Angka ini mengira permintaan dan bukannya pelawat, dan ia menggambarkan rangkaian Cloudflare, bukan seluruh internet.</p></details><details><summary>Apakah perbezaan antara perangkak latihan AI dengan ejen AI?</summary><p>Perangkak latihan mengumpulkan halaman untuk membina model. Ejen masa nyata mengambil halaman kerana seseorang baru sahaja bertanya soalan. Pada November, perangkak latihan membuat kira-kira 18% daripada permintaan bot yang disahkan di rangkaian Cloudflare dan ejen masa nyata kira-kira 1%.</p></details><details><summary>Patutkah saya menyekat perangkak AI daripada laman web saya?</summary><p>Ia bergantung pada tujuan kandungan anda. Jika anda mahu pembantu AI mengenali dan menggambarkan jenama anda, sekatan boleh merugikan anda. Jika anda menjual kandungan itu sendiri, sekatan mungkin wajar. Buat keputusan bagi setiap jenis perangkak, bukan bagi semua bot sekali gus.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sumber</h2><ol><li translate="no"><a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare Publishes Top Internet Trends for 2026</a> — Cloudflare (Business Wire), 16 December 2026</li><li translate="no"><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">Cloudflare Radar 2026: Bots Outnumber Humans</a> — InfoQ, 26 December 2026</li><li translate="no"><a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network</a> — Unite.AI, 16 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Prof. Aleks Farseev</b> ialah pengasas dan CEO SOMIN.ai serta Profesor Jemputan dalam AI di NUS dan INSEAD. Penyelidikan bersemak rakan sebayanya merangkumi pemprofilan pengguna pelbagai sumber, cadangan yang peka personaliti dan AI yang boleh dijelaskan untuk pemasaran.</p>
+<p class="links"><a href="/ms/">Tentang Aleks</a><a href="/ms/#publications">Penerbitan</a><a href="/ms/blog/">Lebih banyak berita AI</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Teruskan membaca</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">Lebih banyak berita AI, dijelaskan</h2></div>
+    <div class="cards-3"><a class="pcard" href="/ms/blog/ai-answer-ads-wpp-media-forecast-2027/"><span class="meta">Carian AI · 7 Disember 2026</span><h3>Iklan dalam Jawapan AI: Membaca Ramalan 2027 WPP Media</h3><p>WPP Media menjangkakan iklan dalam jawapan AI berkembang daripada US$9.8 bilion pada 2026 kepada US$22.9 bilion pada 2027. Apa yang terkandung dalam angka itu dan cara merancang bajet berdasarkannya.</p><span class="go">Baca →</span></a><a class="pcard" href="/ms/blog/adobe-ai-traffic-retail-conversion-2026/"><span class="meta">Carian AI · 29 Oktober 2026</span><h3>Adobe: Trafik AI Kini Menukar Lebih Baik Daripada Lawatan Lain</h3><p>Adobe menyatakan lawatan rujukan AI ke peruncit AS menukar 90% lebih baik daripada trafik lain pada bulan September. Mengapa jawapan AI menjadi saluran, dan apa yang perlu dilakukan.</p><span class="go">Baca →</span></a><a class="pcard" href="/ms/blog/google-ai-mode-ads-singapore-expansion/"><span class="meta">Carian AI · 28 Oktober 2026</span><h3>Iklan AI Mode Google Tiba di Singapura dan Lebih Jauh</h3><p>Google meluaskan iklan dalam AI Mode ke sepuluh pasaran, termasuk Singapura, Malaysia dan Filipina. Inilah yang berubah apabila iklan berada di dalam jawapan.</p><span class="go">Baca →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">CEO GenAI, Profesor AI, penceramah utama dan pemain akordion. Merapatkan penyelidikan mendalam dan pemasaran dunia sebenar dari Singapura ke seluruh dunia.</p>
+      </div>
+      <div>
+        <h6>Terokai</h6>
+        <ul>
+          <li><a href="/ms/">Utama</a></li>
+          <li><a href="/ms/blog/">Blog berita AI</a></li>
+          <li><a href="/ms/#research">Penyelidikan</a></li>
+          <li><a href="/ms/#publications">Penerbitan</a></li>
+          <li><a href="/ms/#connect">Hubungi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Di tempat lain</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>Pendapat adalah pendapat saya sendiri. Fakta berita dipautkan kepada sumbernya.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

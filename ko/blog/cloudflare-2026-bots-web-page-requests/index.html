@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>웹페이지 요청의 60%는 봇, 내 사이트는 누가 읽고 있을까 | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Cloudflare에 따르면 2026년 자사 네트워크의 웹페이지 요청 중 약 60%가 봇에서 나왔습니다. 크롤러, 에이전트, 사람을 구분하는 방법과 사이트에서 고쳐야 할 점." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="웹페이지 요청의 60%는 봇, 내 사이트는 누가 읽고 있을까 | Prof. Aleks Farseev" />
+<meta property="og:description" content="Cloudflare에 따르면 2026년 자사 네트워크의 웹페이지 요청 중 약 60%가 봇에서 나왔습니다. 크롤러, 에이전트, 사람을 구분하는 방법과 사이트에서 고쳐야 할 점." />
+<meta property="og:url" content="https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Aleks Farseev 교수 — AI 뉴스 해설" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-31" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="AI 검색" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="웹페이지 요청의 60%는 봇, 내 사이트는 누가 읽고 있을까 | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Cloudflare에 따르면 2026년 자사 네트워크의 웹페이지 요청 중 약 60%가 봇에서 나왔습니다. 크롤러, 에이전트, 사람을 구분하는 방법과 사이트에서 고쳐야 할 점." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/#article","mainEntityOfPage":"https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/","url":"https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/","headline":"웹페이지 요청의 60%는 봇, 내 사이트는 누가 읽고 있을까","description":"Cloudflare에 따르면 2026년 자사 네트워크의 웹페이지 요청 중 약 60%가 봇에서 나왔습니다. 크롤러, 에이전트, 사람을 구분하는 방법과 사이트에서 고쳐야 할 점.","image":"https://farseev.com/og-image.png","inLanguage":"ko","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/ko/blog/#blog"},"articleSection":"AI 검색","about":{"@type":"Thing","name":"Cloudflare 2026년 연간 리뷰, 자동화 트래픽 94% 증가하고 HTML 요청의 약 60%는 봇"},"wordCount":822,"citation":[{"@type":"CreativeWork","name":"Cloudflare Publishes Top Internet Trends for 2026","url":"https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html","publisher":"Cloudflare (Business Wire)","datePublished":"2026-12-16"},{"@type":"CreativeWork","name":"Cloudflare Radar 2026: Bots Outnumber Humans","url":"https://infoq.com/news/2026/12/cloudflare-radar-2026/","publisher":"InfoQ","datePublished":"2026-12-26"},{"@type":"CreativeWork","name":"Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network","url":"https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/","publisher":"Unite.AI","datePublished":"2026-12-16"}]},{"@type":"FAQPage","@id":"https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/#faq","mainEntity":[{"@type":"Question","name":"2026년 웹 트래픽 중 봇의 비중은 얼마나 되나요?","acceptedAnswer":{"@type":"Answer","text":"Cloudflare에 따르면 2026년 자사 네트워크의 웹페이지 요청 중 약 60%를 봇이 보냈습니다. 이는 방문자가 아니라 요청을 센 것이며, 인터넷 전체가 아니라 Cloudflare의 네트워크에 대한 수치입니다."}},{"@type":"Question","name":"AI 학습 크롤러와 AI 에이전트는 어떻게 다른가요?","acceptedAnswer":{"@type":"Answer","text":"학습 크롤러는 모델을 만들기 위해 페이지를 수집합니다. 실시간 에이전트는 누군가 방금 질문했기 때문에 페이지를 가져갑니다. 11월 Cloudflare 네트워크에서 검증된 봇 요청 중 학습 크롤러는 약 18%, 실시간 에이전트는 약 1%를 차지했습니다."}},{"@type":"Question","name":"제 웹사이트에서 AI 크롤러를 차단해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"콘텐츠의 목적에 따라 다릅니다. AI 어시스턴트가 여러분의 브랜드를 알고 설명해 주기를 바란다면, 차단은 불리하게 작용할 수 있습니다. 콘텐츠 자체를 판매한다면 차단이 합리적일 수 있습니다. 모든 봇을 한꺼번에 처리하지 말고 크롤러 유형별로 결정하십시오."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://farseev.com/ko/"},{"@type":"ListItem","position":2,"name":"AI 뉴스","item":"https://farseev.com/ko/blog/"},{"@type":"ListItem","position":3,"name":"웹페이지 요청의 60%는 봇, 내 사이트는 누가 읽고 있을까","item":"https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/ko/","jobTitle":"SOMIN.ai 창업자 겸 CEO, AI 초빙교수","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/ko/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="본문"><a href="/ko/#about">소개</a><a href="/ko/#research">연구</a><a href="/ko/blog/" aria-current="page">AI 뉴스</a><a href="/ko/#talks">강연</a><a href="/ko/#connect">연락</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="언어" translate="no"><option value="en" lang="en" data-href="/blog/cloudflare-2026-bots-web-page-requests/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/cloudflare-2026-bots-web-page-requests/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/cloudflare-2026-bots-web-page-requests/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/cloudflare-2026-bots-web-page-requests/">日本語</option><option value="ko" lang="ko" selected>한국어</option><option value="th" lang="th" data-href="/th/blog/cloudflare-2026-bots-web-page-requests/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/cloudflare-2026-bots-web-page-requests/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/cloudflare-2026-bots-web-page-requests/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/cloudflare-2026-bots-web-page-requests/">Filipino</option><option value="es" lang="es" data-href="/es/blog/cloudflare-2026-bots-web-page-requests/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/cloudflare-2026-bots-web-page-requests/">Français</option><option value="de" lang="de" data-href="/de/blog/cloudflare-2026-bots-web-page-requests/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/cloudflare-2026-bots-web-page-requests/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/cloudflare-2026-bots-web-page-requests/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/cloudflare-2026-bots-web-page-requests/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="이동 경로"><ol><li><a href="/ko/">홈</a></li><li><a href="/ko/blog/">AI 뉴스</a></li><li aria-current="page">웹페이지 요청의 60%는 봇, 내 사이트는 누가 읽고 있을까</li></ol></nav>
+      <p class="eyebrow">AI 뉴스 해설 · AI 검색</p>
+      <h1 class="h-display">웹페이지 요청의 60%는 봇, 내 사이트는 누가 읽고 있을까</h1>
+      <p class="lead">Cloudflare에 따르면 2026년 자사 네트워크의 웹페이지 요청 중 약 60%가 봇에서 나왔습니다. 크롤러, 에이전트, 사람을 구분하는 방법과 사이트에서 고쳐야 할 점.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>뉴스: Cloudflare 2026년 연간 리뷰, 자동화 트래픽 94% 증가하고 HTML 요청의 약 60%는 봇(<time datetime="2026-12-16">2026년 12월 16일</time>)</span></p>
+      <p class="byline"><span>글: <b>Aleks Farseev 교수</b></span><span class="dot"></span><time datetime="2026-12-31">2026년 12월 31일</time><span class="dot"></span><span>4분 읽기</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>여러분의 웹사이트에 정문이 있고 거기에 계수기가 달려 있었다면, 올해 찍힌 숫자의 대부분은 기계가 올린 것이었을 겁니다. Cloudflare의 2026년 리뷰를 요약하면 그렇습니다. 더 유용한 부분은 그 아래에 있습니다. 기계들은 저마다 다른 이유로 찾아오고, 이유마다 사이트에 요구하는 바도 다릅니다.</p>
+<h2>무슨 일이 있었나</h2>
+<p>12월 16일 <a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare는 연간 리뷰를 발표하며</a> 자사 네트워크의 트래픽을 돌아봤습니다. 웹페이지 요청 다섯 건 중 약 세 건은 봇이 보낸 것이었습니다. 한 해 동안 자동화 트래픽은 94% 늘었고, 사람의 활동은 27% 늘었습니다. Cloudflare Radar를 이끄는 Lai Yi Ohlsen의 말을 빌리면 “인간이 파티를 떠난 것은 아닙니다.”</p>
+<p><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">InfoQ의 요약</a>은 검증된 봇, 즉 운영 주체가 알려진 크롤러를 세분화해 보여 줍니다. 11월에 검색 크롤러는 이들 요청의 약 19%(이 비중에서 Googlebot은 제외), AI 학습 크롤러는 약 18%를 차지했습니다. 누군가 방금 질문했기 때문에 페이지를 가져가는 실시간 에이전트는 1%로 비중이 가장 작았습니다.</p>
+<p><a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Unite.AI가 소개한</a> Cloudflare의 또 다른 연구는 낭비를 들여다봤습니다. 11월의 2주 동안 크롤러 요청의 32%가 이미 끝난 작업을 되풀이한 것이었습니다.</p>
+<p>이 모든 내용에 적용되는 주의 사항이 하나 있습니다. 이 수치는 Cloudflare의 네트워크를 설명하며, 증가율은 트래픽이 안정적인 사이트들을 기준으로 산출한 것입니다. 여러분의 사이트 구성은 상당히 다를 수 있습니다.</p>
+<h2>왜 중요한가</h2>
+<p>마케터는 “봇”이라는 말을 들으면 사기를 떠올리는 경향이 있습니다. 사기는 분명 존재하지만, 이 수치는 주로 다른 종류의 독자에 관한 것입니다. 검색 크롤러는 여러분이 발견될 수 있는지를 좌우합니다. 학습 크롤러는 미래의 모델이 여러분을 알게 될지를 좌우합니다. 그리고 <a href="/ko/blog/meta-muse-personal-ai-agent/">Muse 같은 개인 어시스턴트</a>를 위해 페이지를 가져가는 실시간 에이전트는 그 순간 고객을 대신하고 있습니다.</p>
+<p>이 마지막 그룹은 아주 작지만, 저라면 가장 면밀히 지켜볼 것입니다. 학습 크롤러가 천 번 방문해도 매출과는 전혀 닿지 않을 수 있습니다. 에이전트의 방문 한 번은 구매를 위한 조사 단계 전체일 수 있습니다. AI 답변을 거쳐 온 사람들의 전환이 잘 된다는 점은 <a href="/ko/blog/adobe-ai-traffic-retail-conversion-2026/">Adobe의 소매 데이터</a>에서 이미 확인했습니다.</p>
+<p>단순한 리포팅 문제도 있습니다. 대시보드가 사람이 아니라 요청을 센다면, 봇이 늘어난 한 해가 성공한 한 해처럼 보입니다.</p>
+<h2>제 연구가 말하는 것</h2>
+<p>계정이나 방문 뒤에 누가 있는지 아는 것은 제 분야의 오래된 질문입니다. <a href="https://doi.org/10.1007/978-3-030-13283-5_9" target="_blank" rel="noopener">EGOSE 2018에서 발표한 저희 연구</a>에서는 소셜 미디어에서 개인, 조직, 유명인 계정을 구분하는 방법을 다뤘습니다. 동기는 어떤 종류의 행위자가 만든 행동인지 모르면 그 행동을 올바르게 해석할 수 없다는 것이었습니다. 웹 트래픽도 이제 같은 지점에 이르렀습니다. “방문”은 혼합물이며, 혼합물의 평균은 그 누구도 설명하지 못합니다.</p>
+<p>이는 제가 e27에서 <a href="https://e27.co/every-dashboard-is-green-so-why-cant-anyone-say-what-worked-20261012/" target="_blank" rel="noopener">대시보드는 초록색인데 무엇이 효과가 있었는지 아무도 말하지 못하는</a> 상황에 대해 주장했던 바를 뒷받침하기도 합니다. 먼저 행위자를 나누고, 그런 다음에야 콘텐츠가 무엇을 이루었는지 물으십시오.</p>
+<h2>방문자 유형별 대응 방법</h2>
+<ul><li><strong>사람.</strong> 알려진 봇을 걸러 내는 분석 도구를 사용해 따로 보고하십시오. 경영진 보고서에서 “방문자”라고 부르는 숫자는 이것 하나로 한정하십시오.</li><li><strong>검색 크롤러.</strong> 사이트맵을 최신 상태로 유지하고, 중요한 페이지는 빠르게 열리고 링크로 연결되게 하십시오. 제대로 크롤링되는 것은 여전히 발견되기 위한 입장권입니다.</li><li><strong>학습 크롤러.</strong> 의도를 가지고 결정하십시오. 허용하면 미래의 모델이 여러분을 설명하는 데 도움이 될 수 있습니다. 차단하면 판매하는 콘텐츠를 보호할 수 있습니다. 결정을 이유, 담당자와 함께 기록해 두십시오.</li><li><strong>실시간 에이전트.</strong> 가격, 재고 여부, 사양, 정책을 페이지에 일반 텍스트로 올리십시오. 답을 찾지 못한 에이전트는 다른 곳에서 답을 가져갑니다.</li><li><strong>불필요한 반복.</strong> 개발자에게 Last-Modified 날짜에 대해 물어보십시오. <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Unite.AI에 따르면</a> 퍼블리셔의 자체 서버에서 크롤러로 전송된 페이지 중 이 날짜가 있는 것은 16%에 불과했습니다. 정확한 날짜는 크롤러에게 바뀐 것이 없다고 알려 줍니다.</li></ul>
+<p>첫 단계는 이번 주에 할 수 있습니다. 사이트 운영 담당자에게 한 달 치 서버 로그나 CDN 로그를 이 다섯 그룹으로 분류해 달라고 요청하십시오. 많은 팀에게 그것은 자기 오디언스를 있는 그대로 보여 주는 첫 번째 그림이 될 것입니다.</p>
+<h2 id="faq">FAQ</h2>
+<div class="faq"><details><summary>2026년 웹 트래픽 중 봇의 비중은 얼마나 되나요?</summary><p>Cloudflare에 따르면 2026년 자사 네트워크의 웹페이지 요청 중 약 60%를 봇이 보냈습니다. 이는 방문자가 아니라 요청을 센 것이며, 인터넷 전체가 아니라 Cloudflare의 네트워크에 대한 수치입니다.</p></details><details><summary>AI 학습 크롤러와 AI 에이전트는 어떻게 다른가요?</summary><p>학습 크롤러는 모델을 만들기 위해 페이지를 수집합니다. 실시간 에이전트는 누군가 방금 질문했기 때문에 페이지를 가져갑니다. 11월 Cloudflare 네트워크에서 검증된 봇 요청 중 학습 크롤러는 약 18%, 실시간 에이전트는 약 1%를 차지했습니다.</p></details><details><summary>제 웹사이트에서 AI 크롤러를 차단해야 하나요?</summary><p>콘텐츠의 목적에 따라 다릅니다. AI 어시스턴트가 여러분의 브랜드를 알고 설명해 주기를 바란다면, 차단은 불리하게 작용할 수 있습니다. 콘텐츠 자체를 판매한다면 차단이 합리적일 수 있습니다. 모든 봇을 한꺼번에 처리하지 말고 크롤러 유형별로 결정하십시오.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">출처</h2><ol><li translate="no"><a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare Publishes Top Internet Trends for 2026</a> — Cloudflare (Business Wire), 16 December 2026</li><li translate="no"><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">Cloudflare Radar 2026: Bots Outnumber Humans</a> — InfoQ, 26 December 2026</li><li translate="no"><a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network</a> — Unite.AI, 16 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Aleks Farseev 교수</b>는 SOMIN.ai 창업자 겸 CEO이자 NUS와 INSEAD의 AI 초빙교수입니다. 동료심사를 거친 그의 연구는 다중 출처 사용자 프로파일링, 성격 인식 추천, 마케팅을 위한 설명 가능한 AI를 다룹니다.</p>
+<p class="links"><a href="/ko/">Aleks 소개</a><a href="/ko/#publications">논문</a><a href="/ko/blog/">더 많은 AI 뉴스</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">계속 읽기</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">더 많은 AI 뉴스 해설</h2></div>
+    <div class="cards-3"><a class="pcard" href="/ko/blog/ai-answer-ads-wpp-media-forecast-2027/"><span class="meta">AI 검색 · 2026년 12월 7일</span><h3>AI 답변 속 광고: WPP Media의 2027년 전망 읽기</h3><p>WPP Media는 AI 답변 안에 들어가는 광고가 2026년 98억 달러에서 2027년 229억 달러로 늘어날 것으로 예상합니다. 이 수치에 무엇이 포함되는지, 이를 토대로 예산을 어떻게 짤지 살펴봅니다.</p><span class="go">읽기 →</span></a><a class="pcard" href="/ko/blog/adobe-ai-traffic-retail-conversion-2026/"><span class="meta">AI 검색 · 2026년 10월 29일</span><h3>Adobe: AI 유입 트래픽, 다른 방문보다 전환율 높아</h3><p>Adobe에 따르면 9월 미국 소매업체에서 AI 추천 방문의 전환율은 다른 트래픽보다 90% 높았습니다. AI 답변이 채널이 된 이유와 대응 방법.</p><span class="go">읽기 →</span></a><a class="pcard" href="/ko/blog/google-ai-mode-ads-singapore-expansion/"><span class="meta">AI 검색 · 2026년 10월 28일</span><h3>Google AI Mode 광고, 싱가포르와 그 밖의 시장에 도입</h3><p>Google이 AI Mode 광고를 싱가포르, 말레이시아, 필리핀을 포함한 10개 시장으로 확대합니다. 광고가 답변 안에 들어가면 무엇이 달라지는지 살펴봅니다.</p><span class="go">읽기 →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">생성형 AI CEO, AI 교수, 기조연설자이자 아코디언 연주자. 싱가포르에서 세계로, 심층 연구와 현실 마케팅을 잇습니다.</p>
+      </div>
+      <div>
+        <h6>둘러보기</h6>
+        <ul>
+          <li><a href="/ko/">홈</a></li>
+          <li><a href="/ko/blog/">AI 뉴스 블로그</a></li>
+          <li><a href="/ko/#research">연구</a></li>
+          <li><a href="/ko/#publications">논문</a></li>
+          <li><a href="/ko/#connect">연락</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>다른 채널</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>의견은 저의 개인적 견해입니다. 뉴스 사실관계는 출처에 링크되어 있습니다.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

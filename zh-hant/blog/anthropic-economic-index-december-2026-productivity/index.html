@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 高暴露產業生產力提高 20%，接下來呢？ | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Anthropic 12 月的 Economic Index 發現，美國受 AI 影響較深的產業生產力成長較快，且看不出明顯的就業流失。行銷團隊該如何解讀。" />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/anthropic-economic-index-december-2026-productivity/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="AI 高暴露產業生產力提高 20%，接下來呢？ | Prof. Aleks Farseev" />
+<meta property="og:description" content="Anthropic 12 月的 Economic Index 發現，美國受 AI 影響較深的產業生產力成長較快，且看不出明顯的就業流失。行銷團隊該如何解讀。" />
+<meta property="og:url" content="https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Aleks Farseev 教授——AI 新聞解讀" />
+<meta property="og:locale" content="zh_TW" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2027-01-01" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="工作與技能" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AI 高暴露產業生產力提高 20%，接下來呢？ | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Anthropic 12 月的 Economic Index 發現，美國受 AI 影響較深的產業生產力成長較快，且看不出明顯的就業流失。行銷團隊該如何解讀。" />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/#article","mainEntityOfPage":"https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/","url":"https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/","headline":"AI 高暴露產業生產力提高 20%，接下來呢？","description":"Anthropic 12 月的 Economic Index 發現，美國受 AI 影響較深的產業生產力成長較快，且看不出明顯的就業流失。行銷團隊該如何解讀。","image":"https://farseev.com/og-image.png","inLanguage":"zh-Hant","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/zh-hant/blog/#blog"},"articleSection":"工作與技能","about":{"@type":"Thing","name":"Anthropic 發布 2026 年 12 月 Economic Index 報告，談生產力、就業與薪資"},"wordCount":886,"citation":[{"@type":"CreativeWork","name":"Anthropic Economic Index report: Undercurrents","url":"https://www.anthropic.com/research/economic-index-december-2026-report","publisher":"Anthropic","datePublished":"2026-12-15"}]},{"@type":"FAQPage","@id":"https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/#faq","mainEntity":[{"@type":"Question","name":"Anthropic 2026 年 12 月的 Economic Index 有哪些發現？","acceptedAnswer":{"@type":"Answer","text":"自 2022 年底以來，美國 AI 暴露程度最高的產業，勞動生產力提高了 20% 以上，暴露程度較低的產業則為 3%。報告並未發現高暴露職務的工作者與其他工作者之間的失業率差距明顯擴大。"}},{"@type":"Question","name":"AI 是否導致失業率上升？","acceptedAnswer":{"@type":"Answer","text":"根據這份報告，看不出明顯跡象。AI 高暴露職務的工作者與其他工作者之間，失業率差距一直維持穩定。作者表示，對就業與薪資的整體影響仍不明朗。"}},{"@type":"Question","name":"這些數字有多可靠？","acceptedAnswer":{"@type":"Answer","text":"有用，但有侷限。作者表示，AI 很可能不是生產力成長加快的唯一原因，而且調查對象是使用個人方案的 Claude 使用者。Anthropic 同時也是受研究產品的製造者。"}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://farseev.com/zh-hant/"},{"@type":"ListItem","position":2,"name":"AI 新聞","item":"https://farseev.com/zh-hant/blog/"},{"@type":"ListItem","position":3,"name":"AI 高暴露產業生產力提高 20%，接下來呢？","item":"https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/zh-hant/","jobTitle":"SOMIN.ai 創辦人暨執行長；AI 客座教授","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/zh-hant/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="主要"><a href="/zh-hant/#about">關於</a><a href="/zh-hant/#research">研究</a><a href="/zh-hant/blog/" aria-current="page">AI 新聞</a><a href="/zh-hant/#talks">演講</a><a href="/zh-hant/#connect">聯繫</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="語言" translate="no"><option value="en" lang="en" data-href="/blog/anthropic-economic-index-december-2026-productivity/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/anthropic-economic-index-december-2026-productivity/">简体中文</option><option value="zh-hant" lang="zh-Hant" selected>繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/anthropic-economic-index-december-2026-productivity/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/anthropic-economic-index-december-2026-productivity/">한국어</option><option value="th" lang="th" data-href="/th/blog/anthropic-economic-index-december-2026-productivity/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/anthropic-economic-index-december-2026-productivity/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/anthropic-economic-index-december-2026-productivity/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/anthropic-economic-index-december-2026-productivity/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/anthropic-economic-index-december-2026-productivity/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/anthropic-economic-index-december-2026-productivity/">Filipino</option><option value="es" lang="es" data-href="/es/blog/anthropic-economic-index-december-2026-productivity/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/anthropic-economic-index-december-2026-productivity/">Français</option><option value="de" lang="de" data-href="/de/blog/anthropic-economic-index-december-2026-productivity/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/anthropic-economic-index-december-2026-productivity/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/anthropic-economic-index-december-2026-productivity/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/anthropic-economic-index-december-2026-productivity/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="選單" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="導覽路徑"><ol><li><a href="/zh-hant/">首頁</a></li><li><a href="/zh-hant/blog/">AI 新聞</a></li><li aria-current="page">AI 高暴露產業生產力提高 20%，接下來呢？</li></ol></nav>
+      <p class="eyebrow">AI 新聞解讀 · 工作與技能</p>
+      <h1 class="h-display">AI 高暴露產業生產力提高 20%，接下來呢？</h1>
+      <p class="lead">Anthropic 12 月的 Economic Index 發現，美國受 AI 影響較深的產業生產力成長較快，且看不出明顯的就業流失。行銷團隊該如何解讀。</p>
+      <p class="newsline"><span class="loc-dot"></span><span>新聞：Anthropic 發布 2026 年 12 月 Economic Index 報告，談生產力、就業與薪資（<time datetime="2026-12-15">2026 年 12 月 15 日</time>）</span></p>
+      <p class="byline"><span>作者：<b>Aleks Farseev 教授</b></span><span class="dot"></span><time datetime="2027-01-01">2027 年 1 月 1 日</time><span class="dot"></span><span>閱讀時間 4 分鐘</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>新年的第一個工作週，正是各團隊承諾「多用 AI」的時候。許下這個承諾之前，Anthropic 最新的 Economic Index 很值得一讀。裡面有令人振奮的數字，也難得坦白地承認，這些數字能證明的其實很少。</p>
+<h2>發生了什麼事</h2>
+<p>12 月 15 日，Anthropic 發布了 Economic Index 的新一期 <a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">Undercurrents</a>，聚焦美國勞動市場。自 2022 年底以來，AI 暴露程度最高（也就是受 AI 影響最深）的產業，勞動生產力提高了 20% 以上，暴露程度較低的產業則為 3%。作者據此提出一個審慎的估計：自 2025 年起，AI 可能每年為美國生產力成長率增添 0.3 至 1 個百分點。</p>
+<p>外界擔心的就業衝擊，在整體數字中看不出來。高暴露職務的工作者與其他工作者之間，失業率差距維持穩定，兩個群體的時薪走勢也幾乎同步。目前有四分之一的美國企業表示在工作中使用 AI，高於一年前的 17%。</p>
+<p>報告也詢問了工作者的看法。在從事高暴露職務的 Claude 使用者中，認為 AI「大幅」或「極大幅」提高自己生產力的比例，從 4 月的 73% 上升到 10 月的 84%。平均而言，工作者表示 AI 可以完全獨力完成他們 44% 的任務，先前為 36%。</p>
+<h2>這些數字可以信到什麼程度</h2>
+<p>但書都寫在報告裡，而且很重要。作者寫道，AI 很可能不是成長加快的唯一原因。他們之所以選 2025 年當起點，部分是在看過資料之後才決定的，而較早的起點顯示的變化較小。調查對象是以個人方案使用 Claude 的人，因此它描述的比較像是愛好者，而不是一般辦公室。此外，Anthropic 也在販售自己所衡量的產品。我會採用這些發現的方向，小數點後的數字就先放著。</p>
+<h2>為何這對行銷重要</h2>
+<p>有個小數字引起了我的注意。在銷售人員中，<a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">與 Claude 的工作對話有 34%</a> 是關於電腦類的任務，只有 6% 與銷售本身有關。大家用 AI 做的，是本業旁邊的事：一段程式腳本、一份試算表、一個小工具。我預期許多行銷團隊也有類似的模式，不過報告並沒有衡量這一點。</p>
+<p>這有兩面。對等開發人員等了三個月的行銷人來說，這是好消息。但這也意味著，這份工作的核心，例如決定說什麼、對誰說、為什麼說，變化可能遠比使用統計所顯示的小。</p>
+<p>我之前寫過 <a href="/zh-hant/blog/anthropic-economic-scenarios-knowledge-work/">Anthropic 的三種經濟情境</a>，也寫過 AI 能做的事與人們實際用它做的事之間的落差，在我看來，這主要是<a href="/zh-hant/blog/claude-frontier-academy-ai-deployment-gap/">人的問題</a>。這份報告讓我們第一次在真實資料中看見這個落差。它正在某些產業中縮小，而且速度很慢。</p>
+<h2>我的研究怎麼說</h2>
+<p>生產力數字告訴你每小時產出更多，卻不會告訴你產出好不好。在廣告業，這個差別就是一切，因為十倍數量的平庸創意，多半只是十倍的雜訊。我們在 SIGIR 2026 關於<a href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener">對抗內容同質化</a>的論文處理的就是這個問題：當每個人都用同樣的助理，寫出來的東西就開始長得一樣。</p>
+<p>所以，我會為每一項生產力指標搭配一項品質指標。在 <a href="https://doi.org/10.1145/3746027.3758167" target="_blank" rel="noopener">MindFuse</a>（ACM Multimedia 2025）中，我們把創意評分與語言模型結合，讓系統既能產生點子，也能給出選擇其中某一個的理由。做決定的仍然是行銷人。少了這第二步，速度只是把排隊的地方從製作端移到審核端。</p>
+<h2>行銷團隊的五個新年新希望</h2>
+<ul><li>挑三項任務，不是三十項。選擇經常發生、確實花時間，而且對「好」有明確標準的工作。</li><li>開始之前先衡量。記錄兩週的工時與錯誤率，這樣到了 3 月，你手上有的是比較，而不是感覺。</li><li>追蹤速度，也追蹤品質。為每項任務決定由誰檢查產出，以及對照什麼標準。</li><li>說清楚省下來的時間要用來做什麼。如果沒有人決定，它就會被同一樣東西的更多版本填滿。</li><li>讓大家動手做小工具，並保留一份清單。應該要有人知道有哪些工具、它們會碰到什麼資料，以及由誰維護。</li></ul>
+<p>作者表示，對就業與薪資的整體影響仍不明朗，我認為這是誠實的答案。今年你的團隊會發生什麼事，更取決於這五個決定，而不是任何全國平均值。</p>
+<h2 id="faq">常見問題</h2>
+<div class="faq"><details><summary>Anthropic 2026 年 12 月的 Economic Index 有哪些發現？</summary><p>自 2022 年底以來，美國 AI 暴露程度最高的產業，勞動生產力提高了 20% 以上，暴露程度較低的產業則為 3%。報告並未發現高暴露職務的工作者與其他工作者之間的失業率差距明顯擴大。</p></details><details><summary>AI 是否導致失業率上升？</summary><p>根據這份報告，看不出明顯跡象。AI 高暴露職務的工作者與其他工作者之間，失業率差距一直維持穩定。作者表示，對就業與薪資的整體影響仍不明朗。</p></details><details><summary>這些數字有多可靠？</summary><p>有用，但有侷限。作者表示，AI 很可能不是生產力成長加快的唯一原因，而且調查對象是使用個人方案的 Claude 使用者。Anthropic 同時也是受研究產品的製造者。</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">資料來源</h2><ol><li translate="no"><a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">Anthropic Economic Index report: Undercurrents</a> — Anthropic, 15 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Aleks Farseev 教授</b>是 SOMIN.ai 創辦人暨執行長，也是 NUS 與 INSEAD 的 AI 客座教授。他的同儕審查研究涵蓋多來源使用者建模、個性感知推薦與行銷領域的可解釋 AI。</p>
+<p class="links"><a href="/zh-hant/">關於 Aleks</a><a href="/zh-hant/#publications">論文發表</a><a href="/zh-hant/blog/">更多 AI 新聞</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">繼續閱讀</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">更多 AI 新聞解讀</h2></div>
+    <div class="cards-3"><a class="pcard" href="/zh-hant/blog/claude-frontier-academy-ai-deployment-gap/"><span class="meta">工作與技能 · 2026 年 10 月 2 日</span><h3>AI 的部署落差是人的問題</h3><p>Anthropic 承諾投入 US$1 億，與顧問公司及銀行合作，在 2027 年前培訓 10,000 名 Frontier Deployed Engineer。為何行銷也需要自己版本的這個角色。</p><span class="go">閱讀 →</span></a><a class="pcard" href="/zh-hant/blog/anthropic-economic-scenarios-knowledge-work/"><span class="meta">工作與技能 · 2026 年 9 月 9 日</span><h3>三種 AI 經濟情境與行銷工作的未來</h3><p>Anthropic 發布了 AI 對美國經濟影響至 2030 年的三種情境，從溫和到極端。知識工作的研究發現對行銷職涯意味著什麼。</p><span class="go">閱讀 →</span></a><a class="pcard" href="/zh-hant/blog/meta-muse-interests-chat-ad-signals/"><span class="meta">廣告與行銷 AI · 2026 年 12 月 18 日</span><h3>Muse Interests：Meta 把 AI 聊天變成廣告訊號</h3><p>Meta 的 Muse 代理現在可以把你的興趣摘要分享給 Facebook 與 Instagram，相關廣告最快 3 月 31 日上路。廣告主該做哪些準備。</p><span class="go">閱讀 →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">生成式 AI 執行長、AI 教授、主題演講者與手風琴演奏家。從新加坡走向世界，連結深度研究與真實世界的行銷。</p>
+      </div>
+      <div>
+        <h6>探索</h6>
+        <ul>
+          <li><a href="/zh-hant/">首頁</a></li>
+          <li><a href="/zh-hant/blog/">AI 新聞部落格</a></li>
+          <li><a href="/zh-hant/#research">研究</a></li>
+          <li><a href="/zh-hant/#publications">論文發表</a></li>
+          <li><a href="/zh-hant/#connect">聯絡</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>其他平台</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>觀點僅代表個人立場。新聞事實皆附來源連結。</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

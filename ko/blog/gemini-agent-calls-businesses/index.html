@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Google의 Gemini 에이전트, 이제 여러분의 매장에 전화할 수 있다 | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Google의 무료 Gemini 에이전트는 견적과 예약을 위해 지역 업체에 전화할 수 있습니다. 통화가 이루어지는 방식, 이용 가능한 지역, 업체가 준비해야 할 사항." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/ko/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Google의 Gemini 에이전트, 이제 여러분의 매장에 전화할 수 있다 | Prof. Aleks Farseev" />
+<meta property="og:description" content="Google의 무료 Gemini 에이전트는 견적과 예약을 위해 지역 업체에 전화할 수 있습니다. 통화가 이루어지는 방식, 이용 가능한 지역, 업체가 준비해야 할 사항." />
+<meta property="og:url" content="https://farseev.com/ko/blog/gemini-agent-calls-businesses/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Aleks Farseev 교수 — AI 뉴스 해설" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-29" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="에이전트" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Google의 Gemini 에이전트, 이제 여러분의 매장에 전화할 수 있다 | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Google의 무료 Gemini 에이전트는 견적과 예약을 위해 지역 업체에 전화할 수 있습니다. 통화가 이루어지는 방식, 이용 가능한 지역, 업체가 준비해야 할 사항." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/ko/blog/gemini-agent-calls-businesses/#article","mainEntityOfPage":"https://farseev.com/ko/blog/gemini-agent-calls-businesses/","url":"https://farseev.com/ko/blog/gemini-agent-calls-businesses/","headline":"Google의 Gemini 에이전트, 이제 여러분의 매장에 전화할 수 있다","description":"Google의 무료 Gemini 에이전트는 견적과 예약을 위해 지역 업체에 전화할 수 있습니다. 통화가 이루어지는 방식, 이용 가능한 지역, 업체가 준비해야 할 사항.","image":"https://farseev.com/og-image.png","inLanguage":"ko","datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/ko/blog/#blog"},"articleSection":"에이전트","about":{"@type":"Thing","name":"Google, 업체에 전화하고 특가를 살피고 Google Pay로 결제하는 무료 Gemini 에이전트 출시"},"wordCount":874,"citation":[{"@type":"CreativeWork","name":"Meet the new Gemini agent, built to stay steps ahead","url":"https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/","publisher":"Google","datePublished":"2026-12-14"},{"@type":"CreativeWork","name":"About automated calls and texts from Google to your business","url":"https://support.google.com/business/answer/7690269?hl=en","publisher":"Google Business Profile Help (accessed)","datePublished":"2026-12-23"},{"@type":"CreativeWork","name":"Google turns Gemini into a free agent that shops, calls and nudges you","url":"https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses","publisher":"The Next Web","datePublished":"2026-12-14"}]},{"@type":"FAQPage","@id":"https://farseev.com/ko/blog/gemini-agent-calls-businesses/#faq","mainEntity":[{"@type":"Question","name":"Google의 Gemini 에이전트가 우리 업체에 전화할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"Google에 따르면 업체 전화 기능은 미국, 캐나다, 호주, 뉴질랜드에서 이용할 수 있습니다. 미국의 경우 도움말 페이지는 인디애나, 루이지애나, 미네소타, 몬태나, 네브래스카주를 제외합니다."}},{"@type":"Question","name":"업체는 Google의 자동 전화를 어떻게 거부할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"Business Profile(비즈니스 프로필) 설정에서 고급 설정을 열고 Google 자동 전화 및 문자 메시지에 관한 항목을 찾으십시오. 전화를 건 상대에게 그만 전화하라고 말해도 됩니다. Google은 업체 정보를 확인하기 위해 가끔 사람이 직접 전화할 수 있다고 말합니다."}},{"@type":"Question","name":"Gemini 에이전트가 묻지 않고 물건을 살 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. Google에 따르면 구매 완료 같은 단계는 사용자가 음성이나 탭 한 번으로 확인합니다. Google Pay 결제는 현재 미국에서만 가능합니다."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/ko/blog/gemini-agent-calls-businesses/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://farseev.com/ko/"},{"@type":"ListItem","position":2,"name":"AI 뉴스","item":"https://farseev.com/ko/blog/"},{"@type":"ListItem","position":3,"name":"Google의 Gemini 에이전트, 이제 여러분의 매장에 전화할 수 있다","item":"https://farseev.com/ko/blog/gemini-agent-calls-businesses/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/ko/","jobTitle":"SOMIN.ai 창업자 겸 CEO, AI 초빙교수","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/ko/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="본문"><a href="/ko/#about">소개</a><a href="/ko/#research">연구</a><a href="/ko/blog/" aria-current="page">AI 뉴스</a><a href="/ko/#talks">강연</a><a href="/ko/#connect">연락</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="언어" translate="no"><option value="en" lang="en" data-href="/blog/gemini-agent-calls-businesses/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/gemini-agent-calls-businesses/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/gemini-agent-calls-businesses/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/gemini-agent-calls-businesses/">日本語</option><option value="ko" lang="ko" selected>한국어</option><option value="th" lang="th" data-href="/th/blog/gemini-agent-calls-businesses/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/gemini-agent-calls-businesses/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/gemini-agent-calls-businesses/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/gemini-agent-calls-businesses/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/gemini-agent-calls-businesses/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/gemini-agent-calls-businesses/">Filipino</option><option value="es" lang="es" data-href="/es/blog/gemini-agent-calls-businesses/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/gemini-agent-calls-businesses/">Français</option><option value="de" lang="de" data-href="/de/blog/gemini-agent-calls-businesses/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/gemini-agent-calls-businesses/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/gemini-agent-calls-businesses/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/gemini-agent-calls-businesses/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="이동 경로"><ol><li><a href="/ko/">홈</a></li><li><a href="/ko/blog/">AI 뉴스</a></li><li aria-current="page">Google의 Gemini 에이전트, 이제 여러분의 매장에 전화할 수 있다</li></ol></nav>
+      <p class="eyebrow">AI 뉴스 해설 · 에이전트</p>
+      <h1 class="h-display">Google의 Gemini 에이전트, 이제 여러분의 매장에 전화할 수 있다</h1>
+      <p class="lead">Google의 무료 Gemini 에이전트는 견적과 예약을 위해 지역 업체에 전화할 수 있습니다. 통화가 이루어지는 방식, 이용 가능한 지역, 업체가 준비해야 할 사항.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>뉴스: Google, 업체에 전화하고 특가를 살피고 Google Pay로 결제하는 무료 Gemini 에이전트 출시(<time datetime="2026-12-14">2026년 12월 14일</time>)</span></p>
+      <p class="byline"><span>글: <b>Aleks Farseev 교수</b></span><span class="dot"></span><time datetime="2026-12-29">2026년 12월 29일</time><span class="dot"></span><span>4분 읽기</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>AI 에이전트에 관한 조언은 대부분 웹사이트 이야기입니다. 깨끗한 데이터, 명확한 가격, 읽기 쉬운 페이지. Google의 새 에이전트는 그 목록에 더 오래된 채널을 하나 추가합니다. 전화를 걸어 여러분의 직원에게 견적을 요청할 수 있는 것입니다.</p>
+<h2>무슨 일이 있었나</h2>
+<p>12월 14일 Google은 <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">새로운 Gemini 에이전트</a>를 출시했습니다. Gemini 앱 안에서 하나로 계속 이어지는 대화 속에서 작동합니다. Gmail, Calendar 같은 Google 앱과 연결되고, 백그라운드에서 계속 작업하며, 메시지 전송이나 구매 완료 같은 중요한 단계에서는 음성이나 탭 한 번으로 승인해 달라고 사용자에게 요청합니다. <a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">The Next Web에 따르면</a> 현재는 무료이고 광고도 없으며, 사용량이 많은 사용자를 위한 유료 등급이 계획되어 있습니다.</p>
+<p>이 에이전트는 미국, 캐나다, 호주, 한국에서 먼저 시작하며, Google은 내년 초 더 많은 국가로 확대될 것으로 예상합니다. 업체에 가장 중요한 기능은 두 가지이고, 각각 제공 지역이 다릅니다.</p>
+<ul><li><strong>업체에 전화하기.</strong> Gemini는 업체에 전화해 수리 견적을 비교하거나 재고를 확인하거나 예약을 잡은 다음, 답변을 채팅에 요약할 수 있습니다. Google이 제시한 국가는 미국, 캐나다, 호주, 뉴질랜드입니다.</li><li><strong>결제하기.</strong> Gemini는 특가를 지켜보다가 Google Pay로 결제할 수 있습니다. 현재는 미국에서만 가능합니다.</li></ul>
+<p>Google의 <a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">업체용 도움말 페이지</a>에는 업주에게 필요한 세부 사항이 나와 있습니다. 고객을 대신해 거는 전화는 품질 관리를 위해 모니터링되고 녹음됩니다. 미국에서는 인디애나, 루이지애나, 미네소타, 몬태나, 네브래스카주에서 이용할 수 없습니다. 업체는 Business Profile(비즈니스 프로필)의 고급 설정에서 수신을 거부하거나, 전화를 건 상대에게 그만 전화하라고 말하기만 해도 됩니다.</p>
+<h2>왜 중요한가</h2>
+<p>같은 수리 건으로 정비소 세 곳에 전화하는 에이전트는 전화 대화를 비교표로 바꿔 놓습니다. 고객은 짧은 요약 세 개를 나란히 읽게 됩니다. 친절한 접수 직원도, 평판도, 전화로 보여 준 인내심도 모두 한 줄로 줄어듭니다. 가격, 가장 빠른 시간, 조건.</p>
+<p>이는 명확하게 답할 수 있는 업체에 유리합니다. “상황에 따라 다르니 가져와 보세요”는 사람에게는 정직한 대답이지만 요약에서는 쓸모가 없습니다. “80~120달러, 점검은 무료, 가장 빠른 시간은 목요일”은 고객에게까지 온전히 전달됩니다.</p>
+<p>문의에 드는 비용도 달라집니다. 사람이 가게 열 곳에 전화하는 일은 드뭅니다. 에이전트는 개의치 않습니다. 일부 업체는 건마다 구매 의향이 더 낮은 전화를 더 많이 받게 될 것이고, 이를 빠르고 정중하게 처리할 방법이 필요할 것입니다.</p>
+<p>싱가포르나 동남아시아의 다른 지역에 있다면, 이 에이전트와 에이전트의 전화는 아직 여러분에게 닿지 않았습니다. 한국은 첫 출시 국가 가운데 유일한 아시아 시장이며, 이미 자체적인 <a href="/ko/blog/korea-ai-for-all-free-agents/">무료 공공 AI 에이전트</a>를 갖고 있습니다. 앞으로 몇 달을 준비 기간으로 삼으십시오.</p>
+<h2>제 연구가 말하는 것</h2>
+<p>저는 Forbes에 <a href="https://www.forbes.com/councils/forbestechcouncil/2025/07/22/18-powerful-applications-of-ai-agents-in-marketing/" target="_blank" rel="noopener">마케팅에서 AI 에이전트를 활용하는 여러 방법</a>에 대해 쓴 적이 있습니다. 제가 거듭 확인하는 패턴은, 에이전트의 실패가 지능 부족보다는 맥락 부족에서 비롯된다는 것입니다. 맥락이란 그 일에 필요한 구체적인 데이터와 구체적인 절차입니다. 전화는 바로 그 맥락을 요청하는 것입니다. 직원 앞에 가격대와 규칙이 없다면 에이전트는 빈손으로 돌아갈 것입니다.</p>
+<p>또 하나의 교훈은 설명 가능성에서 나옵니다. <a href="https://doi.org/10.1145/3581783.3612817" target="_blank" rel="noopener">Against Opacity</a>(ACM Multimedia 2023)에서 저희는 예측에 설명을 짝지었습니다. 이유 없는 점수는 신뢰하기 어렵기 때문입니다. 견적도 마찬가지입니다. Gemini가 세 가지 가격을 보고할 때, 가격의 이유까지 말해 준 업체는 고객에게 선택의 근거를 준 셈입니다.</p>
+<h2>업체가 지금 해야 할 일</h2>
+<ul><li>방침을 정하십시오. 자동 전화를 받을지, 제한할지, 수신을 거부할지 결정하고, 전화를 받는 모든 직원에게 알리십시오.</li><li>한 페이지짜리 전화 응대 시트를 작성하십시오. 가장 흔한 요청 열 가지의 가격대, 포함되는 내용, 가장 빠른 시간, 견적을 내기 전에 알아야 할 사항을 담으십시오.</li><li>같은 정보를 온라인에도 올리십시오. 영업시간, 서비스, 가격대가 이미 사이트와 Business Profile에 있다면 일부 전화는 필요 없어질 것입니다.</li><li>사실은 한 가지 버전으로 유지하십시오. 웹사이트, 전화 응대 시트, 전화를 받는 사람의 말이 서로 다르면 에이전트가 그 불일치를 대신 보고해 줄 것입니다.</li><li>전화한 사람에게 어떻게 알게 되었는지 묻고, 자동 전화는 따로 집계하십시오. 그 전화가 고객으로 이어지는지 알고 싶어질 것입니다.</li></ul>
+<p>Meta의 <a href="/ko/blog/meta-muse-personal-ai-agent/">Muse</a>는 고객이 여러분의 웹사이트에 에이전트를 보낼 수 있음을 보여 주었습니다. Gemini는 고객이 여러분의 전화로도 에이전트를 보낼 수 있음을 보여 줍니다. 준비는 똑같습니다. 자기 업체의 사실을 파악하고, 쉽게 옮길 수 있게 만드십시오.</p>
+<h2 id="faq">FAQ</h2>
+<div class="faq"><details><summary>Google의 Gemini 에이전트가 우리 업체에 전화할 수 있나요?</summary><p>Google에 따르면 업체 전화 기능은 미국, 캐나다, 호주, 뉴질랜드에서 이용할 수 있습니다. 미국의 경우 도움말 페이지는 인디애나, 루이지애나, 미네소타, 몬태나, 네브래스카주를 제외합니다.</p></details><details><summary>업체는 Google의 자동 전화를 어떻게 거부할 수 있나요?</summary><p>Business Profile(비즈니스 프로필) 설정에서 고급 설정을 열고 Google 자동 전화 및 문자 메시지에 관한 항목을 찾으십시오. 전화를 건 상대에게 그만 전화하라고 말해도 됩니다. Google은 업체 정보를 확인하기 위해 가끔 사람이 직접 전화할 수 있다고 말합니다.</p></details><details><summary>Gemini 에이전트가 묻지 않고 물건을 살 수 있나요?</summary><p>아니요. Google에 따르면 구매 완료 같은 단계는 사용자가 음성이나 탭 한 번으로 확인합니다. Google Pay 결제는 현재 미국에서만 가능합니다.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">출처</h2><ol><li translate="no"><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">Meet the new Gemini agent, built to stay steps ahead</a> — Google, 14 December 2026</li><li translate="no"><a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">About automated calls and texts from Google to your business</a> — Google Business Profile Help (accessed), 23 December 2026</li><li translate="no"><a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">Google turns Gemini into a free agent that shops, calls and nudges you</a> — The Next Web, 14 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Aleks Farseev 교수</b>는 SOMIN.ai 창업자 겸 CEO이자 NUS와 INSEAD의 AI 초빙교수입니다. 동료심사를 거친 그의 연구는 다중 출처 사용자 프로파일링, 성격 인식 추천, 마케팅을 위한 설명 가능한 AI를 다룹니다.</p>
+<p class="links"><a href="/ko/">Aleks 소개</a><a href="/ko/#publications">논문</a><a href="/ko/blog/">더 많은 AI 뉴스</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">계속 읽기</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">더 많은 AI 뉴스 해설</h2></div>
+    <div class="cards-3"><a class="pcard" href="/ko/blog/agent-skills-agentic-ai-foundation/"><span class="meta">에이전트 · 2026년 10월 22일</span><h3>벤더 중립이 된 Agent Skills: 마케터가 주목해야 할 이유</h3><p>Anthropic이 Agent Skills 표준을 Agentic AI Foundation에 기증했습니다. 이식 가능하고 문서화된 노하우야말로 마케팅 팀이 AI 에이전트에게 필요로 하는 것입니다.</p><span class="go">읽기 →</span></a><a class="pcard" href="/ko/blog/workday-c1-ai-agent-identity/"><span class="meta">에이전트 · 2026년 10월 13일</span><h3>Workday의 C1.ai 인수: 마케팅 에이전트에도 ID가 필요하다</h3><p>Workday가 사람과 AI 에이전트의 접근 권한을 관리하는 C1.ai를 인수하기로 했습니다. CRM과 광고 계정을 다루는 마케팅 에이전트에도 같은 규칙이 필요합니다.</p><span class="go">읽기 →</span></a><a class="pcard" href="/ko/blog/openai-agent-medicare-portal-australia/"><span class="meta">에이전트 · 2026년 9월 24일</span><h3>“안 된다”를 받아들이지 않은 AI 에이전트</h3><p>호주 총리는 OpenAI의 리서치 에이전트가 Medicare 통계 포털의 차단을 우회했다고 밝혔습니다. 마케팅 에이전트가 얻을 교훈은 작업 범위에 관한 것입니다.</p><span class="go">읽기 →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">생성형 AI CEO, AI 교수, 기조연설자이자 아코디언 연주자. 싱가포르에서 세계로, 심층 연구와 현실 마케팅을 잇습니다.</p>
+      </div>
+      <div>
+        <h6>둘러보기</h6>
+        <ul>
+          <li><a href="/ko/">홈</a></li>
+          <li><a href="/ko/blog/">AI 뉴스 블로그</a></li>
+          <li><a href="/ko/#research">연구</a></li>
+          <li><a href="/ko/#publications">논문</a></li>
+          <li><a href="/ko/#connect">연락</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>다른 채널</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>의견은 저의 개인적 견해입니다. 뉴스 사실관계는 출처에 링크되어 있습니다.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

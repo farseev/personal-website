@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Produtividade: alta de 20% nos setores expostos à IA. E agora? | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="O Economic Index de dezembro da Anthropic aponta crescimento mais rápido da produtividade nos setores dos EUA expostos à IA e nenhuma perda visível de empregos. Como as equipes de marketing devem lê-lo." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/anthropic-economic-index-december-2026-productivity/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Produtividade: alta de 20% nos setores expostos à IA. E agora? | Prof. Aleks Farseev" />
+<meta property="og:description" content="O Economic Index de dezembro da Anthropic aponta crescimento mais rápido da produtividade nos setores dos EUA expostos à IA e nenhuma perda visível de empregos. Como as equipes de marketing devem lê-lo." />
+<meta property="og:url" content="https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Prof. Aleks Farseev — notícias de IA, explicadas" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2027-01-01" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="Trabalho e competências" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Produtividade: alta de 20% nos setores expostos à IA. E agora? | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="O Economic Index de dezembro da Anthropic aponta crescimento mais rápido da produtividade nos setores dos EUA expostos à IA e nenhuma perda visível de empregos. Como as equipes de marketing devem lê-lo." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/#article","mainEntityOfPage":"https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/","url":"https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/","headline":"Produtividade: alta de 20% nos setores expostos à IA. E agora?","description":"O Economic Index de dezembro da Anthropic aponta crescimento mais rápido da produtividade nos setores dos EUA expostos à IA e nenhuma perda visível de empregos. Como as equipes de marketing devem lê-lo.","image":"https://farseev.com/og-image.png","inLanguage":"pt","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/pt/blog/#blog"},"articleSection":"Trabalho e competências","about":{"@type":"Thing","name":"A Anthropic publica seu relatório Economic Index de dezembro de 2026 sobre produtividade, empregos e salários"},"wordCount":886,"citation":[{"@type":"CreativeWork","name":"Anthropic Economic Index report: Undercurrents","url":"https://www.anthropic.com/research/economic-index-december-2026-report","publisher":"Anthropic","datePublished":"2026-12-15"}]},{"@type":"FAQPage","@id":"https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/#faq","mainEntity":[{"@type":"Question","name":"O que o Economic Index de dezembro de 2026 da Anthropic constatou?","acceptedAnswer":{"@type":"Answer","text":"A produtividade do trabalho nos setores dos EUA mais expostos à IA subiu mais de 20% desde o fim de 2022, contra 3% nos setores menos expostos. O relatório não encontrou aumento visível da diferença de desemprego entre os trabalhadores expostos e os demais."}},{"@type":"Question","name":"A IA fez o desemprego subir?","acceptedAnswer":{"@type":"Answer","text":"Não de forma visível, segundo este relatório. A diferença de desemprego entre os trabalhadores expostos à IA e os demais se manteve estável. Os autores dizem que o efeito geral sobre emprego e salários ainda não está claro."}},{"@type":"Question","name":"Até que ponto os números são confiáveis?","acceptedAnswer":{"@type":"Answer","text":"São úteis, mas limitados. Os autores dizem que a IA provavelmente não é a única causa do crescimento mais rápido da produtividade, e a pesquisa abrange usuários do Claude em planos pessoais. A Anthropic também fabrica o produto estudado."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://farseev.com/pt/"},{"@type":"ListItem","position":2,"name":"Notícias de IA","item":"https://farseev.com/pt/blog/"},{"@type":"ListItem","position":3,"name":"Produtividade: alta de 20% nos setores expostos à IA. E agora?","item":"https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/pt/","jobTitle":"Fundador e CEO da SOMIN.ai; professor convidado de IA","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/pt/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Principal"><a href="/pt/#about">Sobre</a><a href="/pt/#research">Pesquisa</a><a href="/pt/blog/" aria-current="page">Notícias de IA</a><a href="/pt/#talks">Palestras</a><a href="/pt/#connect">Contato</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="Idioma" translate="no"><option value="en" lang="en" data-href="/blog/anthropic-economic-index-december-2026-productivity/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/anthropic-economic-index-december-2026-productivity/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/anthropic-economic-index-december-2026-productivity/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/anthropic-economic-index-december-2026-productivity/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/anthropic-economic-index-december-2026-productivity/">한국어</option><option value="th" lang="th" data-href="/th/blog/anthropic-economic-index-december-2026-productivity/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/anthropic-economic-index-december-2026-productivity/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/anthropic-economic-index-december-2026-productivity/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/anthropic-economic-index-december-2026-productivity/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/anthropic-economic-index-december-2026-productivity/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/anthropic-economic-index-december-2026-productivity/">Filipino</option><option value="es" lang="es" data-href="/es/blog/anthropic-economic-index-december-2026-productivity/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/anthropic-economic-index-december-2026-productivity/">Français</option><option value="de" lang="de" data-href="/de/blog/anthropic-economic-index-december-2026-productivity/">Deutsch</option><option value="pt" lang="pt" selected>Português</option><option value="ar" lang="ar" data-href="/ar/blog/anthropic-economic-index-december-2026-productivity/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/anthropic-economic-index-december-2026-productivity/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="Trilha de navegação"><ol><li><a href="/pt/">Início</a></li><li><a href="/pt/blog/">Notícias de IA</a></li><li aria-current="page">Produtividade: alta de 20% nos setores expostos à IA. E agora?</li></ol></nav>
+      <p class="eyebrow">Notícias de IA, explicadas · Trabalho e competências</p>
+      <h1 class="h-display">Produtividade: alta de 20% nos setores expostos à IA. E agora?</h1>
+      <p class="lead">O Economic Index de dezembro da Anthropic aponta crescimento mais rápido da produtividade nos setores dos EUA expostos à IA e nenhuma perda visível de empregos. Como as equipes de marketing devem lê-lo.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>A notícia: a Anthropic publica seu relatório Economic Index de dezembro de 2026 sobre produtividade, empregos e salários (<time datetime="2026-12-15">15 de dezembro de 2026</time>)</span></p>
+      <p class="byline"><span>Por <b>Prof. Aleks Farseev</b></span><span class="dot"></span><time datetime="2027-01-01">1º de janeiro de 2027</time><span class="dot"></span><span>4 min de leitura</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>A primeira semana de trabalho de um novo ano é quando as equipes prometem “usar mais a IA”. O mais recente Economic Index da Anthropic é um bom texto para ler antes de fazer essa promessa. Ele traz números animadores e é de uma franqueza incomum sobre o quão pouco eles provam.</p>
+<h2>O que aconteceu</h2>
+<p>Em 15 de dezembro, a Anthropic publicou <a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">Undercurrents</a>, a nova edição do seu Economic Index, centrada no mercado de trabalho dos EUA. A produtividade do trabalho nos setores mais expostos à IA subiu mais de 20% desde o fim de 2022, contra 3% nos setores menos expostos. Os autores transformam isso em uma estimativa cautelosa: desde 2025, a IA pode ter acrescentado de 0,3 a 1 ponto percentual por ano ao crescimento da produtividade nos EUA.</p>
+<p>O temido efeito sobre os empregos não aparece nos totais. A diferença de desemprego entre os trabalhadores expostos e os demais se manteve estável, e o salário por hora evoluiu quase no mesmo passo nos dois grupos. Um quarto das empresas dos EUA agora declara usar IA no trabalho, ante 17% um ano antes.</p>
+<p>O relatório também pergunta aos trabalhadores. Entre os usuários do Claude em ocupações expostas, a parcela dos que dizem que a IA aumenta sua produtividade “muito” ou “enormemente” passou de 73% em abril para 84% em outubro. Em média, os trabalhadores disseram que a IA poderia fazer 44% de suas tarefas inteiramente sozinha, ante 36% antes.</p>
+<h2>Até onde confiar</h2>
+<p>As ressalvas estão no relatório, e elas importam. Os autores escrevem que a IA provavelmente não é a única causa do crescimento mais rápido. Eles escolheram 2025 como ponto de partida em parte depois de olhar os dados, e pontos de partida anteriores mostram uma mudança menor. A pesquisa abrange pessoas que usam o Claude em planos pessoais, então descreve melhor os entusiastas do que o escritório médio. A Anthropic também vende o produto que está medindo. Eu usaria a direção dos resultados e deixaria os decimais em paz.</p>
+<h2>Por que isso importa para o marketing</h2>
+<p>Um número pequeno chamou minha atenção. Entre os profissionais de vendas, <a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">34% das conversas de trabalho com o Claude</a> são sobre tarefas de computação, e apenas 6% são sobre vendas em si. As pessoas estão usando a IA para fazer coisas ao lado do seu trabalho: um script, uma planilha, uma pequena ferramenta. Eu esperaria um padrão parecido em muitas equipes de marketing, embora o relatório não meça isso.</p>
+<p>Isso tem dois lados. É uma boa notícia para um profissional de marketing que esperou três meses por um desenvolvedor. Também significa que o núcleo do trabalho, como decidir o que dizer, para quem e por quê, pode estar mudando muito menos do que as estatísticas de uso sugerem.</p>
+<p>Já escrevi sobre <a href="/pt/blog/anthropic-economic-scenarios-knowledge-work/">os três cenários da Anthropic para a economia</a> e sobre a distância entre o que a IA pode fazer e o que de fato se faz com ela, que vejo sobretudo como <a href="/pt/blog/claude-frontier-academy-ai-deployment-gap/">um problema de pessoas</a>. Este relatório é um primeiro olhar sobre essa distância em dados reais. Ela está diminuindo em alguns setores, e devagar.</p>
+<h2>O que minha pesquisa diz</h2>
+<p>Um número de produtividade diz que se produziu mais por hora. Não diz se o resultado prestava. Em publicidade, essa diferença é tudo, porque dez vezes mais criativos medianos são, em grande parte, dez vezes mais ruído. Nosso artigo no SIGIR 2026 sobre <a href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener">combater a homogeneização de conteúdo</a> trata desse problema: quando todos usam os mesmos assistentes, os textos começam a ficar parecidos.</p>
+<p>Por isso, eu acompanharia cada medida de produtividade de uma medida de qualidade. Em <a href="https://doi.org/10.1145/3746027.3758167" target="_blank" rel="noopener">MindFuse</a> (ACM Multimedia 2025), combinamos a pontuação de criativos com modelos de linguagem, para que o sistema produza ideias e também dê um motivo para preferir uma delas. A escolha continua sendo do profissional de marketing. Velocidade sem esse segundo passo só transfere a fila da produção para a aprovação.</p>
+<h2>Cinco resoluções para uma equipe de marketing</h2>
+<ul><li>Escolha três tarefas, não trinta. Prefira trabalhos frequentes, que tomem tempo de verdade e tenham um padrão claro do que é “bom”.</li><li>Meça antes de começar. Anote as horas e a taxa de erros por duas semanas, para que em março você tenha uma comparação, e não uma sensação.</li><li>Acompanhe a qualidade ao lado da velocidade. Para cada tarefa, decida quem confere o resultado e com base em quê.</li><li>Diga para que serve o tempo economizado. Se ninguém decidir, ele será preenchido com mais versões da mesma coisa.</li><li>Deixe as pessoas criarem pequenas ferramentas e mantenha uma lista delas. Alguém deve saber o que existe, em que dados cada uma mexe e quem cuida dela.</li></ul>
+<p>Os autores dizem que o efeito geral sobre empregos e salários ainda não está claro, e acho que essa é a resposta honesta. O que acontecer na sua equipe neste ano depende mais dessas cinco decisões do que de qualquer média nacional.</p>
+<h2 id="faq">Perguntas frequentes</h2>
+<div class="faq"><details><summary>O que o Economic Index de dezembro de 2026 da Anthropic constatou?</summary><p>A produtividade do trabalho nos setores dos EUA mais expostos à IA subiu mais de 20% desde o fim de 2022, contra 3% nos setores menos expostos. O relatório não encontrou aumento visível da diferença de desemprego entre os trabalhadores expostos e os demais.</p></details><details><summary>A IA fez o desemprego subir?</summary><p>Não de forma visível, segundo este relatório. A diferença de desemprego entre os trabalhadores expostos à IA e os demais se manteve estável. Os autores dizem que o efeito geral sobre emprego e salários ainda não está claro.</p></details><details><summary>Até que ponto os números são confiáveis?</summary><p>São úteis, mas limitados. Os autores dizem que a IA provavelmente não é a única causa do crescimento mais rápido da produtividade, e a pesquisa abrange usuários do Claude em planos pessoais. A Anthropic também fabrica o produto estudado.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Fontes</h2><ol><li translate="no"><a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">Anthropic Economic Index report: Undercurrents</a> — Anthropic, 15 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Prof. Aleks Farseev</b> é fundador e CEO da SOMIN.ai e professor convidado de IA na NUS e no INSEAD. Sua pesquisa revisada por pares abrange perfilamento de usuários multifonte, recomendação sensível à personalidade e IA explicável para marketing.</p>
+<p class="links"><a href="/pt/">Sobre Aleks</a><a href="/pt/#publications">Publicações</a><a href="/pt/blog/">Mais notícias de IA</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Continue lendo</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">Mais notícias de IA, explicadas</h2></div>
+    <div class="cards-3"><a class="pcard" href="/pt/blog/claude-frontier-academy-ai-deployment-gap/"><span class="meta">Trabalho e competências · 2 de outubro de 2026</span><h3>A lacuna de implantação da IA é um problema de pessoas</h3><p>A Anthropic destinou US$ 100 mi para formar 10.000 Frontier Deployed Engineers até 2027 com consultorias e bancos. Por que o marketing precisa da sua própria versão dessa função.</p><span class="go">Ler →</span></a><a class="pcard" href="/pt/blog/anthropic-economic-scenarios-knowledge-work/"><span class="meta">Trabalho e competências · 9 de setembro de 2026</span><h3>Três cenários econômicos da IA e o futuro dos empregos em marketing</h3><p>A Anthropic publicou três cenários para o efeito da IA na economia dos EUA até 2030, do moderado ao extremo. O que as conclusões sobre trabalho do conhecimento significam para carreiras em marketing.</p><span class="go">Ler →</span></a><a class="pcard" href="/pt/blog/meta-muse-interests-chat-ad-signals/"><span class="meta">Anúncios e IA para marketing · 18 de dezembro de 2026</span><h3>Muse Interests: a Meta transforma conversas com IA em sinais para anúncios</h3><p>O agente Muse, da Meta, agora pode compartilhar um resumo dos seus interesses com o Facebook e o Instagram. Os anúncios vêm depois, não antes de 31 de março. O que os anunciantes devem preparar.</p><span class="go">Ler →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">CEO de GenAI, professor de IA, palestrante keynote e acordeonista. Unindo pesquisa de ponta e marketing do mundo real, de Singapura para o mundo.</p>
+      </div>
+      <div>
+        <h6>Explore</h6>
+        <ul>
+          <li><a href="/pt/">Início</a></li>
+          <li><a href="/pt/blog/">Blog de notícias de IA</a></li>
+          <li><a href="/pt/#research">Pesquisa</a></li>
+          <li><a href="/pt/#publications">Publicações</a></li>
+          <li><a href="/pt/#connect">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Em outros lugares</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>As opiniões são minhas. Os fatos noticiados têm link para suas fontes.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>
