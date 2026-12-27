@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bot gửi 60% yêu cầu trang web. Ai đang đọc trang của bạn? | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Cloudflare cho biết bot tạo ra khoảng 60% yêu cầu trang web trên mạng lưới của hãng trong năm 2026. Cách phân biệt crawler, agent và con người, và những gì cần sửa trên trang của bạn." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Bot gửi 60% yêu cầu trang web. Ai đang đọc trang của bạn? | Prof. Aleks Farseev" />
+<meta property="og:description" content="Cloudflare cho biết bot tạo ra khoảng 60% yêu cầu trang web trên mạng lưới của hãng trong năm 2026. Cách phân biệt crawler, agent và con người, và những gì cần sửa trên trang của bạn." />
+<meta property="og:url" content="https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Prof. Aleks Farseev — Tin AI, giải thích" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-31" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="Tìm kiếm AI" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Bot gửi 60% yêu cầu trang web. Ai đang đọc trang của bạn? | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Cloudflare cho biết bot tạo ra khoảng 60% yêu cầu trang web trên mạng lưới của hãng trong năm 2026. Cách phân biệt crawler, agent và con người, và những gì cần sửa trên trang của bạn." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/#article","mainEntityOfPage":"https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/","url":"https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/","headline":"Bot gửi 60% yêu cầu trang web. Ai đang đọc trang của bạn?","description":"Cloudflare cho biết bot tạo ra khoảng 60% yêu cầu trang web trên mạng lưới của hãng trong năm 2026. Cách phân biệt crawler, agent và con người, và những gì cần sửa trên trang của bạn.","image":"https://farseev.com/og-image.png","inLanguage":"vi","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/vi/blog/#blog"},"articleSection":"Tìm kiếm AI","about":{"@type":"Thing","name":"Báo cáo Year in Review 2026 của Cloudflare cho thấy lưu lượng tự động tăng 94% và bot gửi khoảng 60% yêu cầu HTML"},"wordCount":822,"citation":[{"@type":"CreativeWork","name":"Cloudflare Publishes Top Internet Trends for 2026","url":"https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html","publisher":"Cloudflare (Business Wire)","datePublished":"2026-12-16"},{"@type":"CreativeWork","name":"Cloudflare Radar 2026: Bots Outnumber Humans","url":"https://infoq.com/news/2026/12/cloudflare-radar-2026/","publisher":"InfoQ","datePublished":"2026-12-26"},{"@type":"CreativeWork","name":"Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network","url":"https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/","publisher":"Unite.AI","datePublished":"2026-12-16"}]},{"@type":"FAQPage","@id":"https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/#faq","mainEntity":[{"@type":"Question","name":"Bot chiếm tỷ lệ bao nhiêu trong lưu lượng web năm 2026?","acceptedAnswer":{"@type":"Answer","text":"Cloudflare cho biết bot gửi khoảng 60% yêu cầu trang web trên mạng lưới của hãng trong năm 2026. Con số này đếm yêu cầu chứ không đếm khách truy cập, và nó mô tả mạng lưới của Cloudflare, không phải toàn bộ internet."}},{"@type":"Question","name":"Crawler huấn luyện AI và AI agent khác nhau thế nào?","acceptedAnswer":{"@type":"Answer","text":"Crawler huấn luyện thu thập các trang để xây dựng mô hình. Agent thời gian thực tải một trang vì có người vừa đặt câu hỏi. Trong tháng 11, crawler huấn luyện tạo ra khoảng 18% yêu cầu của bot đã xác minh trên mạng lưới của Cloudflare, còn agent thời gian thực khoảng 1%."}},{"@type":"Question","name":"Tôi có nên chặn AI crawler khỏi trang web của mình không?","acceptedAnswer":{"@type":"Answer","text":"Còn tùy nội dung của bạn dùng để làm gì. Nếu bạn muốn các trợ lý AI biết và mô tả thương hiệu của mình, việc chặn có thể gây bất lợi cho bạn. Nếu bạn bán chính nội dung đó, việc chặn có thể hợp lý. Hãy quyết định cho từng loại crawler, không phải cho mọi bot cùng một lúc."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://farseev.com/vi/"},{"@type":"ListItem","position":2,"name":"Tin AI","item":"https://farseev.com/vi/blog/"},{"@type":"ListItem","position":3,"name":"Bot gửi 60% yêu cầu trang web. Ai đang đọc trang của bạn?","item":"https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/vi/","jobTitle":"Nhà sáng lập kiêm CEO SOMIN.ai; Giáo sư thỉnh giảng về AI","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/vi/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Nội dung chính"><a href="/vi/#about">Giới thiệu</a><a href="/vi/#research">Nghiên cứu</a><a href="/vi/blog/" aria-current="page">Tin AI</a><a href="/vi/#talks">Bài nói</a><a href="/vi/#connect">Kết nối</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="Ngôn ngữ" translate="no"><option value="en" lang="en" data-href="/blog/cloudflare-2026-bots-web-page-requests/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/cloudflare-2026-bots-web-page-requests/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/cloudflare-2026-bots-web-page-requests/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/cloudflare-2026-bots-web-page-requests/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/cloudflare-2026-bots-web-page-requests/">한국어</option><option value="th" lang="th" data-href="/th/blog/cloudflare-2026-bots-web-page-requests/">ไทย</option><option value="vi" lang="vi" selected>Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/cloudflare-2026-bots-web-page-requests/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/cloudflare-2026-bots-web-page-requests/">Filipino</option><option value="es" lang="es" data-href="/es/blog/cloudflare-2026-bots-web-page-requests/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/cloudflare-2026-bots-web-page-requests/">Français</option><option value="de" lang="de" data-href="/de/blog/cloudflare-2026-bots-web-page-requests/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/cloudflare-2026-bots-web-page-requests/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/cloudflare-2026-bots-web-page-requests/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/cloudflare-2026-bots-web-page-requests/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="Đường dẫn"><ol><li><a href="/vi/">Trang chủ</a></li><li><a href="/vi/blog/">Tin AI</a></li><li aria-current="page">Bot gửi 60% yêu cầu trang web. Ai đang đọc trang của bạn?</li></ol></nav>
+      <p class="eyebrow">Tin AI, giải thích · Tìm kiếm AI</p>
+      <h1 class="h-display">Bot gửi 60% yêu cầu trang web. Ai đang đọc trang của bạn?</h1>
+      <p class="lead">Cloudflare cho biết bot tạo ra khoảng 60% yêu cầu trang web trên mạng lưới của hãng trong năm 2026. Cách phân biệt crawler, agent và con người, và những gì cần sửa trên trang của bạn.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>Tin tức: Báo cáo Year in Review 2026 của Cloudflare cho thấy lưu lượng tự động tăng 94% và bot gửi khoảng 60% yêu cầu HTML (<time datetime="2026-12-16">16 tháng 12, 2026</time>)</span></p>
+      <p class="byline"><span>Tác giả: <b>Prof. Aleks Farseev</b></span><span class="dot"></span><time datetime="2026-12-31">31 tháng 12, 2026</time><span class="dot"></span><span>4 phút đọc</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>Nếu trang web của bạn có một cánh cửa chính gắn máy đếm, phần lớn những tiếng lách cách trong năm nay hẳn đến từ máy móc. Đó là tiêu điểm trong báo cáo nhìn lại năm 2026 của Cloudflare. Phần hữu ích hơn nằm bên dưới: máy móc ghé thăm vì những lý do khác nhau, và mỗi lý do đòi hỏi một điều khác nhau ở trang của bạn.</p>
+<h2>Điều gì đã xảy ra</h2>
+<p>Ngày 16 tháng 12, <a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare công bố báo cáo thường niên</a> về lưu lượng trên mạng lưới của mình. Bot gửi khoảng ba trong năm yêu cầu trang web. Lưu lượng tự động tăng 94% trong năm, còn hoạt động của con người tăng 27%. Theo lời Lai Yi Ohlsen, người phụ trách Cloudflare Radar, "Con người đâu có rời bữa tiệc."</p>
+<p><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">Bản tóm tắt của InfoQ</a> phân tích nhóm bot đã xác minh, tức các crawler gắn với một đơn vị vận hành đã biết. Trong tháng 11, crawler tìm kiếm chiếm khoảng 19% số yêu cầu của nhóm này, không tính Googlebot trong phần đó, và crawler huấn luyện AI chiếm khoảng 18%. Agent thời gian thực, loại tải một trang vì có người vừa đặt câu hỏi, là phần nhỏ nhất với 1%.</p>
+<p>Một nghiên cứu riêng của Cloudflare, <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">được Unite.AI mô tả</a>, xem xét sự lãng phí. Trong hai tuần của tháng 11, 32% yêu cầu của crawler lặp lại những việc đã được làm trước đó.</p>
+<p>Có một điều cần thận trọng với tất cả những con số này. Chúng mô tả mạng lưới của Cloudflare, và các tỷ lệ tăng trưởng được tính từ một tập hợp trang có lưu lượng ổn định. Cơ cấu lưu lượng của riêng bạn có thể trông rất khác.</p>
+<h2>Vì sao điều này quan trọng</h2>
+<p>Marketer thường nghe "bot" là nghĩ đến gian lận. Gian lận có tồn tại, nhưng những con số này chủ yếu nói về một kiểu độc giả khác. Crawler tìm kiếm quyết định liệu người ta có tìm thấy bạn không. Crawler huấn luyện quyết định liệu một mô hình trong tương lai có từng nghe về bạn không. Agent thời gian thực, chẳng hạn loại tải trang cho <a href="/vi/blog/meta-muse-personal-ai-agent/">một trợ lý cá nhân như Muse</a>, đang thay mặt một khách hàng vào đúng thời điểm đó.</p>
+<p>Nhóm cuối cùng này rất nhỏ, và tôi sẽ theo dõi nó sát nhất. Một nghìn lượt ghé thăm của crawler huấn luyện có thể chẳng bao giờ liên quan đến một đơn hàng. Một lượt ghé thăm của agent có thể là toàn bộ giai đoạn tìm hiểu của một lần mua. Chúng ta đã thấy từ <a href="/vi/blog/adobe-ai-traffic-retail-conversion-2026/">dữ liệu bán lẻ của Adobe</a> rằng những người đến từ câu trả lời AI có tỷ lệ chuyển đổi tốt.</p>
+<p>Còn có một vấn đề báo cáo rất đơn giản. Nếu dashboard đếm yêu cầu thay vì đếm người, một năm bot tăng trưởng sẽ trông như một năm thành công.</p>
+<h2>Nghiên cứu của tôi nói gì</h2>
+<p>Biết ai đứng sau một tài khoản hay một lượt truy cập là câu hỏi cũ trong lĩnh vực của tôi. Trong <a href="https://doi.org/10.1007/978-3-030-13283-5_9" target="_blank" rel="noopener">nghiên cứu của chúng tôi tại EGOSE 2018</a>, chúng tôi tìm hiểu cách phân biệt tài khoản cá nhân, tổ chức và người nổi tiếng trên mạng xã hội. Động lực là bạn không thể diễn giải đúng hành vi nếu không biết loại chủ thể nào tạo ra nó. Lưu lượng web giờ đã đi đến đúng điểm đó. "Lượt truy cập" là một hỗn hợp, và con số trung bình của một hỗn hợp chẳng mô tả ai cả.</p>
+<p>Điều này cũng củng cố một ý tôi từng lập luận trên e27 về <a href="https://e27.co/every-dashboard-is-green-so-why-cant-anyone-say-what-worked-20261012/" target="_blank" rel="noopener">những dashboard màu xanh trong khi không ai nói được điều gì đã hiệu quả</a>. Hãy tách các chủ thể ra trước, rồi mới hỏi nội dung của bạn đã đạt được gì.</p>
+<h2>Nên làm gì với từng loại khách ghé thăm</h2>
+<ul><li><strong>Con người.</strong> Báo cáo riêng nhóm này, dùng công cụ phân tích có lọc các bot đã biết. Hãy để đây là con số duy nhất được gọi là "khách truy cập" trong báo cáo quản trị.</li><li><strong>Crawler tìm kiếm.</strong> Giữ sitemap luôn cập nhật, các trang quan trọng tải nhanh và có liên kết dẫn tới. Được thu thập dữ liệu tốt vẫn là tấm vé vào cửa để được tìm thấy.</li><li><strong>Crawler huấn luyện.</strong> Hãy quyết định có chủ đích. Cho phép chúng có thể giúp các mô hình tương lai mô tả về bạn. Chặn chúng bảo vệ nội dung mà bạn bán. Ghi lại quyết định, kèm lý do và người chịu trách nhiệm.</li><li><strong>Agent thời gian thực.</strong> Đặt giá, tình trạng hàng, thông số và chính sách ở dạng văn bản thuần trên trang. Một agent không tìm thấy câu trả lời sẽ lấy nó từ người khác.</li><li><strong>Những lần lặp lãng phí.</strong> Hỏi lập trình viên của bạn về ngày Last-Modified. <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Unite.AI cho biết</a> chỉ 16% số trang được gửi đến crawler từ chính máy chủ của nhà xuất bản có ngày này. Một ngày chính xác cho crawler biết rằng không có gì thay đổi.</li></ul>
+<p>Bạn có thể làm bước đầu tiên ngay tuần này. Hãy đề nghị người vận hành trang của bạn cung cấp nhật ký máy chủ hoặc CDN trong một tháng, phân theo năm nhóm nói trên. Với nhiều đội ngũ, đó sẽ là bức tranh trung thực đầu tiên về khán giả của họ.</p>
+<h2 id="faq">Câu hỏi thường gặp</h2>
+<div class="faq"><details><summary>Bot chiếm tỷ lệ bao nhiêu trong lưu lượng web năm 2026?</summary><p>Cloudflare cho biết bot gửi khoảng 60% yêu cầu trang web trên mạng lưới của hãng trong năm 2026. Con số này đếm yêu cầu chứ không đếm khách truy cập, và nó mô tả mạng lưới của Cloudflare, không phải toàn bộ internet.</p></details><details><summary>Crawler huấn luyện AI và AI agent khác nhau thế nào?</summary><p>Crawler huấn luyện thu thập các trang để xây dựng mô hình. Agent thời gian thực tải một trang vì có người vừa đặt câu hỏi. Trong tháng 11, crawler huấn luyện tạo ra khoảng 18% yêu cầu của bot đã xác minh trên mạng lưới của Cloudflare, còn agent thời gian thực khoảng 1%.</p></details><details><summary>Tôi có nên chặn AI crawler khỏi trang web của mình không?</summary><p>Còn tùy nội dung của bạn dùng để làm gì. Nếu bạn muốn các trợ lý AI biết và mô tả thương hiệu của mình, việc chặn có thể gây bất lợi cho bạn. Nếu bạn bán chính nội dung đó, việc chặn có thể hợp lý. Hãy quyết định cho từng loại crawler, không phải cho mọi bot cùng một lúc.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Nguồn</h2><ol><li translate="no"><a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare Publishes Top Internet Trends for 2026</a> — Cloudflare (Business Wire), 16 December 2026</li><li translate="no"><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">Cloudflare Radar 2026: Bots Outnumber Humans</a> — InfoQ, 26 December 2026</li><li translate="no"><a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network</a> — Unite.AI, 16 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Prof. Aleks Farseev</b> là nhà sáng lập kiêm CEO của SOMIN.ai và Giáo sư thỉnh giảng về AI tại NUS và INSEAD. Các nghiên cứu bình duyệt của ông bao gồm lập hồ sơ người dùng đa nguồn, gợi ý có nhận biết tính cách và AI có khả năng giải thích cho marketing.</p>
+<p class="links"><a href="/vi/">Về Aleks</a><a href="/vi/#publications">Công bố khoa học</a><a href="/vi/blog/">Thêm tin AI</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Đọc tiếp</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">Thêm tin AI, được giải thích</h2></div>
+    <div class="cards-3"><a class="pcard" href="/vi/blog/ai-answer-ads-wpp-media-forecast-2027/"><span class="meta">Tìm kiếm AI · 7 tháng 12, 2026</span><h3>Quảng cáo trong câu trả lời AI: Đọc dự báo 2027 của WPP Media</h3><p>WPP Media dự kiến quảng cáo trong câu trả lời AI sẽ tăng từ 9,8 tỷ US$ năm 2026 lên 22,9 tỷ US$ năm 2027. Con số này bao gồm những gì và nên lập ngân sách quanh nó ra sao.</p><span class="go">Đọc →</span></a><a class="pcard" href="/vi/blog/adobe-ai-traffic-retail-conversion-2026/"><span class="meta">Tìm kiếm AI · 29 tháng 10, 2026</span><h3>Adobe: Lưu lượng từ AI nay chuyển đổi tốt hơn các lượt truy cập khác</h3><p>Adobe cho biết các lượt truy cập từ AI đến nhà bán lẻ Mỹ trong tháng 9 có tỷ lệ chuyển đổi cao hơn 90% so với lưu lượng khác. Vì sao câu trả lời AI đã trở thành một kênh, và nên làm gì.</p><span class="go">Đọc →</span></a><a class="pcard" href="/vi/blog/google-ai-mode-ads-singapore-expansion/"><span class="meta">Tìm kiếm AI · 28 tháng 10, 2026</span><h3>Quảng cáo trong Google AI Mode đến Singapore và nhiều thị trường khác</h3><p>Google đang mở rộng quảng cáo trong AI Mode ra mười thị trường, gồm Singapore, Malaysia và Philippines. Điều gì thay đổi khi quảng cáo nằm ngay trong câu trả lời.</p><span class="go">Đọc →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">CEO GenAI, Giáo sư AI, diễn giả chính và nghệ sĩ accordion. Kết nối nghiên cứu chuyên sâu với marketing thực tế, từ Singapore ra thế giới.</p>
+      </div>
+      <div>
+        <h6>Khám phá</h6>
+        <ul>
+          <li><a href="/vi/">Trang chủ</a></li>
+          <li><a href="/vi/blog/">Blog tin tức AI</a></li>
+          <li><a href="/vi/#research">Nghiên cứu</a></li>
+          <li><a href="/vi/#publications">Công bố khoa học</a></li>
+          <li><a href="/vi/#connect">Liên hệ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Nơi khác</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>Quan điểm là của riêng tôi. Các dữ kiện tin tức đều dẫn link đến nguồn.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

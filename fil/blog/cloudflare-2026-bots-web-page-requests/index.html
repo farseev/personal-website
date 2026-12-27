@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>60% ng mga Web Page Request ay Galing sa mga Bot. Sino ang Nagbabasa ng Iyong Site? | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Ayon sa Cloudflare, mga bot ang gumawa ng humigit-kumulang 60% ng mga web page request sa network nito noong 2026. Paano makikilala ang mga crawler, agent at tao, at ano ang dapat ayusin sa iyong site." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="60% ng mga Web Page Request ay Galing sa mga Bot. Sino ang Nagbabasa ng Iyong Site? | Prof. Aleks Farseev" />
+<meta property="og:description" content="Ayon sa Cloudflare, mga bot ang gumawa ng humigit-kumulang 60% ng mga web page request sa network nito noong 2026. Paano makikilala ang mga crawler, agent at tao, at ano ang dapat ayusin sa iyong site." />
+<meta property="og:url" content="https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Prof. Aleks Farseev — Balitang AI, ipinaliwanag" />
+<meta property="og:locale" content="tl_PH" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-31" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="AI search" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="60% ng mga Web Page Request ay Galing sa mga Bot. Sino ang Nagbabasa ng Iyong Site? | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Ayon sa Cloudflare, mga bot ang gumawa ng humigit-kumulang 60% ng mga web page request sa network nito noong 2026. Paano makikilala ang mga crawler, agent at tao, at ano ang dapat ayusin sa iyong site." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/#article","mainEntityOfPage":"https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/","url":"https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/","headline":"60% ng mga Web Page Request ay Galing sa mga Bot. Sino ang Nagbabasa ng Iyong Site?","description":"Ayon sa Cloudflare, mga bot ang gumawa ng humigit-kumulang 60% ng mga web page request sa network nito noong 2026. Paano makikilala ang mga crawler, agent at tao, at ano ang dapat ayusin sa iyong site.","image":"https://farseev.com/og-image.png","inLanguage":"fil","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/fil/blog/#blog"},"articleSection":"AI search","about":{"@type":"Thing","name":"Natuklasan ng 2026 Year in Review ng Cloudflare na lumago nang 94% ang automated traffic at nagpadala ang mga bot ng humigit-kumulang 60% ng mga HTML request"},"wordCount":822,"citation":[{"@type":"CreativeWork","name":"Cloudflare Publishes Top Internet Trends for 2026","url":"https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html","publisher":"Cloudflare (Business Wire)","datePublished":"2026-12-16"},{"@type":"CreativeWork","name":"Cloudflare Radar 2026: Bots Outnumber Humans","url":"https://infoq.com/news/2026/12/cloudflare-radar-2026/","publisher":"InfoQ","datePublished":"2026-12-26"},{"@type":"CreativeWork","name":"Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network","url":"https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/","publisher":"Unite.AI","datePublished":"2026-12-16"}]},{"@type":"FAQPage","@id":"https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/#faq","mainEntity":[{"@type":"Question","name":"Anong bahagi ng web traffic ang galing sa mga bot sa 2026?","acceptedAnswer":{"@type":"Answer","text":"Ayon sa Cloudflare, nagpadala ang mga bot ng humigit-kumulang 60% ng mga request para sa mga web page sa network nito noong 2026. Mga request ang binibilang nito at hindi mga bisita, at inilalarawan nito ang network ng Cloudflare, hindi ang buong internet."}},{"@type":"Question","name":"Ano ang pagkakaiba ng AI training crawler at AI agent?","acceptedAnswer":{"@type":"Answer","text":"Nangongolekta ng mga page ang training crawler upang bumuo ng modelo. Kumukuha naman ng page ang real-time agent dahil may katatanong lang. Noong Nobyembre, gumawa ang mga training crawler ng humigit-kumulang 18% ng mga request ng verified bot sa network ng Cloudflare, at ang mga real-time agent ng humigit-kumulang 1%."}},{"@type":"Question","name":"Dapat ko bang i-block ang mga AI crawler sa aking website?","acceptedAnswer":{"@type":"Answer","text":"Depende ito sa kung para saan ang iyong content. Kung gusto mong makilala at mailarawan ng mga AI assistant ang iyong brand, maaaring makasama sa iyo ang pag-block. Kung ang mismong content ang ibinebenta mo, maaaring may katuturan ang pag-block. Magpasya para sa bawat uri ng crawler, hindi para sa lahat ng bot nang sabay-sabay."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://farseev.com/fil/"},{"@type":"ListItem","position":2,"name":"Balitang AI","item":"https://farseev.com/fil/blog/"},{"@type":"ListItem","position":3,"name":"60% ng mga Web Page Request ay Galing sa mga Bot. Sino ang Nagbabasa ng Iyong Site?","item":"https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/fil/","jobTitle":"Founder at CEO ng SOMIN.ai; Guest Professor sa AI","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/fil/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Pangunahin"><a href="/fil/#about">Tungkol</a><a href="/fil/#research">Pananaliksik</a><a href="/fil/blog/" aria-current="page">Balitang AI</a><a href="/fil/#talks">Mga Talk</a><a href="/fil/#connect">Kumonekta</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="Wika" translate="no"><option value="en" lang="en" data-href="/blog/cloudflare-2026-bots-web-page-requests/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/cloudflare-2026-bots-web-page-requests/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/cloudflare-2026-bots-web-page-requests/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/cloudflare-2026-bots-web-page-requests/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/cloudflare-2026-bots-web-page-requests/">한국어</option><option value="th" lang="th" data-href="/th/blog/cloudflare-2026-bots-web-page-requests/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/cloudflare-2026-bots-web-page-requests/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/cloudflare-2026-bots-web-page-requests/">हिन्दी</option><option value="fil" lang="fil" selected>Filipino</option><option value="es" lang="es" data-href="/es/blog/cloudflare-2026-bots-web-page-requests/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/cloudflare-2026-bots-web-page-requests/">Français</option><option value="de" lang="de" data-href="/de/blog/cloudflare-2026-bots-web-page-requests/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/cloudflare-2026-bots-web-page-requests/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/cloudflare-2026-bots-web-page-requests/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/cloudflare-2026-bots-web-page-requests/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/fil/">Home</a></li><li><a href="/fil/blog/">Balitang AI</a></li><li aria-current="page">60% ng mga Web Page Request ay Galing sa mga Bot. Sino ang Nagbabasa ng Iyong Site?</li></ol></nav>
+      <p class="eyebrow">Balitang AI, ipinaliwanag · AI search</p>
+      <h1 class="h-display">60% ng mga Web Page Request ay Galing sa mga Bot. Sino ang Nagbabasa ng Iyong Site?</h1>
+      <p class="lead">Ayon sa Cloudflare, mga bot ang gumawa ng humigit-kumulang 60% ng mga web page request sa network nito noong 2026. Paano makikilala ang mga crawler, agent at tao, at ano ang dapat ayusin sa iyong site.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>Ang balita: Natuklasan ng 2026 Year in Review ng Cloudflare na lumago nang 94% ang automated traffic at nagpadala ang mga bot ng humigit-kumulang 60% ng mga HTML request (<time datetime="2026-12-16">16 Disyembre 2026</time>)</span></p>
+      <p class="byline"><span>Ni <b>Prof. Aleks Farseev</b></span><span class="dot"></span><time datetime="2026-12-31">31 Disyembre 2026</time><span class="dot"></span><span>4 na minutong basa</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>Kung may pintuan sa harap ang iyong website at may counter ito, mga makina ang pinagmulan ng karamihan ng mga nabilang nito ngayong taon. Iyan ang pangunahing balita ng pagbabalik-tanaw ng Cloudflare sa 2026. Nasa ilalim nito ang mas kapaki-pakinabang na bahagi: iba-iba ang dahilan ng pagdating ng mga makina, at may ibang hinihingi sa iyong site ang bawat dahilan.</p>
+<h2>Ano ang nangyari</h2>
+<p>Noong 16 Disyembre, <a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">inilathala ng Cloudflare ang taunang review nito</a> ng traffic sa network nito. Mga bot ang nagpadala ng humigit-kumulang tatlo sa bawat limang request para sa mga web page. Lumago nang 94% ang automated traffic sa loob ng taon, habang lumago nang 27% ang aktibidad ng tao. Sa mga salita ni Lai Yi Ohlsen, na namumuno sa Cloudflare Radar, "Hindi umalis sa party ang mga tao."</p>
+<p>Hinihimay ng <a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">buod ng InfoQ</a> ang mga verified bot, ibig sabihin, ang mga crawler na nakaugnay sa isang kilalang operator. Noong Nobyembre, bumuo ang mga search crawler ng humigit-kumulang 19% ng kanilang mga request, na hindi kasama ang Googlebot sa bahaging iyon, at ang mga AI training crawler ng humigit-kumulang 18%. Ang mga real-time agent, na kumukuha ng page dahil may taong katatanong lang, ang pinakamaliit na bahagi sa 1%.</p>
+<p>Tiningnan ng isang hiwalay na pag-aaral ng Cloudflare, <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">na inilarawan ng Unite.AI</a>, ang pagsasayang. Sa loob ng dalawang linggo noong Nobyembre, 32% ng mga request ng crawler ang umulit ng trabahong nagawa na.</p>
+<p>Isang babala ang angkop sa lahat ng ito. Inilalarawan ng mga numero ang network ng Cloudflare, at nagmula ang mga growth rate sa isang hanay ng mga site na may matatag na traffic. Maaaring ibang-iba ang hitsura ng sarili mong traffic mix.</p>
+<h2>Bakit ito mahalaga</h2>
+<p>Kapag narinig ng mga marketer ang "bot", madalas na fraud ang naiisip nila. May fraud nga, ngunit karamihan sa mga numerong ito ay tungkol sa ibang uri ng mga mambabasa. Ang search crawler ang nagpapasya kung mahahanap ka. Ang training crawler ang nagpapasya kung makikilala ka ng isang modelo sa hinaharap. Ang isang real-time agent, gaya ng kumukuha ng page para sa <a href="/fil/blog/meta-muse-personal-ai-agent/">isang personal assistant tulad ng Muse</a>, ay kumakatawan sa isang customer sa sandaling iyon.</p>
+<p>Napakaliit ng huling grupong iyon, at ito ang babantayan ko nang pinakamabuti. Maaaring hindi kailanman makaapekto sa isang benta ang isang libong pagbisita ng training crawler. Ang isang pagbisita ng agent ay maaaring iyon na ang buong research phase ng isang pagbili. Nakita na natin mula sa <a href="/fil/blog/adobe-ai-traffic-retail-conversion-2026/">retail data ng Adobe</a> na mahusay mag-convert ang mga taong galing sa mga sagot ng AI.</p>
+<p>May simpleng problema rin sa reporting. Kung mga request ang binibilang ng isang dashboard sa halip na mga tao, magmumukhang taon ng tagumpay ang isang taon ng pagdami ng mga bot.</p>
+<h2>Ang sinasabi ng aking pananaliksik</h2>
+<p>Lumang tanong na sa aking larangan ang pag-alam kung sino ang nasa likod ng isang account o pagbisita. Sa <a href="https://doi.org/10.1007/978-3-030-13283-5_9" target="_blank" rel="noopener">aming gawain sa EGOSE 2018</a>, pinag-aralan namin kung paano makikilala ang pagkakaiba ng mga personal, pang-organisasyon at celebrity account sa social media. Ang motibasyon ay hindi mo mabibigyan ng tamang interpretasyon ang isang pag-uugali kung hindi mo alam kung anong uri ng aktor ang gumawa nito. Umabot na ngayon sa parehong punto ang web traffic. Isang halo ang "mga pagbisita", at walang sinumang inilalarawan ang average ng isang halo.</p>
+<p>Sinusuportahan din nito ang isang bagay na iginiit ko sa e27 tungkol sa <a href="https://e27.co/every-dashboard-is-green-so-why-cant-anyone-say-what-worked-20261012/" target="_blank" rel="noopener">mga dashboard na berde habang walang makapagsabi kung ano ang gumana</a>. Paghiwa-hiwalayin muna ang mga aktor, at saka lamang itanong kung ano ang nakamit ng iyong content.</p>
+<h2>Ano ang gagawin sa bawat uri ng bisita</h2>
+<ul><li><strong>Mga tao.</strong> Iulat sila nang hiwalay, gamit ang analytics na nagsasala ng mga kilalang bot. Ito lamang ang numerong dapat tawaging "mga bisita" sa isang management report.</li><li><strong>Mga search crawler.</strong> Panatilihing updated ang sitemap at mabilis at naka-link ang mahahalagang page. Ang mahusay na pag-crawl sa iyong site pa rin ang entry ticket para mahanap ka.</li><li><strong>Mga training crawler.</strong> Magpasya nang sadya. Ang pagpayag sa mga ito ay maaaring makatulong sa mga modelo sa hinaharap na ilarawan ka. Pinoprotektahan ng pag-block sa mga ito ang content na ibinebenta mo. Isulat ang desisyon, kasama ang dahilan at kung sino ang may pananagutan.</li><li><strong>Mga real-time agent.</strong> Ilagay sa plain text sa page ang mga presyo, availability, specification at polisiya. Ang agent na hindi makahanap ng sagot ay kukuha nito sa iba.</li><li><strong>Mga sayang na pag-uulit.</strong> Itanong sa iyong developer ang tungkol sa Last-Modified date. <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Iniuulat ng Unite.AI</a> na 16% lamang ng mga page na ipinadala sa mga crawler mula sa sariling server ng publisher ang may ganito. Sinasabi ng tumpak na petsa sa crawler na walang nagbago.</li></ul>
+<p>Magagawa mo ang unang hakbang ngayong linggo. Hilingin sa nagpapatakbo ng iyong site ang isang buwang log ng server o CDN, na pinagbukod-bukod sa limang grupong iyon. Para sa maraming team, ito ang magiging unang tapat na larawan ng kanilang audience.</p>
+<h2 id="faq">FAQ</h2>
+<div class="faq"><details><summary>Anong bahagi ng web traffic ang galing sa mga bot sa 2026?</summary><p>Ayon sa Cloudflare, nagpadala ang mga bot ng humigit-kumulang 60% ng mga request para sa mga web page sa network nito noong 2026. Mga request ang binibilang nito at hindi mga bisita, at inilalarawan nito ang network ng Cloudflare, hindi ang buong internet.</p></details><details><summary>Ano ang pagkakaiba ng AI training crawler at AI agent?</summary><p>Nangongolekta ng mga page ang training crawler upang bumuo ng modelo. Kumukuha naman ng page ang real-time agent dahil may katatanong lang. Noong Nobyembre, gumawa ang mga training crawler ng humigit-kumulang 18% ng mga request ng verified bot sa network ng Cloudflare, at ang mga real-time agent ng humigit-kumulang 1%.</p></details><details><summary>Dapat ko bang i-block ang mga AI crawler sa aking website?</summary><p>Depende ito sa kung para saan ang iyong content. Kung gusto mong makilala at mailarawan ng mga AI assistant ang iyong brand, maaaring makasama sa iyo ang pag-block. Kung ang mismong content ang ibinebenta mo, maaaring may katuturan ang pag-block. Magpasya para sa bawat uri ng crawler, hindi para sa lahat ng bot nang sabay-sabay.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Mga Source</h2><ol><li translate="no"><a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare Publishes Top Internet Trends for 2026</a> — Cloudflare (Business Wire), 16 December 2026</li><li translate="no"><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">Cloudflare Radar 2026: Bots Outnumber Humans</a> — InfoQ, 26 December 2026</li><li translate="no"><a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network</a> — Unite.AI, 16 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p>Si <b>Prof. Aleks Farseev</b> ang founder at CEO ng SOMIN.ai at Guest Professor sa AI sa NUS at INSEAD. Sakop ng kanyang peer-reviewed na pananaliksik ang multi-source user profiling, personality-aware recommendation at explainable AI para sa marketing.</p>
+<p class="links"><a href="/fil/">Tungkol kay Aleks</a><a href="/fil/#publications">Mga Publikasyon</a><a href="/fil/blog/">Iba pang balitang AI</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Magpatuloy sa pagbasa</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">Iba pang balitang AI, ipinaliwanag</h2></div>
+    <div class="cards-3"><a class="pcard" href="/fil/blog/ai-answer-ads-wpp-media-forecast-2027/"><span class="meta">AI search · 7 Disyembre 2026</span><h3>Mga Ad sa mga Sagot ng AI: Pagbasa sa 2027 Forecast ng WPP Media</h3><p>Inaasahan ng WPP Media na lalago ang mga ad sa loob ng mga sagot ng AI mula US$9.8 bilyon sa 2026 patungong US$22.9 bilyon sa 2027. Ano ang saklaw ng numerong ito at paano magplano ng budget batay rito.</p><span class="go">Basahin →</span></a><a class="pcard" href="/fil/blog/adobe-ai-traffic-retail-conversion-2026/"><span class="meta">AI search · 29 Oktubre 2026</span><h3>Adobe: Mas Mahusay Nang Mag-convert ang AI Traffic Kaysa Ibang Pagbisita</h3><p>Ayon sa Adobe, ang mga pagbisitang galing sa AI sa mga US retailer ay nag-convert nang 90% na mas mahusay kaysa sa ibang traffic noong Setyembre. Bakit naging channel ang mga sagot ng AI, at ano ang dapat gawin.</p><span class="go">Basahin →</span></a><a class="pcard" href="/fil/blog/google-ai-mode-ads-singapore-expansion/"><span class="meta">AI search · 28 Oktubre 2026</span><h3>Dumating na ang Ads ng Google AI Mode sa Singapore at Iba Pa</h3><p>Pinalalawak ng Google ang ads sa AI Mode sa sampung market, kabilang ang Singapore, Malaysia at Pilipinas. Ito ang nagbabago kapag nasa loob na ng sagot ang ad.</p><span class="go">Basahin →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">GenAI CEO, Propesor sa AI, keynote speaker at akordyonista. Pinag-uugnay ang malalim na pananaliksik at ang tunay na marketing mula Singapore patungo sa buong mundo.</p>
+      </div>
+      <div>
+        <h6>Tuklasin</h6>
+        <ul>
+          <li><a href="/fil/">Home</a></li>
+          <li><a href="/fil/blog/">Blog ng balitang AI</a></li>
+          <li><a href="/fil/#research">Pananaliksik</a></li>
+          <li><a href="/fil/#publications">Mga Publikasyon</a></li>
+          <li><a href="/fil/#connect">Makipag-ugnayan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Sa ibang lugar</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>Sariling opinyon ko ang mga ito. Naka-link sa kanilang source ang mga katotohanan sa balita.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

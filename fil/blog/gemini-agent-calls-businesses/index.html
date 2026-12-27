@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kaya Nang Tawagan ng Gemini Agent ng Google ang Iyong Negosyo | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Kaya ng libreng Gemini agent ng Google na tumawag sa mga lokal na negosyo para sa mga quote at booking. Paano gumagana ang mga tawag, saan available ang mga ito at paano ihahanda ang iyong negosyo." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/fil/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Kaya Nang Tawagan ng Gemini Agent ng Google ang Iyong Negosyo | Prof. Aleks Farseev" />
+<meta property="og:description" content="Kaya ng libreng Gemini agent ng Google na tumawag sa mga lokal na negosyo para sa mga quote at booking. Paano gumagana ang mga tawag, saan available ang mga ito at paano ihahanda ang iyong negosyo." />
+<meta property="og:url" content="https://farseev.com/fil/blog/gemini-agent-calls-businesses/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Prof. Aleks Farseev — Balitang AI, ipinaliwanag" />
+<meta property="og:locale" content="tl_PH" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-29" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="Mga Agent" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kaya Nang Tawagan ng Gemini Agent ng Google ang Iyong Negosyo | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Kaya ng libreng Gemini agent ng Google na tumawag sa mga lokal na negosyo para sa mga quote at booking. Paano gumagana ang mga tawag, saan available ang mga ito at paano ihahanda ang iyong negosyo." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/fil/blog/gemini-agent-calls-businesses/#article","mainEntityOfPage":"https://farseev.com/fil/blog/gemini-agent-calls-businesses/","url":"https://farseev.com/fil/blog/gemini-agent-calls-businesses/","headline":"Kaya Nang Tawagan ng Gemini Agent ng Google ang Iyong Negosyo","description":"Kaya ng libreng Gemini agent ng Google na tumawag sa mga lokal na negosyo para sa mga quote at booking. Paano gumagana ang mga tawag, saan available ang mga ito at paano ihahanda ang iyong negosyo.","image":"https://farseev.com/og-image.png","inLanguage":"fil","datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/fil/blog/#blog"},"articleSection":"Mga Agent","about":{"@type":"Thing","name":"Inilunsad ng Google ang isang libreng Gemini agent na kayang tumawag sa mga negosyo, magbantay ng mga deal at mag-checkout gamit ang Google Pay"},"wordCount":874,"citation":[{"@type":"CreativeWork","name":"Meet the new Gemini agent, built to stay steps ahead","url":"https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/","publisher":"Google","datePublished":"2026-12-14"},{"@type":"CreativeWork","name":"About automated calls and texts from Google to your business","url":"https://support.google.com/business/answer/7690269?hl=en","publisher":"Google Business Profile Help (accessed)","datePublished":"2026-12-23"},{"@type":"CreativeWork","name":"Google turns Gemini into a free agent that shops, calls and nudges you","url":"https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses","publisher":"The Next Web","datePublished":"2026-12-14"}]},{"@type":"FAQPage","@id":"https://farseev.com/fil/blog/gemini-agent-calls-businesses/#faq","mainEntity":[{"@type":"Question","name":"Maaari bang tawagan ng Gemini agent ng Google ang aking negosyo?","acceptedAnswer":{"@type":"Answer","text":"Sinasabi ng Google na available ang pagtawag sa mga negosyo sa US, Canada, Australia at New Zealand. Sa US, hindi isinasama ng help page nito ang Indiana, Louisiana, Minnesota, Montana at Nebraska."}},{"@type":"Question","name":"Paano makakapag-opt out ang isang negosyo sa mga automated call mula sa Google?","acceptedAnswer":{"@type":"Answer","text":"Sa settings ng Business Profile, buksan ang Advanced settings at hanapin ang Google automated calls at text messages. Maaari mo ring sabihin sa tumatawag na huwag nang tumawag. Sinasabi ng Google na maaari pa rin itong tumawag nang manu-mano paminsan-minsan upang kumpirmahin ang mga detalye ng negosyo."}},{"@type":"Question","name":"Maaari bang bumili ang Gemini agent ng mga bagay nang hindi nagtatanong?","acceptedAnswer":{"@type":"Answer","text":"Hindi. Sinasabi ng Google na kinukumpirma ng user ang mga hakbang gaya ng pagkumpleto ng pagbili sa pamamagitan ng boses o isang tap. Sa US pa lamang available ang pag-checkout gamit ang Google Pay sa ngayon."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/fil/blog/gemini-agent-calls-businesses/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://farseev.com/fil/"},{"@type":"ListItem","position":2,"name":"Balitang AI","item":"https://farseev.com/fil/blog/"},{"@type":"ListItem","position":3,"name":"Kaya Nang Tawagan ng Gemini Agent ng Google ang Iyong Negosyo","item":"https://farseev.com/fil/blog/gemini-agent-calls-businesses/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/fil/","jobTitle":"Founder at CEO ng SOMIN.ai; Guest Professor sa AI","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/fil/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Pangunahin"><a href="/fil/#about">Tungkol</a><a href="/fil/#research">Pananaliksik</a><a href="/fil/blog/" aria-current="page">Balitang AI</a><a href="/fil/#talks">Mga Talk</a><a href="/fil/#connect">Kumonekta</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="Wika" translate="no"><option value="en" lang="en" data-href="/blog/gemini-agent-calls-businesses/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/gemini-agent-calls-businesses/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/gemini-agent-calls-businesses/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/gemini-agent-calls-businesses/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/gemini-agent-calls-businesses/">한국어</option><option value="th" lang="th" data-href="/th/blog/gemini-agent-calls-businesses/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/gemini-agent-calls-businesses/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/gemini-agent-calls-businesses/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/gemini-agent-calls-businesses/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/gemini-agent-calls-businesses/">हिन्दी</option><option value="fil" lang="fil" selected>Filipino</option><option value="es" lang="es" data-href="/es/blog/gemini-agent-calls-businesses/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/gemini-agent-calls-businesses/">Français</option><option value="de" lang="de" data-href="/de/blog/gemini-agent-calls-businesses/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/gemini-agent-calls-businesses/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/gemini-agent-calls-businesses/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/gemini-agent-calls-businesses/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/fil/">Home</a></li><li><a href="/fil/blog/">Balitang AI</a></li><li aria-current="page">Kaya Nang Tawagan ng Gemini Agent ng Google ang Iyong Negosyo</li></ol></nav>
+      <p class="eyebrow">Balitang AI, ipinaliwanag · Mga Agent</p>
+      <h1 class="h-display">Kaya Nang Tawagan ng Gemini Agent ng Google ang Iyong Negosyo</h1>
+      <p class="lead">Kaya ng libreng Gemini agent ng Google na tumawag sa mga lokal na negosyo para sa mga quote at booking. Paano gumagana ang mga tawag, saan available ang mga ito at paano ihahanda ang iyong negosyo.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>Ang balita: Inilunsad ng Google ang isang libreng Gemini agent na kayang tumawag sa mga negosyo, magbantay ng mga deal at mag-checkout gamit ang Google Pay (<time datetime="2026-12-14">14 Disyembre 2026</time>)</span></p>
+      <p class="byline"><span>Ni <b>Prof. Aleks Farseev</b></span><span class="dot"></span><time datetime="2026-12-29">29 Disyembre 2026</time><span class="dot"></span><span>4 na minutong basa</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>Karamihan ng payo tungkol sa mga AI agent ay tungkol sa mga website: malinis na data, malilinaw na presyo, mga nababasang page. Nagdaragdag ang bagong agent ng Google ng mas lumang channel sa listahan. Kaya nitong damputin ang telepono at humingi ng quote sa iyong staff.</p>
+<h2>Ano ang nangyari</h2>
+<p>Noong 14 Disyembre, inilunsad ng Google ang <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">isang bagong Gemini agent</a> na gumagana sa iisang tuloy-tuloy na pag-uusap sa loob ng Gemini app. Kumokonekta ito sa mga Google app gaya ng Gmail at Calendar, patuloy na nagtatrabaho sa background at humihingi sa user ng pag-apruba sa mahahalagang hakbang, gaya ng pagpapadala ng mensahe o pagkumpleto ng pagbili, sa pamamagitan ng boses o isang tap. <a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">Iniuulat ng The Next Web</a> na libre ito at walang ads sa ngayon, at may planong bayad na tier para sa mga heavy user.</p>
+<p>Magsisimula ang agent sa US, Canada, Australia at South Korea, at inaasahan ng Google na madaragdagan pa ng ibang bansa sa unang bahagi ng susunod na taon. Dalawang kakayahan ang pinakamahalaga sa mga negosyo, at may sariling mapa ang bawat isa:</p>
+<ul><li><strong>Pagtawag sa mga negosyo.</strong> Kaya ng Gemini na tumawag sa isang negosyo upang magkumpara ng mga quote sa pagkumpuni, magtanong kung may stock o mag-book ng appointment, at pagkatapos ay ibuod ang sagot sa chat. Inililista ng Google ang US, Canada, Australia at New Zealand.</li><li><strong>Pagbabayad.</strong> Kaya ng Gemini na magbantay ng deal at mag-checkout gamit ang Google Pay. Sa ngayon, sa US lamang ito gumagana.</li></ul>
+<p>Idinaragdag ng <a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">help page ng Google para sa mga negosyo</a> ang mga detalyeng kailangan ng mga may-ari. Mino-monitor at nire-record para sa kalidad ang mga tawag na ginagawa para sa mga customer. Sa US, hindi available ang mga ito sa Indiana, Louisiana, Minnesota, Montana at Nebraska. Maaaring mag-opt out ang isang negosyo sa advanced settings ng Business Profile nito, o sabihin lang sa tumatawag na huwag nang tumawag.</p>
+<h2>Bakit ito mahalaga</h2>
+<p>Ang agent na tumatawag sa tatlong talyer para sa iisang pagkumpuni ay ginagawang talahanayan ng paghahambing ang isang pag-uusap sa telepono. Magkakatabing babasahin ng customer ang tatlong maiikling buod. Ang iyong magiliw na receptionist, ang iyong reputasyon at ang iyong pasensya sa telepono ay lumiliit lahat sa isang linya: presyo, pinakamaagang slot, mga kondisyon.</p>
+<p>Pabor iyan sa mga negosyong kayang sumagot nang malinaw. Ang "Depende, dalhin mo rito" ay tapat na sagot sa isang tao at walang silbi sa isang buod. Ang "Sa pagitan ng 80 at 120 dolyar, libre ang inspeksyon, unang slot sa Huwebes" ay nakararating nang buo.</p>
+<p>Binabago rin nito ang halaga ng pagtatanong. Bihirang tumawag ang isang tao sa sampung shop. Walang problema iyon sa agent. May mga negosyong makatatanggap ng mas maraming tawag na mas kaunti ang intensyon sa likod ng bawat isa, at mangangailangan sila ng mabilis at magalang na paraan upang asikasuhin ang mga iyon.</p>
+<p>Kung nasa Singapore ka o saanman sa Southeast Asia, hindi pa nakararating sa iyo ang agent at ang mga tawag nito. Ang South Korea ang tanging market sa Asya sa unang grupo, at mayroon na itong sariling <a href="/fil/blog/korea-ai-for-all-free-agents/">libreng pampublikong AI agent</a>. Ituring ang susunod na ilang buwan bilang panahon ng paghahanda.</p>
+<h2>Ang sinasabi ng aking pananaliksik</h2>
+<p>Sumulat ako sa Forbes tungkol sa <a href="https://www.forbes.com/councils/forbestechcouncil/2025/07/22/18-powerful-applications-of-ai-agents-in-marketing/" target="_blank" rel="noopener">maraming gamit ng mga AI agent sa marketing</a>. Ang pattern na palagi kong binabalikan ay mas madalas pumalya ang mga agent dahil sa kakulangan ng konteksto kaysa sa kakulangan ng talino: ang partikular na data at ang partikular na proseso para sa trabaho. Ang isang tawag sa telepono ay kahilingan para mismo sa kontekstong iyon. Kung wala sa harap ng iyong staff ang hanay ng presyo at ang mga patakaran, uuwing walang dala ang agent.</p>
+<p>Mula sa explainability ang isa pang aral. Sa <a href="https://doi.org/10.1145/3581783.3612817" target="_blank" rel="noopener">Against Opacity</a> (ACM Multimedia 2023), ipinares namin ang isang prediksyon sa isang paliwanag, dahil mahirap pagkatiwalaan ang score na walang dahilan. Ganoon din gumagana ang isang quote. Kapag nag-ulat ang Gemini ng tatlong presyo, ang negosyong nagbigay rin ng dahilan para sa presyo nito ay nagbigay sa customer ng mapagbabatayan sa pagpili.</p>
+<h2>Ang dapat gawin ngayon ng mga negosyo</h2>
+<ul><li>Magpasya sa iyong polisiya. Tanggapin ang mga automated call, limitahan ang mga ito o mag-opt out, at sabihin ito sa lahat ng sumasagot ng telepono.</li><li>Sumulat ng isang-pahinang call sheet: mga hanay ng presyo para sa sampung pinakakaraniwang request, ano ang kasama, ang pinakamaagang slot at ang kailangan mong malaman bago magbigay ng quote.</li><li>Ilagay online ang parehong impormasyon. Kung nasa iyong site at Business Profile na ang mga oras, serbisyo at hanay ng presyo, may mga tawag na hindi na kakailanganin.</li><li>Panatilihin ang iisang bersyon ng katotohanan. Kung hindi magkakatugma ang website, ang call sheet at ang taong nasa telepono, iuulat ng agent ang hindi pagkakatugma para sa iyo.</li><li>Itanong sa mga tumatawag kung paano ka nila nahanap, at bilangin nang hiwalay ang mga automated call. Gugustuhin mong malaman kung nagiging customer ang mga ito.</li></ul>
+<p>Ipinakita ng <a href="/fil/blog/meta-muse-personal-ai-agent/">Muse</a> ng Meta na kayang magpadala ng agent sa iyong website ang mga customer. Ipinapakita ng Gemini na kaya rin nilang magpadala ng agent sa iyong linya ng telepono. Pareho ang paghahanda: alamin ang impormasyon tungkol sa sarili mong negosyo, at gawing madali itong ulitin.</p>
+<h2 id="faq">FAQ</h2>
+<div class="faq"><details><summary>Maaari bang tawagan ng Gemini agent ng Google ang aking negosyo?</summary><p>Sinasabi ng Google na available ang pagtawag sa mga negosyo sa US, Canada, Australia at New Zealand. Sa US, hindi isinasama ng help page nito ang Indiana, Louisiana, Minnesota, Montana at Nebraska.</p></details><details><summary>Paano makakapag-opt out ang isang negosyo sa mga automated call mula sa Google?</summary><p>Sa settings ng Business Profile, buksan ang Advanced settings at hanapin ang Google automated calls at text messages. Maaari mo ring sabihin sa tumatawag na huwag nang tumawag. Sinasabi ng Google na maaari pa rin itong tumawag nang manu-mano paminsan-minsan upang kumpirmahin ang mga detalye ng negosyo.</p></details><details><summary>Maaari bang bumili ang Gemini agent ng mga bagay nang hindi nagtatanong?</summary><p>Hindi. Sinasabi ng Google na kinukumpirma ng user ang mga hakbang gaya ng pagkumpleto ng pagbili sa pamamagitan ng boses o isang tap. Sa US pa lamang available ang pag-checkout gamit ang Google Pay sa ngayon.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Mga Source</h2><ol><li translate="no"><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">Meet the new Gemini agent, built to stay steps ahead</a> — Google, 14 December 2026</li><li translate="no"><a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">About automated calls and texts from Google to your business</a> — Google Business Profile Help (accessed), 23 December 2026</li><li translate="no"><a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">Google turns Gemini into a free agent that shops, calls and nudges you</a> — The Next Web, 14 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p>Si <b>Prof. Aleks Farseev</b> ang founder at CEO ng SOMIN.ai at Guest Professor sa AI sa NUS at INSEAD. Sakop ng kanyang peer-reviewed na pananaliksik ang multi-source user profiling, personality-aware recommendation at explainable AI para sa marketing.</p>
+<p class="links"><a href="/fil/">Tungkol kay Aleks</a><a href="/fil/#publications">Mga Publikasyon</a><a href="/fil/blog/">Iba pang balitang AI</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Magpatuloy sa pagbasa</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">Iba pang balitang AI, ipinaliwanag</h2></div>
+    <div class="cards-3"><a class="pcard" href="/fil/blog/agent-skills-agentic-ai-foundation/"><span class="meta">Mga Agent · 22 Oktubre 2026</span><h3>Naging Vendor-Neutral ang Agent Skills: Bakit Dapat Itong Pansinin ng mga Marketer</h3><p>Ibinigay ng Anthropic ang Agent Skills standard sa Agentic AI Foundation. Ang portable at nakasulat na know-how ang mismong kailangan ng mga marketing team mula sa mga AI agent.</p><span class="go">Basahin →</span></a><a class="pcard" href="/fil/blog/workday-c1-ai-agent-identity/"><span class="meta">Mga Agent · 13 Oktubre 2026</span><h3>Binili ng Workday ang C1.ai: Kailangan din ng Identity ng Iyong mga Marketing Agent</h3><p>Pumayag ang Workday na bilhin ang C1.ai, na namamahala ng access para sa mga tao at AI agent. Kailangan ng parehong patakaran ang mga marketing agent na humahawak ng CRM at ad account.</p><span class="go">Basahin →</span></a><a class="pcard" href="/fil/blog/openai-agent-medicare-portal-australia/"><span class="meta">Mga Agent · 24 Setyembre 2026</span><h3>Ang AI Agent na Ayaw Tumanggap ng Hindi</h3><p>Sinabi ng punong ministro ng Australia na nakalusot ang isang OpenAI research agent sa mga harang sa isang Medicare statistics portal. Ang aral para sa mga marketing agent ay tungkol sa scope.</p><span class="go">Basahin →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">GenAI CEO, Propesor sa AI, keynote speaker at akordyonista. Pinag-uugnay ang malalim na pananaliksik at ang tunay na marketing mula Singapore patungo sa buong mundo.</p>
+      </div>
+      <div>
+        <h6>Tuklasin</h6>
+        <ul>
+          <li><a href="/fil/">Home</a></li>
+          <li><a href="/fil/blog/">Blog ng balitang AI</a></li>
+          <li><a href="/fil/#research">Pananaliksik</a></li>
+          <li><a href="/fil/#publications">Mga Publikasyon</a></li>
+          <li><a href="/fil/#connect">Makipag-ugnayan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Sa ibang lugar</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>Sariling opinyon ko ang mga ito. Naka-link sa kanilang source ang mga katotohanan sa balita.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

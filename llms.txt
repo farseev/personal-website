@@ -30,6 +30,11 @@ Aleks earned his Ph.D. in Computer Science from the National University of Singa
 ## AI news blog
 
 - [AI news, explained by Aleks](https://farseev.com/blog/): hub of articles in which Aleks explains one real AI news item each, with links to the primary sources and to his research
+- [Muse Interests: Meta Turns AI Chats Into Ad Signals](https://farseev.com/blog/meta-muse-interests-chat-ad-signals/): Meta's Muse agent can now share a summary of your interests with Facebook and Instagram. Ads follow no earlier than 31 March. What advertisers should prepare.
+- [Bots Send 60% of Web Page Requests. Who Reads Your Site?](https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/): Cloudflare says bots made about 60% of web page requests on its network in 2026. How to tell crawlers, agents and people apart, and what to fix on your site.
+- [Productivity Is Up 20% in AI-Exposed Industries. Now What?](https://farseev.com/blog/anthropic-economic-index-december-2026-productivity/): Anthropic's December Economic Index finds faster productivity growth in AI-exposed US industries and no visible job losses. How marketing teams should read it.
+- [Google's Gemini Agent Can Now Call Your Business](https://farseev.com/blog/gemini-agent-calls-businesses/): Google's free Gemini agent can phone local businesses for quotes and bookings. How the calls work, where they are available and how to get your business ready.
+- [Ads in AI Answers: Reading WPP Media's 2027 Forecast](https://farseev.com/blog/ai-answer-ads-wpp-media-forecast-2027/): WPP Media expects ads inside AI answers to grow from $9.8 billion in 2026 to $22.9 billion in 2027. What the number includes and how to plan a budget around it.
 - [WPP's Q3 2026: The Agency Model Under AI Pressure](https://farseev.com/blog/wpp-q3-2026-agentic-agency/): WPP reported falling like-for-like net revenue while its CEO pointed to demand for AI-enabled services via WPP Open. What it says about agencies.
 - [Malaysia's AI Governance Bill: Responsibility by Role](https://farseev.com/blog/malaysia-ai-governance-bill/): Malaysia's draft AI Governance Bill, due by early 2027, puts duties on those who develop, provide or use AI. What role-based rules mean for marketers.
 - [Adobe: AI Traffic Now Converts Better Than Other Visits](https://farseev.com/blog/adobe-ai-traffic-retail-conversion-2026/): Adobe says AI-referred visits to US retailers converted 90% better than other traffic in September. Why AI answers became a channel, and what to do.
@@ -63,22 +68,22 @@ Aleks earned his Ph.D. in Computer Science from the National University of Singa
 
 ## Other languages
 
-- [简体中文](https://farseev.com/zh-hans/) · [AI news blog](https://farseev.com/zh-hans/blog/) (30 articles)
-- [繁體中文](https://farseev.com/zh-hant/) · [AI news blog](https://farseev.com/zh-hant/blog/) (30 articles)
-- [日本語](https://farseev.com/ja/) · [AI news blog](https://farseev.com/ja/blog/) (30 articles)
-- [한국어](https://farseev.com/ko/) · [AI news blog](https://farseev.com/ko/blog/) (30 articles)
-- [ไทย](https://farseev.com/th/) · [AI news blog](https://farseev.com/th/blog/) (30 articles)
-- [Tiếng Việt](https://farseev.com/vi/) · [AI news blog](https://farseev.com/vi/blog/) (30 articles)
-- [Bahasa Indonesia](https://farseev.com/id/) · [AI news blog](https://farseev.com/id/blog/) (30 articles)
-- [Bahasa Melayu](https://farseev.com/ms/) · [AI news blog](https://farseev.com/ms/blog/) (30 articles)
-- [हिन्दी](https://farseev.com/hi/) · [AI news blog](https://farseev.com/hi/blog/) (30 articles)
-- [Filipino](https://farseev.com/fil/) · [AI news blog](https://farseev.com/fil/blog/) (30 articles)
-- [Español](https://farseev.com/es/) · [AI news blog](https://farseev.com/es/blog/) (30 articles)
-- [Français](https://farseev.com/fr/) · [AI news blog](https://farseev.com/fr/blog/) (30 articles)
-- [Deutsch](https://farseev.com/de/) · [AI news blog](https://farseev.com/de/blog/) (30 articles)
-- [Português](https://farseev.com/pt/) · [AI news blog](https://farseev.com/pt/blog/) (30 articles)
-- [العربية](https://farseev.com/ar/) · [AI news blog](https://farseev.com/ar/blog/) (30 articles)
-- [Русский](https://farseev.com/ru/) · [AI news blog](https://farseev.com/ru/blog/) (30 articles)
+- [简体中文](https://farseev.com/zh-hans/) · [AI news blog](https://farseev.com/zh-hans/blog/) (35 articles)
+- [繁體中文](https://farseev.com/zh-hant/) · [AI news blog](https://farseev.com/zh-hant/blog/) (35 articles)
+- [日本語](https://farseev.com/ja/) · [AI news blog](https://farseev.com/ja/blog/) (35 articles)
+- [한국어](https://farseev.com/ko/) · [AI news blog](https://farseev.com/ko/blog/) (35 articles)
+- [ไทย](https://farseev.com/th/) · [AI news blog](https://farseev.com/th/blog/) (35 articles)
+- [Tiếng Việt](https://farseev.com/vi/) · [AI news blog](https://farseev.com/vi/blog/) (35 articles)
+- [Bahasa Indonesia](https://farseev.com/id/) · [AI news blog](https://farseev.com/id/blog/) (35 articles)
+- [Bahasa Melayu](https://farseev.com/ms/) · [AI news blog](https://farseev.com/ms/blog/) (35 articles)
+- [हिन्दी](https://farseev.com/hi/) · [AI news blog](https://farseev.com/hi/blog/) (35 articles)
+- [Filipino](https://farseev.com/fil/) · [AI news blog](https://farseev.com/fil/blog/) (35 articles)
+- [Español](https://farseev.com/es/) · [AI news blog](https://farseev.com/es/blog/) (35 articles)
+- [Français](https://farseev.com/fr/) · [AI news blog](https://farseev.com/fr/blog/) (35 articles)
+- [Deutsch](https://farseev.com/de/) · [AI news blog](https://farseev.com/de/blog/) (35 articles)
+- [Português](https://farseev.com/pt/) · [AI news blog](https://farseev.com/pt/blog/) (35 articles)
+- [العربية](https://farseev.com/ar/) · [AI news blog](https://farseev.com/ar/blog/) (35 articles)
+- [Русский](https://farseev.com/ru/) · [AI news blog](https://farseev.com/ru/blog/) (35 articles)
 
 ## Ventures
 - [SOMIN.ai](https://somin.ai/): generative-AI marketing platform. Capabilities span audience targeting, competitor analytics, generative content and influencer discovery, with predictions anchored in industry-verified data on Meta and Google. Certified Google ISV; Meta Llama Incubator (APAC).

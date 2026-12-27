@@ -29,7 +29,7 @@ from html.parser import HTMLParser
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://farseev.com"
 I18N = os.path.join(ROOT, "i18n")
-TODAY = "2026-11-08"
+TODAY = "2026-12-28"
 
 # code, url dir, hreflang/html lang, og:locale, native name, "Language" label, Google Fonts family (or None)
 LANGS = [

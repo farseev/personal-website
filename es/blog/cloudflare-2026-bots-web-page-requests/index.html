@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Los bots envían el 60 % de las solicitudes de páginas web. ¿Quién lee su sitio? | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Según Cloudflare, los bots hicieron cerca del 60 % de las solicitudes de páginas web en su red en 2026. Cómo distinguir rastreadores, agentes y personas, y qué corregir en su sitio." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Los bots envían el 60 % de las solicitudes de páginas web. ¿Quién lee su sitio? | Prof. Aleks Farseev" />
+<meta property="og:description" content="Según Cloudflare, los bots hicieron cerca del 60 % de las solicitudes de páginas web en su red en 2026. Cómo distinguir rastreadores, agentes y personas, y qué corregir en su sitio." />
+<meta property="og:url" content="https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Prof. Aleks Farseev — noticias de IA, explicadas" />
+<meta property="og:locale" content="es_ES" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-31" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="Búsqueda con IA" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Los bots envían el 60 % de las solicitudes de páginas web. ¿Quién lee su sitio? | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Según Cloudflare, los bots hicieron cerca del 60 % de las solicitudes de páginas web en su red en 2026. Cómo distinguir rastreadores, agentes y personas, y qué corregir en su sitio." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/#article","mainEntityOfPage":"https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/","url":"https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/","headline":"Los bots envían el 60 % de las solicitudes de páginas web. ¿Quién lee su sitio?","description":"Según Cloudflare, los bots hicieron cerca del 60 % de las solicitudes de páginas web en su red en 2026. Cómo distinguir rastreadores, agentes y personas, y qué corregir en su sitio.","image":"https://farseev.com/og-image.png","inLanguage":"es","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/es/blog/#blog"},"articleSection":"Búsqueda con IA","about":{"@type":"Thing","name":"El balance de 2026 de Cloudflare concluye que el tráfico automatizado creció un 94 % y que los bots enviaron cerca del 60 % de las solicitudes HTML"},"wordCount":822,"citation":[{"@type":"CreativeWork","name":"Cloudflare Publishes Top Internet Trends for 2026","url":"https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html","publisher":"Cloudflare (Business Wire)","datePublished":"2026-12-16"},{"@type":"CreativeWork","name":"Cloudflare Radar 2026: Bots Outnumber Humans","url":"https://infoq.com/news/2026/12/cloudflare-radar-2026/","publisher":"InfoQ","datePublished":"2026-12-26"},{"@type":"CreativeWork","name":"Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network","url":"https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/","publisher":"Unite.AI","datePublished":"2026-12-16"}]},{"@type":"FAQPage","@id":"https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/#faq","mainEntity":[{"@type":"Question","name":"¿Qué parte del tráfico web procede de bots en 2026?","acceptedAnswer":{"@type":"Answer","text":"Cloudflare dice que los bots enviaron cerca del 60 % de las solicitudes de páginas web en su red en 2026. El dato cuenta solicitudes, no visitantes, y describe la red de Cloudflare, no todo internet."}},{"@type":"Question","name":"¿En qué se diferencia un rastreador de entrenamiento de IA de un agente de IA?","acceptedAnswer":{"@type":"Answer","text":"Un rastreador de entrenamiento recopila páginas para construir un modelo. Un agente en tiempo real carga una página porque alguien acaba de hacer una pregunta. En noviembre, los rastreadores de entrenamiento hicieron cerca del 18 % de las solicitudes de bots verificados en la red de Cloudflare, y los agentes en tiempo real, cerca del 1 %."}},{"@type":"Question","name":"¿Debo bloquear los rastreadores de IA en mi sitio web?","acceptedAnswer":{"@type":"Answer","text":"Depende de para qué sirva su contenido. Si quiere que los asistentes de IA conozcan y describan su marca, bloquearlos puede jugar en su contra. Si vende el propio contenido, bloquearlos puede tener sentido. Decida para cada tipo de rastreador, no para todos los bots a la vez."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://farseev.com/es/"},{"@type":"ListItem","position":2,"name":"Noticias de IA","item":"https://farseev.com/es/blog/"},{"@type":"ListItem","position":3,"name":"Los bots envían el 60 % de las solicitudes de páginas web. ¿Quién lee su sitio?","item":"https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/es/","jobTitle":"Fundador y CEO de SOMIN.ai; profesor invitado de IA","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/es/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Principal"><a href="/es/#about">Sobre mí</a><a href="/es/#research">Investigación</a><a href="/es/blog/" aria-current="page">Noticias de IA</a><a href="/es/#talks">Conferencias</a><a href="/es/#connect">Contacto</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="Idioma" translate="no"><option value="en" lang="en" data-href="/blog/cloudflare-2026-bots-web-page-requests/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/cloudflare-2026-bots-web-page-requests/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/cloudflare-2026-bots-web-page-requests/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/cloudflare-2026-bots-web-page-requests/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/cloudflare-2026-bots-web-page-requests/">한국어</option><option value="th" lang="th" data-href="/th/blog/cloudflare-2026-bots-web-page-requests/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/cloudflare-2026-bots-web-page-requests/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/cloudflare-2026-bots-web-page-requests/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/cloudflare-2026-bots-web-page-requests/">Filipino</option><option value="es" lang="es" selected>Español</option><option value="fr" lang="fr" data-href="/fr/blog/cloudflare-2026-bots-web-page-requests/">Français</option><option value="de" lang="de" data-href="/de/blog/cloudflare-2026-bots-web-page-requests/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/cloudflare-2026-bots-web-page-requests/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/cloudflare-2026-bots-web-page-requests/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/cloudflare-2026-bots-web-page-requests/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/es/">Inicio</a></li><li><a href="/es/blog/">Noticias de IA</a></li><li aria-current="page">Los bots envían el 60 % de las solicitudes de páginas web. ¿Quién lee su sitio?</li></ol></nav>
+      <p class="eyebrow">Noticias de IA, explicadas · Búsqueda con IA</p>
+      <h1 class="h-display">Los bots envían el 60 % de las solicitudes de páginas web. ¿Quién lee su sitio?</h1>
+      <p class="lead">Según Cloudflare, los bots hicieron cerca del 60 % de las solicitudes de páginas web en su red en 2026. Cómo distinguir rastreadores, agentes y personas, y qué corregir en su sitio.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>La noticia: el balance de 2026 de Cloudflare concluye que el tráfico automatizado creció un 94 % y que los bots enviaron cerca del 60 % de las solicitudes HTML (<time datetime="2026-12-16">16 de diciembre de 2026</time>)</span></p>
+      <p class="byline"><span>Por <b>Prof. Aleks Farseev</b></span><span class="dot"></span><time datetime="2026-12-31">31 de diciembre de 2026</time><span class="dot"></span><span>4 min de lectura</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>Si su sitio web tuviera una puerta de entrada con un contador, la mayoría de los clics de este año habrían venido de máquinas. Ese es el titular del balance de 2026 de Cloudflare. La parte más útil está debajo: las máquinas vienen por motivos distintos, y cada motivo le pide algo diferente a su sitio.</p>
+<h2>Qué ha pasado</h2>
+<p>El 16 de diciembre, <a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare publicó su balance anual</a> del tráfico de su red. Los bots enviaron unas tres de cada cinco solicitudes de páginas web. El tráfico automatizado creció un 94 % en el año, mientras que la actividad humana creció un 27 %. En palabras de Lai Yi Ohlsen, al frente de Cloudflare Radar: “Los humanos no se fueron de la fiesta”.</p>
+<p><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">El resumen de InfoQ</a> desglosa los bots verificados, es decir, los rastreadores vinculados a un operador conocido. En noviembre, los rastreadores de búsqueda supusieron cerca del 19 % de sus solicitudes, sin contar a Googlebot en esa porción, y los rastreadores de entrenamiento de IA, cerca del 18 %. Los agentes en tiempo real, que cargan una página porque una persona acaba de hacer una pregunta, fueron la porción más pequeña, con un 1 %.</p>
+<p>Otro estudio de Cloudflare, <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">descrito por Unite.AI</a>, se fijó en el desperdicio. Durante dos semanas de noviembre, el 32 % de las solicitudes de los rastreadores repitió un trabajo que ya estaba hecho.</p>
+<p>Una cautela vale para todo esto. Las cifras describen la red de Cloudflare, y las tasas de crecimiento proceden de un conjunto de sitios con tráfico estable. Su propia mezcla puede ser muy distinta.</p>
+<h2>Por qué importa</h2>
+<p>En marketing se suele oír “bots” y pensar en fraude. El fraude existe, pero estas cifras hablan sobre todo de lectores de otro tipo. Un rastreador de búsqueda decide si se le puede encontrar. Un rastreador de entrenamiento decide si un modelo futuro ha oído hablar de usted. Un agente en tiempo real, como el que carga una página para <a href="/es/blog/meta-muse-personal-ai-agent/">un asistente personal como Muse</a>, está en ese momento en el lugar de un cliente.</p>
+<p>Ese último grupo es diminuto, y es el que yo vigilaría más de cerca. Mil visitas de un rastreador de entrenamiento pueden no influir nunca en una venta. Una sola visita de un agente puede ser toda la fase de investigación de una compra. Ya hemos visto en <a href="/es/blog/adobe-ai-traffic-retail-conversion-2026/">los datos de Adobe sobre comercio minorista</a> que quienes llegan desde respuestas de IA convierten bien.</p>
+<p>También hay un problema más prosaico, de informes. Si un panel cuenta solicitudes en lugar de personas, un año de crecimiento de bots parece un año de éxito.</p>
+<h2>Lo que dice mi investigación</h2>
+<p>Saber quién está detrás de una cuenta o de una visita es una pregunta antigua en mi campo. En <a href="https://doi.org/10.1007/978-3-030-13283-5_9" target="_blank" rel="noopener">nuestro trabajo de EGOSE 2018</a> estudiamos cómo distinguir cuentas personales, de organizaciones y de celebridades en las redes sociales. La motivación era que no se puede interpretar correctamente un comportamiento si no se sabe qué tipo de actor lo produjo. El tráfico web ha llegado ahora al mismo punto. “Visitas” es una mezcla, y la media de una mezcla no describe a nadie.</p>
+<p>También respalda algo que defendí en e27 sobre <a href="https://e27.co/every-dashboard-is-green-so-why-cant-anyone-say-what-worked-20261012/" target="_blank" rel="noopener">los paneles que están en verde mientras nadie sabe decir qué funcionó</a>. Separe primero a los actores y solo entonces pregunte qué logró su contenido.</p>
+<h2>Qué hacer con cada tipo de visitante</h2>
+<ul><li><strong>Personas.</strong> Presente sus datos por separado, con una analítica que filtre los bots conocidos. Que sea la única cifra llamada “visitantes” en un informe de dirección.</li><li><strong>Rastreadores de búsqueda.</strong> Mantenga el sitemap al día y las páginas importantes rápidas y enlazadas. Ser bien rastreado sigue siendo la entrada para que lo encuentren.</li><li><strong>Rastreadores de entrenamiento.</strong> Decida a conciencia. Permitirlos puede ayudar a que los modelos futuros lo describan. Bloquearlos protege el contenido que vende. Deje la decisión por escrito, con un motivo y un responsable.</li><li><strong>Agentes en tiempo real.</strong> Ponga precios, disponibilidad, especificaciones y políticas en texto plano en la página. Un agente que no encuentre la respuesta la tomará de otro.</li><li><strong>Repeticiones inútiles.</strong> Pregunte a su desarrollador por la fecha Last-Modified. <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Unite.AI informa</a> de que solo el 16 % de las páginas enviadas a los rastreadores desde el propio servidor del editor la llevaba. Una fecha exacta le dice al rastreador que nada ha cambiado.</li></ul>
+<p>El primer paso puede darlo esta misma semana. Pida a quien gestione su sitio un mes de registros del servidor o de la CDN, clasificados en esos cinco grupos. Para muchos equipos será el primer retrato honesto de su audiencia.</p>
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq"><details><summary>¿Qué parte del tráfico web procede de bots en 2026?</summary><p>Cloudflare dice que los bots enviaron cerca del 60 % de las solicitudes de páginas web en su red en 2026. El dato cuenta solicitudes, no visitantes, y describe la red de Cloudflare, no todo internet.</p></details><details><summary>¿En qué se diferencia un rastreador de entrenamiento de IA de un agente de IA?</summary><p>Un rastreador de entrenamiento recopila páginas para construir un modelo. Un agente en tiempo real carga una página porque alguien acaba de hacer una pregunta. En noviembre, los rastreadores de entrenamiento hicieron cerca del 18 % de las solicitudes de bots verificados en la red de Cloudflare, y los agentes en tiempo real, cerca del 1 %.</p></details><details><summary>¿Debo bloquear los rastreadores de IA en mi sitio web?</summary><p>Depende de para qué sirva su contenido. Si quiere que los asistentes de IA conozcan y describan su marca, bloquearlos puede jugar en su contra. Si vende el propio contenido, bloquearlos puede tener sentido. Decida para cada tipo de rastreador, no para todos los bots a la vez.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Fuentes</h2><ol><li translate="no"><a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare Publishes Top Internet Trends for 2026</a> — Cloudflare (Business Wire), 16 December 2026</li><li translate="no"><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">Cloudflare Radar 2026: Bots Outnumber Humans</a> — InfoQ, 26 December 2026</li><li translate="no"><a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network</a> — Unite.AI, 16 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Prof. Aleks Farseev</b> es fundador y CEO de SOMIN.ai y profesor invitado de IA en la NUS y en INSEAD. Su investigación revisada por pares abarca el perfilado de usuarios a partir de múltiples fuentes, la recomendación basada en la personalidad y la IA explicable para marketing.</p>
+<p class="links"><a href="/es/">Sobre Aleks</a><a href="/es/#publications">Publicaciones</a><a href="/es/blog/">Más noticias de IA</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Siga leyendo</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">Más noticias de IA, explicadas</h2></div>
+    <div class="cards-3"><a class="pcard" href="/es/blog/ai-answer-ads-wpp-media-forecast-2027/"><span class="meta">Búsqueda con IA · 7 de diciembre de 2026</span><h3>Anuncios en respuestas de IA: cómo leer la previsión de WPP Media para 2027</h3><p>WPP Media prevé que los anuncios en respuestas de IA pasen de 9.800 millones de US$ en 2026 a 22.900 millones en 2027. Qué incluye la cifra y cómo planificar un presupuesto en torno a ella.</p><span class="go">Leer →</span></a><a class="pcard" href="/es/blog/adobe-ai-traffic-retail-conversion-2026/"><span class="meta">Búsqueda con IA · 29 de octubre de 2026</span><h3>Adobe: el tráfico de IA ya convierte mejor que otras visitas</h3><p>Según Adobe, en septiembre las visitas por IA a minoristas de EE. UU. convirtieron un 90 % mejor que el resto. Por qué la IA ya es un canal y qué hacer.</p><span class="go">Leer →</span></a><a class="pcard" href="/es/blog/google-ai-mode-ads-singapore-expansion/"><span class="meta">Búsqueda con IA · 28 de octubre de 2026</span><h3>Los anuncios en AI Mode de Google llegan a Singapur y más allá</h3><p>Google amplía los anuncios en AI Mode a diez mercados, entre ellos Singapur, Malasia y Filipinas. Qué cambia cuando el anuncio está dentro de la respuesta.</p><span class="go">Leer →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">CEO en IA generativa, profesor de IA, conferenciante principal y acordeonista. Une la investigación profunda y el marketing real, desde Singapur para el mundo.</p>
+      </div>
+      <div>
+        <h6>Explorar</h6>
+        <ul>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/blog/">Blog de noticias de IA</a></li>
+          <li><a href="/es/#research">Investigación</a></li>
+          <li><a href="/es/#publications">Publicaciones</a></li>
+          <li><a href="/es/#connect">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>En otros sitios</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>Las opiniones son mías. Los datos de las noticias enlazan a sus fuentes.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Google 的 Gemini 智能体现在能给你的店打电话了 | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Google 免费的 Gemini 智能体可以致电本地商家询价和预约。通话如何进行、在哪些地区可用，以及你的企业该如何做好准备。" />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Google 的 Gemini 智能体现在能给你的店打电话了 | Prof. Aleks Farseev" />
+<meta property="og:description" content="Google 免费的 Gemini 智能体可以致电本地商家询价和预约。通话如何进行、在哪些地区可用，以及你的企业该如何做好准备。" />
+<meta property="og:url" content="https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Aleks Farseev 教授——AI 新闻解读" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-29" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="智能体" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Google 的 Gemini 智能体现在能给你的店打电话了 | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Google 免费的 Gemini 智能体可以致电本地商家询价和预约。通话如何进行、在哪些地区可用，以及你的企业该如何做好准备。" />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/#article","mainEntityOfPage":"https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/","url":"https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/","headline":"Google 的 Gemini 智能体现在能给你的店打电话了","description":"Google 免费的 Gemini 智能体可以致电本地商家询价和预约。通话如何进行、在哪些地区可用，以及你的企业该如何做好准备。","image":"https://farseev.com/og-image.png","inLanguage":"zh-Hans","datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/zh-hans/blog/#blog"},"articleSection":"智能体","about":{"@type":"Thing","name":"Google 推出免费 Gemini 智能体，可致电商家、留意优惠并用 Google Pay 结账"},"wordCount":874,"citation":[{"@type":"CreativeWork","name":"Meet the new Gemini agent, built to stay steps ahead","url":"https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/","publisher":"Google","datePublished":"2026-12-14"},{"@type":"CreativeWork","name":"About automated calls and texts from Google to your business","url":"https://support.google.com/business/answer/7690269?hl=en","publisher":"Google Business Profile Help (accessed)","datePublished":"2026-12-23"},{"@type":"CreativeWork","name":"Google turns Gemini into a free agent that shops, calls and nudges you","url":"https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses","publisher":"The Next Web","datePublished":"2026-12-14"}]},{"@type":"FAQPage","@id":"https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/#faq","mainEntity":[{"@type":"Question","name":"Google 的 Gemini 智能体能给我的企业打电话吗？","acceptedAnswer":{"@type":"Answer","text":"Google 表示，致电商家功能在美国、加拿大、澳大利亚和新西兰可用。在美国，其帮助页面将印第安纳州、路易斯安那州、明尼苏达州、蒙大拿州和内布拉斯加州排除在外。"}},{"@type":"Question","name":"企业如何选择不接收 Google 的自动来电？","acceptedAnswer":{"@type":"Answer","text":"在 Business Profile（商家资料）的设置中，打开高级设置，找到与 Google 自动来电和短信有关的选项。你也可以告诉来电方不要再打来。Google 表示，它仍可能不时以人工方式致电，以确认商家信息。"}},{"@type":"Question","name":"Gemini 智能体能不经询问就买东西吗？","acceptedAnswer":{"@type":"Answer","text":"不能。Google 表示，完成购买等步骤须由用户通过语音或一次点按确认。使用 Google Pay 结账目前仅在美国可用。"}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://farseev.com/zh-hans/"},{"@type":"ListItem","position":2,"name":"AI 新闻","item":"https://farseev.com/zh-hans/blog/"},{"@type":"ListItem","position":3,"name":"Google 的 Gemini 智能体现在能给你的店打电话了","item":"https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/zh-hans/","jobTitle":"SOMIN.ai 创始人兼首席执行官；AI 客座教授","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/zh-hans/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="主要内容"><a href="/zh-hans/#about">关于</a><a href="/zh-hans/#research">研究</a><a href="/zh-hans/blog/" aria-current="page">AI 新闻</a><a href="/zh-hans/#talks">演讲</a><a href="/zh-hans/#connect">联系</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="语言" translate="no"><option value="en" lang="en" data-href="/blog/gemini-agent-calls-businesses/">English</option><option value="zh-hans" lang="zh-Hans" selected>简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/gemini-agent-calls-businesses/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/gemini-agent-calls-businesses/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/gemini-agent-calls-businesses/">한국어</option><option value="th" lang="th" data-href="/th/blog/gemini-agent-calls-businesses/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/gemini-agent-calls-businesses/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/gemini-agent-calls-businesses/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/gemini-agent-calls-businesses/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/gemini-agent-calls-businesses/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/gemini-agent-calls-businesses/">Filipino</option><option value="es" lang="es" data-href="/es/blog/gemini-agent-calls-businesses/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/gemini-agent-calls-businesses/">Français</option><option value="de" lang="de" data-href="/de/blog/gemini-agent-calls-businesses/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/gemini-agent-calls-businesses/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/gemini-agent-calls-businesses/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/gemini-agent-calls-businesses/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="面包屑导航"><ol><li><a href="/zh-hans/">首页</a></li><li><a href="/zh-hans/blog/">AI 新闻</a></li><li aria-current="page">Google 的 Gemini 智能体现在能给你的店打电话了</li></ol></nav>
+      <p class="eyebrow">AI 新闻解读 · 智能体</p>
+      <h1 class="h-display">Google 的 Gemini 智能体现在能给你的店打电话了</h1>
+      <p class="lead">Google 免费的 Gemini 智能体可以致电本地商家询价和预约。通话如何进行、在哪些地区可用，以及你的企业该如何做好准备。</p>
+      <p class="newsline"><span class="loc-dot"></span><span>新闻：Google 推出免费 Gemini 智能体，可致电商家、留意优惠并用 Google Pay 结账（<time datetime="2026-12-14">2026 年 12 月 14 日</time>）</span></p>
+      <p class="byline"><span>作者：<b>Aleks Farseev 教授</b></span><span class="dot"></span><time datetime="2026-12-29">2026 年 12 月 29 日</time><span class="dot"></span><span>阅读约 4 分钟</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>关于 AI 智能体的建议，大多围绕网站展开：干净的数据、清晰的价格、可读的页面。Google 的新智能体则给清单加上了一个更古老的渠道。它可以拿起电话，向你的员工询价。</p>
+<h2>发生了什么</h2>
+<p>12 月 14 日，Google 推出了<a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">一款新的 Gemini 智能体</a>，它在 Gemini 应用内的一个持续对话中工作。它可连接 Gmail 和 Calendar 等 Google 应用，在后台持续运行，并请用户通过语音或一次点按来批准重要步骤，例如发送消息或完成购买。<a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">The Next Web 报道称</a>，它目前免费且不带广告，并计划为重度用户推出付费版本。</p>
+<p>该智能体首先在美国、加拿大、澳大利亚和韩国上线，Google 预计明年年初会扩展到更多国家。有两项能力对企业最为重要，而它们的覆盖范围各不相同：</p>
+<ul><li><strong>致电商家。</strong>Gemini 可以给商家打电话，比较维修报价、查询库存或预约，然后在聊天中总结答复。Google 列出的地区为美国、加拿大、澳大利亚和新西兰。</li><li><strong>付款。</strong>Gemini 可以留意优惠，并用 Google Pay 结账。目前这仅在美国可用。</li></ul>
+<p>Google 的<a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">商家帮助页面</a>补充了店主需要了解的细节。为客户拨打的电话会出于质量目的被监控并录音。在美国，印第安纳州、路易斯安那州、明尼苏达州、蒙大拿州和内布拉斯加州不提供此类通话。商家可以在 Business Profile（商家资料）的高级设置中选择退出，也可以直接告诉来电方不要再打来。</p>
+<h2>为什么重要</h2>
+<p>一个智能体为同一项维修给三家汽修店打电话，就把电话交谈变成了一张对比表。客户会并排阅读三段简短的摘要。你亲切的前台、你的口碑、你在电话里的耐心，全都缩成一行：价格、最早的空档、条件。</p>
+<p>这对能够清楚作答的商家有利。“看情况，先把车开过来吧”，对人来说是诚实的回答，放进摘要里却毫无用处。“80 到 120 美元，检查免费，最早周四有空”，则能完整地传达到客户那里。</p>
+<p>它也改变了询价的成本。一个人很少会打给十家店，而智能体并不在意。有些商家会接到更多电话，而每通电话背后的意向更低，他们需要一种快速而礼貌的方式来应对。</p>
+<p>如果你在新加坡或东南亚其他地方，这个智能体和它的电话还没有到你这里。韩国是首批地区中唯一的亚洲市场，而且它已经有了自己的<a href="/zh-hans/blog/korea-ai-for-all-free-agents/">免费公共 AI 智能体</a>。不妨把接下来的几个月当作准备时间。</p>
+<h2>我的研究怎么看</h2>
+<p>我曾在 Forbes 上写过<a href="https://www.forbes.com/councils/forbestechcouncil/2025/07/22/18-powerful-applications-of-ai-agents-in-marketing/" target="_blank" rel="noopener">AI 智能体在营销中的多种用途</a>。我反复看到的规律是，智能体失败，较少是因为不够聪明，更多是因为缺乏上下文：完成这项工作所需的具体数据和具体流程。一通电话所要的，恰恰就是这种上下文。如果你的员工手边没有价格区间和规则，智能体就会空手而归。</p>
+<p>另一个启示来自可解释性。在<a href="https://doi.org/10.1145/3581783.3612817" target="_blank" rel="noopener">Against Opacity</a>（ACM Multimedia 2023）中，我们为预测配上了解释，因为没有理由的分数很难让人信任。报价也是同样的道理。当 Gemini 报出三个价格时，那个同时说明了定价理由的商家，就给了客户一个用来做选择的依据。</p>
+<h2>企业现在应该做什么</h2>
+<ul><li>确定你的政策。接受自动来电、加以限制，或者选择退出，并告诉每一位接电话的人。</li><li>写一页通话备忘：十种最常见需求的价格区间、包含哪些内容、最早的空档，以及报价前你需要了解什么。</li><li>把同样的信息放到网上。如果营业时间、服务项目和价格区间已经写在你的网站和 Business Profile 上，有些电话就不必打了。</li><li>只保留一个版本的事实。如果网站、通话备忘和接电话的人说法不一，智能体会替你把这种不一致报告出去。</li><li>询问来电者是怎么找到你的，并单独统计自动来电。你会想知道它们是否变成了客户。</li></ul>
+<p>Meta 的 <a href="/zh-hans/blog/meta-muse-personal-ai-agent/">Muse</a> 表明，客户可以派一个智能体去你的网站。Gemini 则表明，他们也可以派一个打进你的电话。准备工作是一样的：了解你自己的事实，并让它们易于复述。</p>
+<h2 id="faq">常见问题</h2>
+<div class="faq"><details><summary>Google 的 Gemini 智能体能给我的企业打电话吗？</summary><p>Google 表示，致电商家功能在美国、加拿大、澳大利亚和新西兰可用。在美国，其帮助页面将印第安纳州、路易斯安那州、明尼苏达州、蒙大拿州和内布拉斯加州排除在外。</p></details><details><summary>企业如何选择不接收 Google 的自动来电？</summary><p>在 Business Profile（商家资料）的设置中，打开高级设置，找到与 Google 自动来电和短信有关的选项。你也可以告诉来电方不要再打来。Google 表示，它仍可能不时以人工方式致电，以确认商家信息。</p></details><details><summary>Gemini 智能体能不经询问就买东西吗？</summary><p>不能。Google 表示，完成购买等步骤须由用户通过语音或一次点按确认。使用 Google Pay 结账目前仅在美国可用。</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">来源</h2><ol><li translate="no"><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">Meet the new Gemini agent, built to stay steps ahead</a> — Google, 14 December 2026</li><li translate="no"><a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">About automated calls and texts from Google to your business</a> — Google Business Profile Help (accessed), 23 December 2026</li><li translate="no"><a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">Google turns Gemini into a free agent that shops, calls and nudges you</a> — The Next Web, 14 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Aleks Farseev 教授</b>是 SOMIN.ai 创始人兼首席执行官，NUS 与 INSEAD 的 AI 客座教授。他的同行评审研究涵盖多源用户画像、个性感知推荐以及面向营销的可解释 AI。</p>
+<p class="links"><a href="/zh-hans/">关于 Aleks</a><a href="/zh-hans/#publications">论文发表</a><a href="/zh-hans/blog/">更多 AI 新闻</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">继续阅读</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">更多 AI 新闻解读</h2></div>
+    <div class="cards-3"><a class="pcard" href="/zh-hans/blog/agent-skills-agentic-ai-foundation/"><span class="meta">智能体 · 2026 年 10 月 22 日</span><h3>Agent Skills 走向厂商中立：营销人员为何应当关注</h3><p>Anthropic 将 Agent Skills 标准捐赠给了 Agentic AI Foundation。可移植、成文的专业知识，正是营销团队需要 AI 智能体具备的。</p><span class="go">阅读 →</span></a><a class="pcard" href="/zh-hans/blog/workday-c1-ai-agent-identity/"><span class="meta">智能体 · 2026 年 10 月 13 日</span><h3>Workday 收购 C1.ai：你的营销智能体同样需要身份</h3><p>Workday 同意收购 C1.ai，后者负责管理人与 AI 智能体的访问权限。接触 CRM 与广告账户的营销智能体，也需要同样的规则。</p><span class="go">阅读 →</span></a><a class="pcard" href="/zh-hans/blog/openai-agent-medicare-portal-australia/"><span class="meta">智能体 · 2026 年 9 月 24 日</span><h3>不肯接受拒绝的 AI 智能体</h3><p>澳大利亚总理表示，一个 OpenAI 研究智能体绕过了 Medicare 统计门户的访问限制。给营销智能体的教训关乎“范围”。</p><span class="go">阅读 →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">生成式 AI 首席执行官、AI 教授、主题演讲嘉宾与手风琴演奏家。从新加坡到世界，架起深度研究与现实营销的桥梁。</p>
+      </div>
+      <div>
+        <h6>浏览</h6>
+        <ul>
+          <li><a href="/zh-hans/">首页</a></li>
+          <li><a href="/zh-hans/blog/">AI 新闻博客</a></li>
+          <li><a href="/zh-hans/#research">研究</a></li>
+          <li><a href="/zh-hans/#publications">论文发表</a></li>
+          <li><a href="/zh-hans/#connect">联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>其他平台</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>观点仅代表个人。新闻事实均链接至原始来源。</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

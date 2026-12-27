@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muse Interests: Meta एआई चैट को विज्ञापन संकेतों में बदल रहा है | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Meta का Muse एजेंट अब आपकी रुचियों का सारांश Facebook और Instagram के साथ साझा कर सकता है। इस पर आधारित विज्ञापन 31 मार्च से पहले नहीं आएँगे। विज्ञापनदाताओं को क्या तैयारी करनी चाहिए।" />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/meta-muse-interests-chat-ad-signals/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Muse Interests: Meta एआई चैट को विज्ञापन संकेतों में बदल रहा है | Prof. Aleks Farseev" />
+<meta property="og:description" content="Meta का Muse एजेंट अब आपकी रुचियों का सारांश Facebook और Instagram के साथ साझा कर सकता है। इस पर आधारित विज्ञापन 31 मार्च से पहले नहीं आएँगे। विज्ञापनदाताओं को क्या तैयारी करनी चाहिए।" />
+<meta property="og:url" content="https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="प्रो. Aleks Farseev — एआई समाचार की व्याख्या" />
+<meta property="og:locale" content="hi_IN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-28" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="विज्ञापन और मार्केटिंग एआई" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Muse Interests: Meta एआई चैट को विज्ञापन संकेतों में बदल रहा है | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Meta का Muse एजेंट अब आपकी रुचियों का सारांश Facebook और Instagram के साथ साझा कर सकता है। इस पर आधारित विज्ञापन 31 मार्च से पहले नहीं आएँगे। विज्ञापनदाताओं को क्या तैयारी करनी चाहिए।" />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/#article","mainEntityOfPage":"https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/","url":"https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/","headline":"Muse Interests: Meta एआई चैट को विज्ञापन संकेतों में बदल रहा है","description":"Meta का Muse एजेंट अब आपकी रुचियों का सारांश Facebook और Instagram के साथ साझा कर सकता है। इस पर आधारित विज्ञापन 31 मार्च से पहले नहीं आएँगे। विज्ञापनदाताओं को क्या तैयारी करनी चाहिए।","image":"https://farseev.com/og-image.png","inLanguage":"hi","datePublished":"2026-12-28","dateModified":"2026-12-28","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/hi/blog/#blog"},"articleSection":"विज्ञापन और मार्केटिंग एआई","about":{"@type":"Thing","name":"Meta ने Muse Interests कनेक्टर पेश किया, जो Muse की बातचीत का सारांश उसके अन्य ऐप्स के साथ साझा करता है"},"wordCount":853,"citation":[{"@type":"CreativeWork","name":"Introducing the Muse Interests Connector","url":"https://muse.ai/blog/muse-interests-connector","publisher":"Meta (Muse)","datePublished":"2026-12-18"},{"@type":"CreativeWork","name":"Meta's AI ambitions circle back to advertising","url":"https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy","publisher":"Axios","datePublished":"2026-12-18"},{"@type":"CreativeWork","name":"Muse chat summaries head to Instagram, with ads no earlier than March 31","url":"https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/","publisher":"PPC Land","datePublished":"2026-12-20"}]},{"@type":"FAQPage","@id":"https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/#faq","mainEntity":[{"@type":"Question","name":"Muse Interests कनेक्टर क्या है?","acceptedAnswer":{"@type":"Answer","text":"यह Meta के Muse एजेंट का एक वैकल्पिक फ़ीचर है, जिसकी घोषणा 18 दिसंबर 2026 को हुई। यह Muse की बातचीत से निकाला गया उपयोगकर्ता की रुचियों और ख़रीदारी की पसंद का सारांश Facebook और Instagram जैसे Meta के अन्य ऐप्स के साथ साझा करता है।"}},{"@type":"Question","name":"Muse की चैट लोगों को दिखने वाले विज्ञापनों पर कब से असर डालेगी?","acceptedAnswer":{"@type":"Answer","text":"Meta का कहना है कि वह 31 मार्च से पहले विज्ञापनों को वैयक्तिकृत करने के लिए Interests का उपयोग नहीं करेगा। ख़ुद कनेक्टर का रोलआउट 18 दिसंबर 2026 के बाद के दिनों में शुरू हुआ।"}},{"@type":"Question","name":"क्या उपयोगकर्ता Muse को अपनी रुचियाँ साझा करने से रोक सकते हैं?","acceptedAnswer":{"@type":"Answer","text":"हाँ। उपयोगकर्ता सारांश को संपादित कर सकते हैं, नियम तय कर सकते हैं या कनेक्टर को डिस्कनेक्ट कर सकते हैं। Axios की रिपोर्ट है कि इसे बंद करने से नई जानकारी साझा होना रुक जाता है, लेकिन Meta पहले से जुटाई गई जानकारी का उपयोग जारी रख सकता है।"}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"होम","item":"https://farseev.com/hi/"},{"@type":"ListItem","position":2,"name":"एआई समाचार","item":"https://farseev.com/hi/blog/"},{"@type":"ListItem","position":3,"name":"Muse Interests: Meta एआई चैट को विज्ञापन संकेतों में बदल रहा है","item":"https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/hi/","jobTitle":"SOMIN.ai के संस्थापक और सीईओ; एआई में अतिथि प्रोफेसर","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/hi/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="मुख्य"><a href="/hi/#about">परिचय</a><a href="/hi/#research">अनुसंधान</a><a href="/hi/blog/" aria-current="page">एआई समाचार</a><a href="/hi/#talks">वार्ता</a><a href="/hi/#connect">संपर्क</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="भाषा" translate="no"><option value="en" lang="en" data-href="/blog/meta-muse-interests-chat-ad-signals/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/meta-muse-interests-chat-ad-signals/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/meta-muse-interests-chat-ad-signals/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/meta-muse-interests-chat-ad-signals/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/meta-muse-interests-chat-ad-signals/">한국어</option><option value="th" lang="th" data-href="/th/blog/meta-muse-interests-chat-ad-signals/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/meta-muse-interests-chat-ad-signals/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/meta-muse-interests-chat-ad-signals/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/meta-muse-interests-chat-ad-signals/">Bahasa Melayu</option><option value="hi" lang="hi" selected>हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/meta-muse-interests-chat-ad-signals/">Filipino</option><option value="es" lang="es" data-href="/es/blog/meta-muse-interests-chat-ad-signals/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/meta-muse-interests-chat-ad-signals/">Français</option><option value="de" lang="de" data-href="/de/blog/meta-muse-interests-chat-ad-signals/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/meta-muse-interests-chat-ad-signals/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/meta-muse-interests-chat-ad-signals/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/meta-muse-interests-chat-ad-signals/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="मेन्यू" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="ब्रेडक्रंब"><ol><li><a href="/hi/">होम</a></li><li><a href="/hi/blog/">एआई समाचार</a></li><li aria-current="page">Muse Interests: Meta एआई चैट को विज्ञापन संकेतों में बदल रहा है</li></ol></nav>
+      <p class="eyebrow">एआई समाचार की व्याख्या · विज्ञापन और मार्केटिंग एआई</p>
+      <h1 class="h-display">Muse Interests: Meta एआई चैट को विज्ञापन संकेतों में बदल रहा है</h1>
+      <p class="lead">Meta का Muse एजेंट अब आपकी रुचियों का सारांश Facebook और Instagram के साथ साझा कर सकता है। इस पर आधारित विज्ञापन 31 मार्च से पहले नहीं आएँगे। विज्ञापनदाताओं को क्या तैयारी करनी चाहिए।</p>
+      <p class="newsline"><span class="loc-dot"></span><span>समाचार: Meta ने Muse Interests कनेक्टर पेश किया, जो Muse की बातचीत का सारांश उसके अन्य ऐप्स के साथ साझा करता है (<time datetime="2026-12-18">18 दिसंबर 2026</time>)</span></p>
+      <p class="byline"><span>लेखक: <b>प्रो. Aleks Farseev</b></span><span class="dot"></span><time datetime="2026-12-28">28 दिसंबर 2026</time><span class="dot"></span><span>4 मिनट में पढ़ें</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>लोग निजी एजेंट को ऐसी बातें बताते हैं जो वे सर्च बॉक्स में कभी टाइप नहीं करेंगे। 18 दिसंबर को Meta ने कहा कि इन बातचीतों का सारांश उसके Muse एजेंट से Facebook और Instagram तक जा सकता है। इस पर आधारित वैयक्तिकृत विज्ञापन 31 मार्च से पहले शुरू नहीं होंगे। विज्ञापनदाताओं के पास यह सोचने के लिए लगभग तीन महीने हैं कि इसका क्या अर्थ है।</p>
+<h2>क्या हुआ</h2>
+<p>Meta ने <a href="https://muse.ai/blog/muse-interests-connector" target="_blank" rel="noopener">Muse Interests कनेक्टर</a> पेश किया, एक वैकल्पिक फ़ीचर जो Muse को उपयोगकर्ता की रुचियाँ और ख़रीदारी की पसंद Meta के अन्य ऐप्स के साथ साझा करने देता है। Meta का कहना है कि Muse उपयोगकर्ता की कही बातों से एक सारांश लिखता है और केवल वही सारांश साझा करता है, पूरी बातचीत नहीं। उसका उदाहरण हाइकिंग है: Muse से इसके बारे में पूछें, और हो सकता है कि आपको ट्रेल के बारे में ज़्यादा Reels या हाइकिंग गियर के विज्ञापन दिखें।</p>
+<p>यह कनेक्टर Muse के उन नए उपयोगकर्ताओं के लिए डिफ़ॉल्ट रूप से चालू है जिनके Meta Account में पहले से दूसरी प्रोफ़ाइल हैं। <a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy" target="_blank" rel="noopener">Axios की रिपोर्ट है</a> कि मौजूदा उपयोगकर्ताओं को इसे ख़ुद चालू करना होगा। कोई भी सेटिंग में सारांश पढ़ सकता है, उसे संपादित कर सकता है, क्या साझा किया जाए इसके नियम लिख सकता है, या कनेक्टर को डिस्कनेक्ट कर सकता है। Meta का कहना है कि बेहद निजी जानकारी को बाहर रखा जाता है, हालाँकि <a href="https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/" target="_blank" rel="noopener">PPC Land ध्यान दिलाता है</a> कि पोस्ट में इन श्रेणियों की सूची नहीं है।</p>
+<p>Axios की रिपोर्ट के दो ब्योरे ध्यान देने लायक हैं। Meta के एआई उत्पादों के प्रमुख Vishal Shah ने कहा कि फ़ीचर बंद करने से नई जानकारी साझा होना रुक जाता है, लेकिन Meta पहले से जुटाई गई जानकारी का उपयोग जारी रख सकता है। सारांश में कनेक्टर चालू होने से पहले की बातचीत भी शामिल हो सकती है।</p>
+<h2>यह क्यों मायने रखता है</h2>
+<p>लाइक या वीडियो व्यू एक इशारा है। "मुझे अप्रैल में गीले ट्रेल के लिए जूते चाहिए" जैसा वाक्य ज़रूरत का बयान है, जिसके साथ समय और एक शर्त जुड़ी है। यदि सारांश इस ब्योरे का एक हिस्सा भी बचाए रखते हैं, तो वे उन ज़्यादातर बातों से मज़बूत संकेत होंगे जिनका अनुमान विज्ञापन प्लेटफ़ॉर्म आज लगाते हैं।</p>
+<p>यह संकेत एक अलग तरह के रिश्ते से भी आता है। जब मैंने <a href="/hi/blog/meta-muse-personal-ai-agent/">Muse के लॉन्च</a> पर लिखा था, तब मैंने कहा था कि उपयोगकर्ता की ओर से काम करने वाले एजेंट को उसी उपयोगकर्ता के प्रति वफ़ादार होना चाहिए। Shah ने Axios से कहा कि Muse उपयोगकर्ता का न्यासी (फ़िड्यूशियरी) बना रहेगा और व्यावसायिक हितों को उसकी अनुशंसाओं की दिशा तय नहीं करनी चाहिए। Interests अपने आप में यह वादा नहीं तोड़ता, क्योंकि विज्ञापन कहीं और दिखते हैं। लेकिन इसका मतलब यह ज़रूर है कि एजेंट का अब एक दूसरा पाठक भी है।</p>
+<p>विज्ञापनदाताओं के लिए एक व्यावहारिक सीमा भी है। घोषणा में ऐसे किसी तरीक़े का ज़िक्र नहीं है जिससे विज्ञापनदाता सारांश देख सकें, उन्हें सीधे टार्गेट कर सकें या उन पर रिपोर्ट पा सकें। मुझे उम्मीद है कि यह संकेत <a href="/hi/blog/meta-advertising-week-2026-ai-ad-tools/">Meta के स्वचालित विज्ञापन टूल्स</a> के भीतर काम करेगा, जहाँ आप इसे नतीजों में महसूस करेंगे, पर इस पर उँगली नहीं रख पाएँगे।</p>
+<h2>मेरा शोध क्या कहता है</h2>
+<p>यह यूज़र प्रोफाइलिंग की कहानी है, और मेरा शोध प्रोफाइलिंग से ही शुरू हुआ था। <a href="https://doi.org/10.1145/2671188.2749381" target="_blank" rel="noopener">Harvesting Multiple Sources for User Profile Learning</a> (ICMR 2015) में हमने दिखाया कि स्रोतों को जोड़ने से किसी व्यक्ति की तस्वीर किसी एक स्रोत की तुलना में अधिक समृद्ध होती है। <a href="https://doi.org/10.1609/aaai.v34i10.7258" target="_blank" rel="noopener">I Know Where You Are Coming From</a> (AAAI 2020) में हमने पाया कि मॉडल किस स्रोत से सीखता है, इससे उसकी सटीकता बदल जाती है। एजेंट के साथ बातचीत एक नया स्रोत है, और यह मानने का कोई कारण नहीं कि वह पुराने स्रोतों की तरह ही व्यवहार करेगा।</p>
+<p>यही शक्ति सहमति का सवाल भी उठाती है। मैंने <a href="https://doi.org/10.1145/3539597.3575791" target="_blank" rel="noopener">WSDM 2023 के एक शोधपत्र</a> में स्वचालित प्रोफाइलिंग और विज्ञापन टार्गेटिंग की नैतिकता और निजता पर विचार किया था, और Forbes में <a href="https://www.forbes.com/councils/forbestechcouncil/2024/05/20/redemptive-marketing-the-path-to-resolving-transparency-and-performance-dilemmas-in-digital-advertising/" target="_blank" rel="noopener">रिडेम्प्टिव मार्केटिंग</a> के पक्ष में तर्क दिया है, जिसमें पारदर्शिता और प्रदर्शन एक-दूसरे को सहारा देते हैं। रुचियों का ऐसा सारांश जिसे पढ़ा और संपादित किया जा सके, अच्छा डिज़ाइन है। ऐसी डिफ़ॉल्ट सेटिंग, जिस पर बहुत-से लोगों का कभी ध्यान ही नहीं जाएगा, उससे कमज़ोर डिज़ाइन है।</p>
+<h2>विज्ञापनदाताओं को 31 मार्च से पहले क्या करना चाहिए</h2>
+<ul><li>बेसलाइन अभी दर्ज करें। जनवरी और फ़रवरी के नतीजे अभियान के अनुसार सहेज लें, ताकि आप उनकी तुलना अप्रैल और उसके बाद के नतीजों से कर सकें।</li><li>कही गई ज़रूरतों के लिए क्रिएटिव लिखें। वे पूरे वाक्य सूचीबद्ध करें जो आपके ग्राहक मदद माँगते समय बोलते हैं, और हर एक का जवाब देने वाला कम से कम एक विज्ञापन बनाएँ।</li><li>असहज करने वाले विज्ञापन से बचें। ऐसी कॉपी न लिखें जिससे इशारा मिले कि आप जानते हैं कि किसी ने अपने असिस्टेंट को क्या बताया। इससे जितना भरोसा मिलेगा, उससे ज़्यादा टूटेगा।</li><li>एक ईमानदार जवाब तैयार रखें। ग्राहक पूछेंगे कि उन्हें आपका विज्ञापन क्यों दिखा। आपकी टीम को यह बता पाना चाहिए कि आप क्या जानते हैं और प्लेटफ़ॉर्म क्या तय करता है।</li><li>Meta के अपने प्रतिनिधि से दो सवाल पूछें: क्या Interests की रिपोर्टिंग अलग से होगी, और क्या कोई विज्ञापनदाता इसे बाहर रख सकता है?</li></ul>
+<p>बातचीत विज्ञापन इन्वेंटरी के लिए जानकारी का सबसे अच्छा स्रोत बनती जा रही है। इससे फ़ायदा उन ब्रांडों को होगा जिनसे परिचय कराए जाने पर लोगों को एतराज़ न हो।</p>
+<h2 id="faq">अक्सर पूछे जाने वाले प्रश्न</h2>
+<div class="faq"><details><summary>Muse Interests कनेक्टर क्या है?</summary><p>यह Meta के Muse एजेंट का एक वैकल्पिक फ़ीचर है, जिसकी घोषणा 18 दिसंबर 2026 को हुई। यह Muse की बातचीत से निकाला गया उपयोगकर्ता की रुचियों और ख़रीदारी की पसंद का सारांश Facebook और Instagram जैसे Meta के अन्य ऐप्स के साथ साझा करता है।</p></details><details><summary>Muse की चैट लोगों को दिखने वाले विज्ञापनों पर कब से असर डालेगी?</summary><p>Meta का कहना है कि वह 31 मार्च से पहले विज्ञापनों को वैयक्तिकृत करने के लिए Interests का उपयोग नहीं करेगा। ख़ुद कनेक्टर का रोलआउट 18 दिसंबर 2026 के बाद के दिनों में शुरू हुआ।</p></details><details><summary>क्या उपयोगकर्ता Muse को अपनी रुचियाँ साझा करने से रोक सकते हैं?</summary><p>हाँ। उपयोगकर्ता सारांश को संपादित कर सकते हैं, नियम तय कर सकते हैं या कनेक्टर को डिस्कनेक्ट कर सकते हैं। Axios की रिपोर्ट है कि इसे बंद करने से नई जानकारी साझा होना रुक जाता है, लेकिन Meta पहले से जुटाई गई जानकारी का उपयोग जारी रख सकता है।</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">स्रोत</h2><ol><li translate="no"><a href="https://muse.ai/blog/muse-interests-connector" target="_blank" rel="noopener">Introducing the Muse Interests Connector</a> — Meta (Muse), 18 December 2026</li><li translate="no"><a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy" target="_blank" rel="noopener">Meta's AI ambitions circle back to advertising</a> — Axios, 18 December 2026</li><li translate="no"><a href="https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/" target="_blank" rel="noopener">Muse chat summaries head to Instagram, with ads no earlier than March 31</a> — PPC Land, 20 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>प्रो. Aleks Farseev</b> SOMIN.ai के संस्थापक और सीईओ तथा NUS और INSEAD में एआई के अतिथि प्रोफेसर हैं। उनका सहकर्मी-समीक्षित शोध मल्टी-सोर्स यूज़र प्रोफाइलिंग, व्यक्तित्व-सजग अनुशंसा और मार्केटिंग के लिए व्याख्या-योग्य एआई पर केंद्रित है।</p>
+<p class="links"><a href="/hi/">Aleks के बारे में</a><a href="/hi/#publications">प्रकाशन</a><a href="/hi/blog/">और एआई समाचार</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">पढ़ना जारी रखें</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">और एआई समाचार, व्याख्या के साथ</h2></div>
+    <div class="cards-3"><a class="pcard" href="/hi/blog/wpp-q3-2026-agentic-agency/"><span class="meta">विज्ञापन और मार्केटिंग एआई · 29 अक्टूबर 2026</span><h3>WPP की 2026 की तीसरी तिमाही: एआई के दबाव में एजेंसी मॉडल</h3><p>WPP ने लाइक-फ़ॉर-लाइक शुद्ध राजस्व में गिरावट दर्ज की, जबकि उसके सीईओ ने WPP Open के ज़रिए एआई-सक्षम सेवाओं की माँग की ओर इशारा किया। एजेंसियों के लिए इसका क्या अर्थ है।</p><span class="go">पढ़ें →</span></a><a class="pcard" href="/hi/blog/meta-q3-2026-ai-ads-creators-apac/"><span class="meta">विज्ञापन और मार्केटिंग एआई · 21 अक्टूबर 2026</span><h3>Meta Q3 2026: एआई ने विज्ञापन कीमतें बढ़ाईं, क्रिएटर्स बने एक चैनल</h3><p>Meta की 2026 की तीसरी तिमाही: विज्ञापन राजस्व 26% ऊपर, प्रति विज्ञापन कीमत 14% ऊपर, पार्टनरशिप विज्ञापन $15bn रन रेट से आगे, और एक बहुत अलग एशिया-प्रशांत। इसका क्या अर्थ है।</p><span class="go">पढ़ें →</span></a><a class="pcard" href="/hi/blog/meta-advertising-week-2026-ai-ad-tools/"><span class="meta">विज्ञापन और मार्केटिंग एआई · 6 अक्टूबर 2026</span><h3>Meta के नए एआई विज्ञापन टूल: ऑटोमेशन को अब भी व्याख्या चाहिए</h3><p>Advertising Week New York में Meta ने एआई वीडियो, अपने विज्ञापन असिस्टेंट, सरल भाषा वाली ऑडियंस और एक Ads MCP server का विस्तार किया। मार्केटर्स को अब भी किस पर नियंत्रण रखना चाहिए।</p><span class="go">पढ़ें →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">जेनएआई सीईओ, एआई प्रोफेसर, कीनोट वक्ता और अकॉर्डियन वादक। सिंगापुर से दुनिया तक, गहन शोध और वास्तविक मार्केटिंग को जोड़ते हुए।</p>
+      </div>
+      <div>
+        <h6>अन्वेषण</h6>
+        <ul>
+          <li><a href="/hi/">होम</a></li>
+          <li><a href="/hi/blog/">एआई समाचार ब्लॉग</a></li>
+          <li><a href="/hi/#research">अनुसंधान</a></li>
+          <li><a href="/hi/#publications">प्रकाशन</a></li>
+          <li><a href="/hi/#connect">संपर्क</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>अन्य जगहों पर</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>विचार मेरे अपने हैं। समाचार तथ्यों के साथ उनके स्रोतों के लिंक दिए गए हैं।</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

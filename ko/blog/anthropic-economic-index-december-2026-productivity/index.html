@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 노출도 높은 산업의 생산성 20% 상승, 이제 무엇을 할까 | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Anthropic의 12월 Economic Index에 따르면 AI 노출도가 높은 미국 산업에서 생산성이 더 빠르게 증가했고 눈에 띄는 일자리 감소는 없었습니다. 마케팅 팀은 이를 어떻게 읽어야 할까요." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/anthropic-economic-index-december-2026-productivity/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/anthropic-economic-index-december-2026-productivity/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="AI 노출도 높은 산업의 생산성 20% 상승, 이제 무엇을 할까 | Prof. Aleks Farseev" />
+<meta property="og:description" content="Anthropic의 12월 Economic Index에 따르면 AI 노출도가 높은 미국 산업에서 생산성이 더 빠르게 증가했고 눈에 띄는 일자리 감소는 없었습니다. 마케팅 팀은 이를 어떻게 읽어야 할까요." />
+<meta property="og:url" content="https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Aleks Farseev 교수 — AI 뉴스 해설" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2027-01-01" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="일과 역량" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AI 노출도 높은 산업의 생산성 20% 상승, 이제 무엇을 할까 | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Anthropic의 12월 Economic Index에 따르면 AI 노출도가 높은 미국 산업에서 생산성이 더 빠르게 증가했고 눈에 띄는 일자리 감소는 없었습니다. 마케팅 팀은 이를 어떻게 읽어야 할까요." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/#article","mainEntityOfPage":"https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/","url":"https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/","headline":"AI 노출도 높은 산업의 생산성 20% 상승, 이제 무엇을 할까","description":"Anthropic의 12월 Economic Index에 따르면 AI 노출도가 높은 미국 산업에서 생산성이 더 빠르게 증가했고 눈에 띄는 일자리 감소는 없었습니다. 마케팅 팀은 이를 어떻게 읽어야 할까요.","image":"https://farseev.com/og-image.png","inLanguage":"ko","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/ko/blog/#blog"},"articleSection":"일과 역량","about":{"@type":"Thing","name":"Anthropic, 생산성·일자리·임금을 다룬 2026년 12월 Economic Index 보고서 발표"},"wordCount":886,"citation":[{"@type":"CreativeWork","name":"Anthropic Economic Index report: Undercurrents","url":"https://www.anthropic.com/research/economic-index-december-2026-report","publisher":"Anthropic","datePublished":"2026-12-15"}]},{"@type":"FAQPage","@id":"https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/#faq","mainEntity":[{"@type":"Question","name":"Anthropic의 2026년 12월 Economic Index는 무엇을 발견했나요?","acceptedAnswer":{"@type":"Answer","text":"AI 노출도가 가장 높은 미국 산업의 노동 생산성은 2022년 말 이후 20% 이상 올랐고, 노출도가 낮은 산업에서는 3% 올랐습니다. 보고서는 노출도가 높은 직종의 근로자와 그 외 근로자 간 실업률 격차가 눈에 띄게 벌어진 흔적은 찾지 못했습니다."}},{"@type":"Question","name":"AI 때문에 실업률이 올랐나요?","acceptedAnswer":{"@type":"Answer","text":"이 보고서에 따르면 눈에 띄는 상승은 없습니다. AI 노출도가 높은 직종의 근로자와 그 외 근로자 간 실업률 차이는 일정하게 유지되었습니다. 저자들은 고용과 임금에 미치는 전반적인 영향이 아직 불분명하다고 말합니다."}},{"@type":"Question","name":"이 수치는 얼마나 믿을 만한가요?","acceptedAnswer":{"@type":"Answer","text":"유용하지만 한계가 있습니다. 저자들은 생산성 증가가 빨라진 원인이 AI만은 아닐 가능성이 크다고 말하며, 조사 대상은 개인 요금제를 쓰는 Claude 사용자입니다. 또한 Anthropic은 연구 대상인 제품을 만드는 회사이기도 합니다."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://farseev.com/ko/"},{"@type":"ListItem","position":2,"name":"AI 뉴스","item":"https://farseev.com/ko/blog/"},{"@type":"ListItem","position":3,"name":"AI 노출도 높은 산업의 생산성 20% 상승, 이제 무엇을 할까","item":"https://farseev.com/ko/blog/anthropic-economic-index-december-2026-productivity/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/ko/","jobTitle":"SOMIN.ai 창업자 겸 CEO, AI 초빙교수","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/ko/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="본문"><a href="/ko/#about">소개</a><a href="/ko/#research">연구</a><a href="/ko/blog/" aria-current="page">AI 뉴스</a><a href="/ko/#talks">강연</a><a href="/ko/#connect">연락</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="언어" translate="no"><option value="en" lang="en" data-href="/blog/anthropic-economic-index-december-2026-productivity/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/anthropic-economic-index-december-2026-productivity/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/anthropic-economic-index-december-2026-productivity/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/anthropic-economic-index-december-2026-productivity/">日本語</option><option value="ko" lang="ko" selected>한국어</option><option value="th" lang="th" data-href="/th/blog/anthropic-economic-index-december-2026-productivity/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/anthropic-economic-index-december-2026-productivity/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/anthropic-economic-index-december-2026-productivity/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/anthropic-economic-index-december-2026-productivity/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/anthropic-economic-index-december-2026-productivity/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/anthropic-economic-index-december-2026-productivity/">Filipino</option><option value="es" lang="es" data-href="/es/blog/anthropic-economic-index-december-2026-productivity/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/anthropic-economic-index-december-2026-productivity/">Français</option><option value="de" lang="de" data-href="/de/blog/anthropic-economic-index-december-2026-productivity/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/anthropic-economic-index-december-2026-productivity/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/anthropic-economic-index-december-2026-productivity/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/anthropic-economic-index-december-2026-productivity/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="이동 경로"><ol><li><a href="/ko/">홈</a></li><li><a href="/ko/blog/">AI 뉴스</a></li><li aria-current="page">AI 노출도 높은 산업의 생산성 20% 상승, 이제 무엇을 할까</li></ol></nav>
+      <p class="eyebrow">AI 뉴스 해설 · 일과 역량</p>
+      <h1 class="h-display">AI 노출도 높은 산업의 생산성 20% 상승, 이제 무엇을 할까</h1>
+      <p class="lead">Anthropic의 12월 Economic Index에 따르면 AI 노출도가 높은 미국 산업에서 생산성이 더 빠르게 증가했고 눈에 띄는 일자리 감소는 없었습니다. 마케팅 팀은 이를 어떻게 읽어야 할까요.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>뉴스: Anthropic, 생산성·일자리·임금을 다룬 2026년 12월 Economic Index 보고서 발표(<time datetime="2026-12-15">2026년 12월 15일</time>)</span></p>
+      <p class="byline"><span>글: <b>Aleks Farseev 교수</b></span><span class="dot"></span><time datetime="2027-01-01">2027년 1월 1일</time><span class="dot"></span><span>4분 읽기</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>새해 첫 근무 주는 팀마다 “AI를 더 많이 쓰겠다”고 약속하는 때입니다. 그 약속을 하기 전에 읽어 볼 만한 글이 Anthropic의 최신 Economic Index입니다. 고무적인 숫자가 담겨 있으면서도, 그 숫자가 입증하는 바가 얼마나 적은지 이례적으로 솔직하게 밝히기 때문입니다.</p>
+<h2>무슨 일이 있었나</h2>
+<p>12월 15일 Anthropic은 미국 노동 시장에 초점을 맞춘 Economic Index 최신판 <a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">Undercurrents</a>를 발표했습니다. AI 노출도가 가장 높은 산업의 노동 생산성은 2022년 말 이후 20% 이상 올랐고, 노출도가 낮은 산업에서는 3% 올랐습니다. 저자들은 이를 바탕으로 조심스러운 추정치를 내놓습니다. 2025년 이후 AI가 미국 생산성 증가율을 연간 0.3~1%포인트 높였을 수 있다는 것입니다.</p>
+<p>우려했던 일자리 충격은 전체 수치에서 보이지 않습니다. 노출도가 높은 직종의 근로자와 그 외 근로자 간 실업률 격차는 일정하게 유지되었고, 시간당 임금도 두 집단에서 거의 나란히 움직였습니다. 현재 업무에 AI를 쓴다고 답한 미국 기업은 4분의 1로, 1년 전의 17%에서 늘었습니다.</p>
+<p>보고서는 근로자에게도 물었습니다. 노출도가 높은 직종에서 일하는 Claude 사용자 가운데 AI가 자신의 생산성을 “많이” 또는 “엄청나게” 높여 준다고 답한 비율은 4월 73%에서 10월 84%로 올랐습니다. 근로자들은 평균적으로 자기 업무의 44%를 AI가 전적으로 혼자서 할 수 있다고 답했으며, 이는 이전의 36%에서 높아진 수치입니다.</p>
+<h2>어디까지 믿을 수 있나</h2>
+<p>주의할 점은 보고서 안에 적혀 있고, 모두 중요합니다. 저자들은 성장이 빨라진 원인이 AI만은 아닐 가능성이 크다고 썼습니다. 2025년을 출발점으로 고른 것은 부분적으로 데이터를 살펴본 뒤의 결정이었고, 출발점을 더 앞당기면 변화가 더 작게 나타납니다. 조사 대상은 개인 요금제로 Claude를 쓰는 사람들이므로, 평범한 사무실보다는 열성 사용자를 더 잘 설명합니다. 게다가 Anthropic은 자신이 측정하는 제품을 판매하는 회사이기도 합니다. 저라면 조사 결과의 방향은 활용하되 소수점까지는 신경 쓰지 않겠습니다.</p>
+<h2>마케팅에 왜 중요한가</h2>
+<p>작은 숫자 하나가 제 눈길을 끌었습니다. 영업직의 경우 <a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">Claude와 나눈 업무 대화의 34%</a>가 컴퓨터 관련 작업에 관한 것이고, 영업 자체에 관한 것은 6%에 불과합니다. 사람들은 스크립트, 스프레드시트, 작은 도구처럼 본업 옆에 있는 일에 AI를 쓰고 있습니다. 보고서가 측정한 것은 아니지만, 저는 많은 마케팅 팀에서도 비슷한 양상이 나타날 것으로 예상합니다.</p>
+<p>여기에는 두 가지 면이 있습니다. 개발자를 석 달 동안 기다려 온 마케터에게는 좋은 소식입니다. 한편으로는 무엇을, 누구에게, 왜 말할지 정하는 것 같은 업무의 핵심은 사용 통계가 시사하는 것보다 훨씬 덜 변하고 있을지 모른다는 뜻이기도 합니다.</p>
+<p>저는 전에 <a href="/ko/blog/anthropic-economic-scenarios-knowledge-work/">Anthropic의 세 가지 경제 시나리오</a>에 대해, 그리고 AI가 할 수 있는 일과 실제로 AI로 하는 일 사이의 격차에 대해 쓴 적이 있습니다. 저는 그 격차를 주로 <a href="/ko/blog/claude-frontier-academy-ai-deployment-gap/">사람의 문제</a>로 봅니다. 이번 보고서는 실제 데이터에서 그 격차를 처음으로 들여다본 것입니다. 격차는 일부 산업에서 좁혀지고 있으며, 그 속도는 느립니다.</p>
+<h2>제 연구가 말하는 것</h2>
+<p>생산성 수치는 시간당 더 많이 생산되었다는 것을 알려 줍니다. 그 결과물이 좋았는지는 알려 주지 않습니다. 광고에서는 그 차이가 전부입니다. 평범한 크리에이티브가 열 배 늘어나면 대개는 소음이 열 배 늘어날 뿐이기 때문입니다. <a href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener">콘텐츠 획일화에 대응하는 방법</a>에 관한 저희 SIGIR 2026 논문이 바로 이 문제를 다룹니다. 모두가 같은 어시스턴트를 쓰면 글이 비슷비슷해지기 시작합니다.</p>
+<p>그래서 저라면 모든 생산성 지표에 품질 지표를 짝지을 것입니다. <a href="https://doi.org/10.1145/3746027.3758167" target="_blank" rel="noopener">MindFuse</a>(ACM Multimedia 2025)에서 저희는 크리에이티브 평가와 언어 모델을 결합해, 시스템이 아이디어를 내는 동시에 그중 하나를 선호할 이유도 제시하도록 했습니다. 선택은 여전히 마케터의 몫입니다. 이 두 번째 단계가 없는 속도는 대기 줄을 제작에서 승인으로 옮길 뿐입니다.</p>
+<h2>마케팅 팀을 위한 다섯 가지 새해 결심</h2>
+<ul><li>서른 가지가 아니라 세 가지 업무를 고르십시오. 자주 하고, 실제로 시간이 들며, “좋다”의 기준이 분명한 일을 선택하십시오.</li><li>시작하기 전에 측정하십시오. 2주 동안 소요 시간과 오류율을 기록해 두면, 3월에는 느낌이 아니라 비교 자료를 갖게 됩니다.</li><li>속도와 함께 품질도 추적하십시오. 업무마다 누가 무엇을 기준으로 결과물을 확인할지 정하십시오.</li><li>절약한 시간을 어디에 쓸지 분명히 하십시오. 아무도 정하지 않으면 그 시간은 같은 것의 또 다른 버전들로 채워질 것입니다.</li><li>사람들이 작은 도구를 만들게 하고, 그 목록을 관리하십시오. 어떤 도구가 있고, 어떤 데이터를 다루며, 누가 관리하는지 아는 사람이 있어야 합니다.</li></ul>
+<p>저자들은 일자리와 임금에 미치는 전반적인 영향이 아직 불분명하다고 말하며, 저는 그것이 정직한 답이라고 생각합니다. 올해 여러분의 팀에 일어날 일은 어떤 전국 평균보다도 이 다섯 가지 결정에 더 좌우됩니다.</p>
+<h2 id="faq">FAQ</h2>
+<div class="faq"><details><summary>Anthropic의 2026년 12월 Economic Index는 무엇을 발견했나요?</summary><p>AI 노출도가 가장 높은 미국 산업의 노동 생산성은 2022년 말 이후 20% 이상 올랐고, 노출도가 낮은 산업에서는 3% 올랐습니다. 보고서는 노출도가 높은 직종의 근로자와 그 외 근로자 간 실업률 격차가 눈에 띄게 벌어진 흔적은 찾지 못했습니다.</p></details><details><summary>AI 때문에 실업률이 올랐나요?</summary><p>이 보고서에 따르면 눈에 띄는 상승은 없습니다. AI 노출도가 높은 직종의 근로자와 그 외 근로자 간 실업률 차이는 일정하게 유지되었습니다. 저자들은 고용과 임금에 미치는 전반적인 영향이 아직 불분명하다고 말합니다.</p></details><details><summary>이 수치는 얼마나 믿을 만한가요?</summary><p>유용하지만 한계가 있습니다. 저자들은 생산성 증가가 빨라진 원인이 AI만은 아닐 가능성이 크다고 말하며, 조사 대상은 개인 요금제를 쓰는 Claude 사용자입니다. 또한 Anthropic은 연구 대상인 제품을 만드는 회사이기도 합니다.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">출처</h2><ol><li translate="no"><a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">Anthropic Economic Index report: Undercurrents</a> — Anthropic, 15 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Aleks Farseev 교수</b>는 SOMIN.ai 창업자 겸 CEO이자 NUS와 INSEAD의 AI 초빙교수입니다. 동료심사를 거친 그의 연구는 다중 출처 사용자 프로파일링, 성격 인식 추천, 마케팅을 위한 설명 가능한 AI를 다룹니다.</p>
+<p class="links"><a href="/ko/">Aleks 소개</a><a href="/ko/#publications">논문</a><a href="/ko/blog/">더 많은 AI 뉴스</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">계속 읽기</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">더 많은 AI 뉴스 해설</h2></div>
+    <div class="cards-3"><a class="pcard" href="/ko/blog/claude-frontier-academy-ai-deployment-gap/"><span class="meta">일과 역량 · 2026년 10월 2일</span><h3>AI 도입 격차는 사람의 문제다</h3><p>Anthropic은 컨설팅사, 은행과 함께 2027년까지 Frontier Deployed Engineer 1만 명을 양성하는 데 1억 달러를 투입하기로 했습니다. 마케팅에도 이런 역할이 필요한 이유.</p><span class="go">읽기 →</span></a><a class="pcard" href="/ko/blog/anthropic-economic-scenarios-knowledge-work/"><span class="meta">일과 역량 · 2026년 9월 9일</span><h3>AI 경제 시나리오 세 가지와 마케팅 일자리의 미래</h3><p>Anthropic은 2030년까지 AI가 미국 경제에 미칠 영향에 대해 완만한 수준부터 극단적인 수준까지 세 가지 시나리오를 발표했습니다. 지식 노동 분석 결과가 마케팅 커리어에 주는 의미.</p><span class="go">읽기 →</span></a><a class="pcard" href="/ko/blog/meta-muse-interests-chat-ad-signals/"><span class="meta">광고·마케팅 AI · 2026년 12월 18일</span><h3>Muse Interests: Meta, AI 대화를 광고 신호로 바꾸다</h3><p>Meta의 Muse 에이전트가 이제 사용자의 관심사 요약을 Facebook, Instagram과 공유할 수 있습니다. 광고 적용은 빨라야 3월 31일입니다. 광고주가 준비해야 할 일.</p><span class="go">읽기 →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">생성형 AI CEO, AI 교수, 기조연설자이자 아코디언 연주자. 싱가포르에서 세계로, 심층 연구와 현실 마케팅을 잇습니다.</p>
+      </div>
+      <div>
+        <h6>둘러보기</h6>
+        <ul>
+          <li><a href="/ko/">홈</a></li>
+          <li><a href="/ko/blog/">AI 뉴스 블로그</a></li>
+          <li><a href="/ko/#research">연구</a></li>
+          <li><a href="/ko/#publications">논문</a></li>
+          <li><a href="/ko/#connect">연락</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>다른 채널</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>의견은 저의 개인적 견해입니다. 뉴스 사실관계는 출처에 링크되어 있습니다.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

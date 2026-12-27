@@ -1,0 +1,54 @@
+title: Muse Interests: Meta Turns AI Chats Into Ad Signals
+dek: Meta's Muse agent can now share a summary of your interests with Facebook and Instagram. Ads follow no earlier than 31 March. What advertisers should prepare.
+news: Meta introduces the Muse Interests connector, which shares a summary of Muse conversations with its other apps
+news_date: 2026-12-18
+published: 2026-12-28
+topic: Ads and marketing AI
+source: Introducing the Muse Interests Connector | Meta (Muse) | 2026-12-18 | https://muse.ai/blog/muse-interests-connector
+source: Meta's AI ambitions circle back to advertising | Axios | 2026-12-18 | https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy
+source: Muse chat summaries head to Instagram, with ads no earlier than March 31 | PPC Land | 2026-12-20 | https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/
+---
+People tell a personal agent things they would never type into a search box. On 18 December Meta said that a summary of those conversations can travel from its Muse agent to Facebook and Instagram. Personalised ads based on it will start no earlier than 31 March. Advertisers have about three months to think about what that means.
+
+## What happened
+
+Meta introduced [the Muse Interests connector](https://muse.ai/blog/muse-interests-connector), an optional feature that lets Muse share a user's interests and shopping preferences with Meta's other apps. Meta says Muse writes a summary from what the user has said and shares only that summary, not the whole conversation. Its example is hiking: ask Muse about it, and you may see more Reels about trails or ads for hiking gear.
+
+The connector is on by default for new Muse users who already have other profiles in their Meta Account. [Axios reports](https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy) that existing users must opt in. Anyone can read the summary in Settings, edit it, write rules about what may be shared, or disconnect. Meta says highly personal information is excluded, although [PPC Land notes](https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/) that the post does not list the categories.
+
+Two details in the Axios report deserve attention. Vishal Shah, Meta's AI products chief, said that switching the feature off stops new sharing, but Meta could keep using what it has already collected. The summary can also draw on conversations from before the connector was enabled.
+
+## Why it matters
+
+A like or a video view is a hint. A sentence such as "I need boots for a wet trail in April" is a statement of need, with a time and a constraint attached. If the summaries keep even part of that detail, they will be a stronger signal than most of what ad platforms infer today.
+
+The signal also comes from a different kind of relationship. When I wrote about [the launch of Muse](/blog/meta-muse-personal-ai-agent/), I said that an agent acting for a user must be loyal to that user. Shah told Axios that Muse will remain a fiduciary of the user and that commercial interests should not steer its recommendations. Interests does not break that promise by itself, because the ads appear elsewhere. It does mean that the agent now has a second reader.
+
+For advertisers there is a practical limit as well. The announcement does not mention any way for advertisers to see the summaries, target them directly or report on them. I expect the signal to work inside [Meta's automated ad tools](/blog/meta-advertising-week-2026-ai-ad-tools/), where you will feel it in results without being able to point to it.
+
+## What my research says
+
+This is a user profiling story, and profiling is where my research began. In [Harvesting Multiple Sources for User Profile Learning](https://doi.org/10.1145/2671188.2749381) (ICMR 2015) we showed that combining sources gives a richer picture of a person than any single one. In [I Know Where You Are Coming From](https://doi.org/10.1609/aaai.v34i10.7258) (AAAI 2020) we found that the source a model learns from changes how accurate it is. A conversation with an agent is a new source, and there is no reason to assume it behaves like the old ones.
+
+The same power raises the question of consent. I looked at the ethics and privacy of automated profiling and ad targeting in [a WSDM 2023 paper](https://doi.org/10.1145/3539597.3575791), and I have argued in Forbes for [redemptive marketing](https://www.forbes.com/councils/forbestechcouncil/2024/05/20/redemptive-marketing-the-path-to-resolving-transparency-and-performance-dilemmas-in-digital-advertising/), where transparency and performance support each other. An editable, readable interest summary is a good design. A default that many people will never notice is a weaker one.
+
+## What advertisers should do before 31 March
+
+- Record a baseline now. Save January and February results by campaign, so that you can compare them with April and later.
+- Write creative for stated needs. List the full sentences your customers say when they ask for help, and make at least one ad that answers each of them.
+- Avoid the uncanny ad. Do not write copy that hints you know what someone told their assistant. It will cost more trust than it earns.
+- Prepare an honest answer. Customers will ask why they saw your ad. Your team should be able to say what you know and what the platform decides.
+- Ask your Meta representative two questions: will Interests be reported separately, and can an advertiser exclude it?
+
+Conversation is becoming ad inventory's best informant. The brands that gain from it will be the ones people would not mind being introduced to.
+
+## FAQ
+
+? What is the Muse Interests connector?
+It is an optional feature in Meta's Muse agent, announced on 18 December 2026. It shares a summary of a user's interests and shopping preferences, drawn from Muse conversations, with Meta's other apps such as Facebook and Instagram.
+
+? When will Muse chats affect the ads people see?
+Meta says it will not use Interests to personalise ads before 31 March. The rollout of the connector itself began in the days after 18 December 2026.
+
+? Can users stop Muse from sharing their interests?
+Yes. Users can edit the summary, set rules or disconnect the connector. Axios reports that switching it off stops new sharing, but Meta could continue to use information it has already collected.

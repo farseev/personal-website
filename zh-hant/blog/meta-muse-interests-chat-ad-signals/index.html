@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muse Interests：Meta 把 AI 聊天變成廣告訊號 | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Meta 的 Muse 代理現在可以把你的興趣摘要分享給 Facebook 與 Instagram，相關廣告最快 3 月 31 日上路。廣告主該做哪些準備。" />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/meta-muse-interests-chat-ad-signals/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/meta-muse-interests-chat-ad-signals/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Muse Interests：Meta 把 AI 聊天變成廣告訊號 | Prof. Aleks Farseev" />
+<meta property="og:description" content="Meta 的 Muse 代理現在可以把你的興趣摘要分享給 Facebook 與 Instagram，相關廣告最快 3 月 31 日上路。廣告主該做哪些準備。" />
+<meta property="og:url" content="https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Aleks Farseev 教授——AI 新聞解讀" />
+<meta property="og:locale" content="zh_TW" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-28" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="廣告與行銷 AI" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Muse Interests：Meta 把 AI 聊天變成廣告訊號 | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Meta 的 Muse 代理現在可以把你的興趣摘要分享給 Facebook 與 Instagram，相關廣告最快 3 月 31 日上路。廣告主該做哪些準備。" />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/#article","mainEntityOfPage":"https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/","url":"https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/","headline":"Muse Interests：Meta 把 AI 聊天變成廣告訊號","description":"Meta 的 Muse 代理現在可以把你的興趣摘要分享給 Facebook 與 Instagram，相關廣告最快 3 月 31 日上路。廣告主該做哪些準備。","image":"https://farseev.com/og-image.png","inLanguage":"zh-Hant","datePublished":"2026-12-28","dateModified":"2026-12-28","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/zh-hant/blog/#blog"},"articleSection":"廣告與行銷 AI","about":{"@type":"Thing","name":"Meta 推出 Muse Interests 連接器，將 Muse 對話摘要分享給旗下其他應用程式"},"wordCount":853,"citation":[{"@type":"CreativeWork","name":"Introducing the Muse Interests Connector","url":"https://muse.ai/blog/muse-interests-connector","publisher":"Meta (Muse)","datePublished":"2026-12-18"},{"@type":"CreativeWork","name":"Meta's AI ambitions circle back to advertising","url":"https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy","publisher":"Axios","datePublished":"2026-12-18"},{"@type":"CreativeWork","name":"Muse chat summaries head to Instagram, with ads no earlier than March 31","url":"https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/","publisher":"PPC Land","datePublished":"2026-12-20"}]},{"@type":"FAQPage","@id":"https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/#faq","mainEntity":[{"@type":"Question","name":"什麼是 Muse Interests 連接器？","acceptedAnswer":{"@type":"Answer","text":"它是 Meta 的 Muse 代理中的一項選用功能，於 2026 年 12 月 18 日公布。它會從 Muse 對話中整理出使用者興趣與購物偏好的摘要，分享給 Facebook 與 Instagram 等 Meta 的其他應用程式。"}},{"@type":"Question","name":"Muse 聊天什麼時候會開始影響人們看到的廣告？","acceptedAnswer":{"@type":"Answer","text":"Meta 表示，在 3 月 31 日之前不會使用 Interests 來個人化廣告。連接器本身則是從 2026 年 12 月 18 日之後的幾天開始陸續推出。"}},{"@type":"Question","name":"使用者可以阻止 Muse 分享自己的興趣嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。使用者可以編輯摘要、設定規則，或中斷連接器。Axios 報導，關閉它會停止新的分享，但 Meta 可能繼續使用已經蒐集到的資訊。"}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://farseev.com/zh-hant/"},{"@type":"ListItem","position":2,"name":"AI 新聞","item":"https://farseev.com/zh-hant/blog/"},{"@type":"ListItem","position":3,"name":"Muse Interests：Meta 把 AI 聊天變成廣告訊號","item":"https://farseev.com/zh-hant/blog/meta-muse-interests-chat-ad-signals/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/zh-hant/","jobTitle":"SOMIN.ai 創辦人暨執行長；AI 客座教授","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/zh-hant/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="主要"><a href="/zh-hant/#about">關於</a><a href="/zh-hant/#research">研究</a><a href="/zh-hant/blog/" aria-current="page">AI 新聞</a><a href="/zh-hant/#talks">演講</a><a href="/zh-hant/#connect">聯繫</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="語言" translate="no"><option value="en" lang="en" data-href="/blog/meta-muse-interests-chat-ad-signals/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/meta-muse-interests-chat-ad-signals/">简体中文</option><option value="zh-hant" lang="zh-Hant" selected>繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/meta-muse-interests-chat-ad-signals/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/meta-muse-interests-chat-ad-signals/">한국어</option><option value="th" lang="th" data-href="/th/blog/meta-muse-interests-chat-ad-signals/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/meta-muse-interests-chat-ad-signals/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/meta-muse-interests-chat-ad-signals/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/meta-muse-interests-chat-ad-signals/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/meta-muse-interests-chat-ad-signals/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/meta-muse-interests-chat-ad-signals/">Filipino</option><option value="es" lang="es" data-href="/es/blog/meta-muse-interests-chat-ad-signals/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/meta-muse-interests-chat-ad-signals/">Français</option><option value="de" lang="de" data-href="/de/blog/meta-muse-interests-chat-ad-signals/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/meta-muse-interests-chat-ad-signals/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/meta-muse-interests-chat-ad-signals/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/meta-muse-interests-chat-ad-signals/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="選單" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="導覽路徑"><ol><li><a href="/zh-hant/">首頁</a></li><li><a href="/zh-hant/blog/">AI 新聞</a></li><li aria-current="page">Muse Interests：Meta 把 AI 聊天變成廣告訊號</li></ol></nav>
+      <p class="eyebrow">AI 新聞解讀 · 廣告與行銷 AI</p>
+      <h1 class="h-display">Muse Interests：Meta 把 AI 聊天變成廣告訊號</h1>
+      <p class="lead">Meta 的 Muse 代理現在可以把你的興趣摘要分享給 Facebook 與 Instagram，相關廣告最快 3 月 31 日上路。廣告主該做哪些準備。</p>
+      <p class="newsline"><span class="loc-dot"></span><span>新聞：Meta 推出 Muse Interests 連接器，將 Muse 對話摘要分享給旗下其他應用程式（<time datetime="2026-12-18">2026 年 12 月 18 日</time>）</span></p>
+      <p class="byline"><span>作者：<b>Aleks Farseev 教授</b></span><span class="dot"></span><time datetime="2026-12-28">2026 年 12 月 28 日</time><span class="dot"></span><span>閱讀時間 4 分鐘</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>人們會告訴個人代理一些絕不會輸入搜尋框的事。12 月 18 日，Meta 表示，這些對話的摘要可以從旗下的 Muse 代理傳到 Facebook 與 Instagram。依據這份摘要投放的個人化廣告，最快 3 月 31 日開始。廣告主大約有三個月可以思考這代表什麼。</p>
+<h2>發生了什麼事</h2>
+<p>Meta 推出了 <a href="https://muse.ai/blog/muse-interests-connector" target="_blank" rel="noopener">Muse Interests 連接器</a>，這是一項選用功能，讓 Muse 把使用者的興趣與購物偏好分享給 Meta 的其他應用程式。Meta 表示，Muse 會根據使用者說過的話寫出一份摘要，而且只分享這份摘要，不會分享整段對話。它舉的例子是健行：向 Muse 問起健行，你可能就會看到更多關於步道的 Reels，或健行裝備的廣告。</p>
+<p>對於 Meta Account 中已有其他個人檔案的 Muse 新使用者，這個連接器預設為開啟。<a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy" target="_blank" rel="noopener">Axios 報導</a>，既有使用者則必須主動選擇加入。任何人都可以在設定中閱讀這份摘要、編輯它、訂定哪些內容可以分享的規則，或中斷連接。Meta 表示高度私人的資訊會被排除，不過 <a href="https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/" target="_blank" rel="noopener">PPC Land 指出</a>，貼文並未列出具體類別。</p>
+<p>Axios 的報導中有兩個細節值得留意。Meta 的 AI 產品主管 Vishal Shah 表示，關閉這項功能會停止新的分享，但 Meta 可能繼續使用已經蒐集到的資訊。此外，摘要也可能取材自連接器啟用之前的對話。</p>
+<h2>為何重要</h2>
+<p>一個讚或一次影片觀看，只是一種暗示。像「我需要一雙 4 月走潮濕步道穿的靴子」這樣的句子，則是明確說出需求，還附上了時間與限制條件。只要這些摘要保留住其中一部分細節，作為訊號，它們就會強過如今廣告平台推論出的大部分資訊。</p>
+<p>這個訊號也來自一種不同的關係。我在寫 <a href="/zh-hant/blog/meta-muse-personal-ai-agent/">Muse 的推出</a>時說過，替使用者行事的代理必須忠於那位使用者。Shah 告訴 Axios，Muse 仍會是使用者的受託人，商業利益不應左右它的推薦。Interests 本身並沒有違背這個承諾，因為廣告出現在別處。但這確實意味著，這個代理現在有了第二位讀者。</p>
+<p>對廣告主來說，還有一個實際的限制。公告並未提到任何能讓廣告主查看摘要、直接以摘要鎖定受眾，或據此產出報表的方式。我預期這個訊號會在 <a href="/zh-hant/blog/meta-advertising-week-2026-ai-ad-tools/">Meta 的自動化廣告工具</a>內部運作，你會在成效中感覺到它，卻無法指出它在哪裡。</p>
+<h2>我的研究怎麼說</h2>
+<p>這是一個關於使用者輪廓的故事，而使用者輪廓正是我研究的起點。在 <a href="https://doi.org/10.1145/2671188.2749381" target="_blank" rel="noopener">Harvesting Multiple Sources for User Profile Learning</a>（ICMR 2015）中，我們證明了結合多種來源，比任何單一來源更能描繪一個人的樣貌。在 <a href="https://doi.org/10.1609/aaai.v34i10.7258" target="_blank" rel="noopener">I Know Where You Are Coming From</a>（AAAI 2020）中，我們發現模型學習所用的來源會改變它的準確度。與代理的對話是一種新來源，沒有理由假設它的表現會和舊來源一樣。</p>
+<p>同樣的力量也帶出了同意的問題。我在<a href="https://doi.org/10.1145/3539597.3575791" target="_blank" rel="noopener">一篇 WSDM 2023 論文</a>中探討過自動化使用者輪廓分析與廣告鎖定的倫理與隱私，也曾在 Forbes 主張<a href="https://www.forbes.com/councils/forbestechcouncil/2024/05/20/redemptive-marketing-the-path-to-resolving-transparency-and-performance-dilemmas-in-digital-advertising/" target="_blank" rel="noopener">救贖式行銷</a>，讓透明與成效彼此支持。可編輯、可閱讀的興趣摘要是好設計。許多人永遠不會注意到的預設值，則遜色一些。</p>
+<h2>廣告主在 3 月 31 日之前該做什麼</h2>
+<ul><li>現在就記錄基準。依廣告活動保存 1 月與 2 月的成效，以便與 4 月及之後的數據比較。</li><li>針對說出口的需求寫創意。列出顧客求助時說的完整句子，並為每一句至少製作一則能回應它的廣告。</li><li>避免讓人心裡發毛的廣告。不要寫出暗示你知道別人對助理說過什麼的文案。它賠掉的信任會比贏得的多。</li><li>準備一個誠實的答案。顧客會問自己為什麼看到你的廣告。你的團隊應該要能說明你們知道什麼，以及哪些是由平台決定的。</li><li>向你的 Meta 業務代表問兩個問題：Interests 會不會單獨列在報表中？廣告主可以排除它嗎？</li></ul>
+<p>對話正逐漸成為廣告版位最靈通的消息來源。能從中獲益的，會是那些人們不介意有人引介的品牌。</p>
+<h2 id="faq">常見問題</h2>
+<div class="faq"><details><summary>什麼是 Muse Interests 連接器？</summary><p>它是 Meta 的 Muse 代理中的一項選用功能，於 2026 年 12 月 18 日公布。它會從 Muse 對話中整理出使用者興趣與購物偏好的摘要，分享給 Facebook 與 Instagram 等 Meta 的其他應用程式。</p></details><details><summary>Muse 聊天什麼時候會開始影響人們看到的廣告？</summary><p>Meta 表示，在 3 月 31 日之前不會使用 Interests 來個人化廣告。連接器本身則是從 2026 年 12 月 18 日之後的幾天開始陸續推出。</p></details><details><summary>使用者可以阻止 Muse 分享自己的興趣嗎？</summary><p>可以。使用者可以編輯摘要、設定規則，或中斷連接器。Axios 報導，關閉它會停止新的分享，但 Meta 可能繼續使用已經蒐集到的資訊。</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">資料來源</h2><ol><li translate="no"><a href="https://muse.ai/blog/muse-interests-connector" target="_blank" rel="noopener">Introducing the Muse Interests Connector</a> — Meta (Muse), 18 December 2026</li><li translate="no"><a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy" target="_blank" rel="noopener">Meta's AI ambitions circle back to advertising</a> — Axios, 18 December 2026</li><li translate="no"><a href="https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/" target="_blank" rel="noopener">Muse chat summaries head to Instagram, with ads no earlier than March 31</a> — PPC Land, 20 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Aleks Farseev 教授</b>是 SOMIN.ai 創辦人暨執行長，也是 NUS 與 INSEAD 的 AI 客座教授。他的同儕審查研究涵蓋多來源使用者建模、個性感知推薦與行銷領域的可解釋 AI。</p>
+<p class="links"><a href="/zh-hant/">關於 Aleks</a><a href="/zh-hant/#publications">論文發表</a><a href="/zh-hant/blog/">更多 AI 新聞</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">繼續閱讀</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">更多 AI 新聞解讀</h2></div>
+    <div class="cards-3"><a class="pcard" href="/zh-hant/blog/wpp-q3-2026-agentic-agency/"><span class="meta">廣告與行銷 AI · 2026 年 10 月 29 日</span><h3>WPP 2026 年第三季：AI 壓力下的代理商模式</h3><p>WPP 公布同比淨營收下滑，執行長則指出客戶對透過 WPP Open 提供的 AI 服務有需求。這對代理商意味著什麼。</p><span class="go">閱讀 →</span></a><a class="pcard" href="/zh-hant/blog/meta-q3-2026-ai-ads-creators-apac/"><span class="meta">廣告與行銷 AI · 2026 年 10 月 21 日</span><h3>Meta 2026 年第三季：AI 推升廣告價格，創作者成為管道</h3><p>Meta 2026 年第三季：廣告營收成長 26%，每則廣告價格上升 14%，合作夥伴廣告年化營收突破 US$150 億，亞太區情勢大不相同。這代表什麼。</p><span class="go">閱讀 →</span></a><a class="pcard" href="/zh-hant/blog/meta-advertising-week-2026-ai-ad-tools/"><span class="meta">廣告與行銷 AI · 2026 年 10 月 6 日</span><h3>Meta 的新 AI 廣告工具：自動化仍需要解釋</h3><p>在紐約廣告週上，Meta 擴充了 AI 影片、廣告助理、白話受眾設定與 Ads MCP server。哪些仍該由行銷人自己掌握。</p><span class="go">閱讀 →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">生成式 AI 執行長、AI 教授、主題演講者與手風琴演奏家。從新加坡走向世界，連結深度研究與真實世界的行銷。</p>
+      </div>
+      <div>
+        <h6>探索</h6>
+        <ul>
+          <li><a href="/zh-hant/">首頁</a></li>
+          <li><a href="/zh-hant/blog/">AI 新聞部落格</a></li>
+          <li><a href="/zh-hant/#research">研究</a></li>
+          <li><a href="/zh-hant/#publications">論文發表</a></li>
+          <li><a href="/zh-hant/#connect">聯絡</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>其他平台</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>觀點僅代表個人立場。新聞事實皆附來源連結。</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

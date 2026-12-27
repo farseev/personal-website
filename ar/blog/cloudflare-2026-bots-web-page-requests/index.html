@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>الروبوتات ترسل 60% من طلبات صفحات الويب. فمن يقرأ موقعك؟ | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="تقول Cloudflare إن الروبوتات أرسلت نحو 60% من طلبات صفحات الويب على شبكتها في 2026. كيف تميّز بين الزواحف والوكلاء والبشر، وما الذي ينبغي إصلاحه في موقعك." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="الروبوتات ترسل 60% من طلبات صفحات الويب. فمن يقرأ موقعك؟ | Prof. Aleks Farseev" />
+<meta property="og:description" content="تقول Cloudflare إن الروبوتات أرسلت نحو 60% من طلبات صفحات الويب على شبكتها في 2026. كيف تميّز بين الزواحف والوكلاء والبشر، وما الذي ينبغي إصلاحه في موقعك." />
+<meta property="og:url" content="https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="البروفيسور Aleks Farseev — أخبار الذكاء الاصطناعي بشرح مبسّط" />
+<meta property="og:locale" content="ar_AR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-31" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="البحث بالذكاء الاصطناعي" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="الروبوتات ترسل 60% من طلبات صفحات الويب. فمن يقرأ موقعك؟ | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="تقول Cloudflare إن الروبوتات أرسلت نحو 60% من طلبات صفحات الويب على شبكتها في 2026. كيف تميّز بين الزواحف والوكلاء والبشر، وما الذي ينبغي إصلاحه في موقعك." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/#article","mainEntityOfPage":"https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/","url":"https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/","headline":"الروبوتات ترسل 60% من طلبات صفحات الويب. فمن يقرأ موقعك؟","description":"تقول Cloudflare إن الروبوتات أرسلت نحو 60% من طلبات صفحات الويب على شبكتها في 2026. كيف تميّز بين الزواحف والوكلاء والبشر، وما الذي ينبغي إصلاحه في موقعك.","image":"https://farseev.com/og-image.png","inLanguage":"ar","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/ar/blog/#blog"},"articleSection":"البحث بالذكاء الاصطناعي","about":{"@type":"Thing","name":"تقرير 2026 Year in Review من Cloudflare يرصد نمو الزيارات الآلية بنسبة 94% وإرسال الروبوتات نحو 60% من طلبات HTML"},"wordCount":822,"citation":[{"@type":"CreativeWork","name":"Cloudflare Publishes Top Internet Trends for 2026","url":"https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html","publisher":"Cloudflare (Business Wire)","datePublished":"2026-12-16"},{"@type":"CreativeWork","name":"Cloudflare Radar 2026: Bots Outnumber Humans","url":"https://infoq.com/news/2026/12/cloudflare-radar-2026/","publisher":"InfoQ","datePublished":"2026-12-26"},{"@type":"CreativeWork","name":"Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network","url":"https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/","publisher":"Unite.AI","datePublished":"2026-12-16"}]},{"@type":"FAQPage","@id":"https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/#faq","mainEntity":[{"@type":"Question","name":"ما حصة الروبوتات من زيارات الويب في 2026؟","acceptedAnswer":{"@type":"Answer","text":"تقول Cloudflare إن الروبوتات أرسلت نحو 60% من طلبات صفحات الويب على شبكتها في 2026. وهذا يعدّ الطلبات لا الزوّار، ويصف شبكة Cloudflare لا الإنترنت كله."}},{"@type":"Question","name":"ما الفرق بين زاحف تدريب الذكاء الاصطناعي ووكيل الذكاء الاصطناعي؟","acceptedAnswer":{"@type":"Answer","text":"يجمع زاحف التدريب الصفحات لبناء نموذج. أما الوكيل الفوري فيجلب صفحة لأن شخصًا طرح سؤالًا للتو. وفي نوفمبر، شكّلت زواحف التدريب نحو 18% من طلبات الروبوتات الموثّقة على شبكة Cloudflare، والوكلاء الفوريون نحو 1%."}},{"@type":"Question","name":"هل ينبغي أن أحجب زواحف الذكاء الاصطناعي عن موقعي؟","acceptedAnswer":{"@type":"Answer","text":"يتوقف ذلك على الغرض من محتواك. فإذا أردت أن يعرف مساعدو الذكاء الاصطناعي علامتك التجارية ويصفوها، فقد يعمل الحجب ضدك. وإذا كنت تبيع المحتوى نفسه، فقد يكون الحجب منطقيًا. قرّر لكل نوع من الزواحف على حدة، لا لجميع الروبوتات دفعة واحدة."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://farseev.com/ar/"},{"@type":"ListItem","position":2,"name":"أخبار الذكاء الاصطناعي","item":"https://farseev.com/ar/blog/"},{"@type":"ListItem","position":3,"name":"الروبوتات ترسل 60% من طلبات صفحات الويب. فمن يقرأ موقعك؟","item":"https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/ar/","jobTitle":"المؤسس والرئيس التنفيذي لـ SOMIN.ai؛ أستاذ زائر في الذكاء الاصطناعي","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/ar/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="المحتوى الرئيسي"><a href="/ar/#about">نبذة</a><a href="/ar/#research">الأبحاث</a><a href="/ar/blog/" aria-current="page">أخبار الذكاء الاصطناعي</a><a href="/ar/#talks">المحاضرات</a><a href="/ar/#connect">تواصل</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="اللغة" translate="no"><option value="en" lang="en" data-href="/blog/cloudflare-2026-bots-web-page-requests/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/cloudflare-2026-bots-web-page-requests/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/cloudflare-2026-bots-web-page-requests/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/cloudflare-2026-bots-web-page-requests/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/cloudflare-2026-bots-web-page-requests/">한국어</option><option value="th" lang="th" data-href="/th/blog/cloudflare-2026-bots-web-page-requests/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/cloudflare-2026-bots-web-page-requests/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/cloudflare-2026-bots-web-page-requests/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/cloudflare-2026-bots-web-page-requests/">Filipino</option><option value="es" lang="es" data-href="/es/blog/cloudflare-2026-bots-web-page-requests/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/cloudflare-2026-bots-web-page-requests/">Français</option><option value="de" lang="de" data-href="/de/blog/cloudflare-2026-bots-web-page-requests/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/cloudflare-2026-bots-web-page-requests/">Português</option><option value="ar" lang="ar" selected>العربية</option><option value="ru" lang="ru" data-href="/ru/blog/cloudflare-2026-bots-web-page-requests/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="مسار التنقل"><ol><li><a href="/ar/">الرئيسية</a></li><li><a href="/ar/blog/">أخبار الذكاء الاصطناعي</a></li><li aria-current="page">الروبوتات ترسل 60% من طلبات صفحات الويب. فمن يقرأ موقعك؟</li></ol></nav>
+      <p class="eyebrow">أخبار الذكاء الاصطناعي بشرح مبسّط · البحث بالذكاء الاصطناعي</p>
+      <h1 class="h-display">الروبوتات ترسل 60% من طلبات صفحات الويب. فمن يقرأ موقعك؟</h1>
+      <p class="lead">تقول Cloudflare إن الروبوتات أرسلت نحو 60% من طلبات صفحات الويب على شبكتها في 2026. كيف تميّز بين الزواحف والوكلاء والبشر، وما الذي ينبغي إصلاحه في موقعك.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>الخبر: تقرير 2026 Year in Review من Cloudflare يرصد نمو الزيارات الآلية بنسبة 94% وإرسال الروبوتات نحو 60% من طلبات HTML ‏(<time datetime="2026-12-16">16 ديسمبر 2026</time>)</span></p>
+      <p class="byline"><span>بقلم <b>البروفيسور Aleks Farseev</b></span><span class="dot"></span><time datetime="2026-12-31">31 ديسمبر 2026</time><span class="dot"></span><span>4 دقائق قراءة</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>لو كان لموقعك باب أمامي عليه عدّاد، لجاءت معظم نقراته هذا العام من الآلات. هذا هو العنوان الأبرز لمراجعة Cloudflare لعام 2026. أما الجزء الأكثر فائدة فيكمن تحته: تأتي الآلات لأسباب مختلفة، وكل سبب يطلب من موقعك شيئًا مختلفًا.</p>
+<h2>ما الذي حدث</h2>
+<p>في 16 ديسمبر <a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">نشرت Cloudflare مراجعتها السنوية</a> للزيارات على شبكتها. أرسلت الروبوتات نحو ثلاثة من كل خمسة طلبات لصفحات الويب. ونمت الزيارات الآلية 94% خلال العام، بينما نما النشاط البشري 27%. وعلى لسان رئاسة Cloudflare Radar، ممثلةً في Lai Yi Ohlsen: «البشر لم يغادروا الحفلة».</p>
+<p>ويفصّل <a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">ملخص InfoQ</a> الروبوتات الموثّقة، أي الزواحف المرتبطة بمشغّل معروف. ففي نوفمبر شكّلت زواحف البحث نحو 19% من طلباتها، مع استبعاد Googlebot من تلك الشريحة، وشكّلت زواحف تدريب الذكاء الاصطناعي نحو 18%. أما الوكلاء الفوريون، الذين يجلبون صفحة لأن شخصًا طرح سؤالًا للتو، فكانوا الشريحة الأصغر بنسبة 1%.</p>
+<p>وتناولت دراسة منفصلة من Cloudflare، <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">عرضها موقع Unite.AI</a>، مسألة الهدر. فخلال أسبوعين في نوفمبر، كرّرت 32% من طلبات الزواحف عملًا سبق إنجازه.</p>
+<p>وثمة تحفظ واحد ينطبق على كل ذلك. فالأرقام تصف شبكة Cloudflare، ومعدلات النمو مأخوذة من مجموعة مواقع ذات زيارات مستقرة. وقد يبدو المزيج لديك مختلفًا تمامًا.</p>
+<h2>لماذا يهم ذلك</h2>
+<p>يميل المسوّقون حين يسمعون كلمة «روبوتات» إلى التفكير في الاحتيال. والاحتيال موجود، لكن هذه الأرقام تتعلق في معظمها بقرّاء من نوع آخر. فزاحف البحث يقرر هل يمكن العثور عليك. وزاحف التدريب يقرر هل سيكون نموذج مستقبلي قد سمع بك. أما الوكيل الفوري، كالذي يجلب صفحة لصالح <a href="/ar/blog/meta-muse-personal-ai-agent/">مساعد شخصي مثل Muse</a>، فينوب عن عميل في تلك اللحظة.</p>
+<p>هذه المجموعة الأخيرة ضئيلة، وهي التي سأراقبها عن كثب أكثر من غيرها. فألف زيارة من زاحف تدريب قد لا تمسّ عملية بيع أبدًا. وزيارة واحدة من وكيل قد تكون مرحلة البحث كلها في عملية شراء. وقد رأينا بالفعل من <a href="/ar/blog/adobe-ai-traffic-retail-conversion-2026/">بيانات Adobe عن التجزئة</a> أن القادمين من إجابات الذكاء الاصطناعي يحققون تحويلًا جيدًا.</p>
+<p>وهناك أيضًا مشكلة بسيطة في التقارير. فإذا كانت لوحة المعلومات تعدّ الطلبات لا الأشخاص، فإن عامًا من نمو الروبوتات يبدو عامًا من النجاح.</p>
+<h2>ماذا تقول أبحاثي</h2>
+<p>معرفة من يقف وراء حساب أو زيارة سؤال قديم في مجالي. ففي <a href="https://doi.org/10.1007/978-3-030-13283-5_9" target="_blank" rel="noopener">عملنا المنشور في EGOSE 2018</a> درسنا كيفية التمييز بين الحسابات الشخصية وحسابات المؤسسات وحسابات المشاهير على وسائل التواصل الاجتماعي. وكان الدافع أنك لا تستطيع تفسير السلوك تفسيرًا صحيحًا إن كنت لا تعرف أي نوع من الفاعلين أنتجه. وقد بلغت زيارات الويب الآن النقطة نفسها. «الزيارات» مزيج، ومتوسط المزيج لا يصف أحدًا.</p>
+<p>وهذا يدعم أيضًا ما جادلت به على e27 بشأن <a href="https://e27.co/every-dashboard-is-green-so-why-cant-anyone-say-what-worked-20261012/" target="_blank" rel="noopener">لوحات المعلومات الخضراء بينما لا أحد يستطيع أن يقول ما الذي نجح</a>. افصل بين الفاعلين أولًا، وعندها فقط اسأل عما حققه محتواك.</p>
+<h2>ما العمل مع كل نوع من الزوّار</h2>
+<ul><li><strong>البشر.</strong> اعرضهم في التقارير على حدة، باستخدام أدوات تحليلات تستبعد الروبوتات المعروفة. واجعل هذا الرقم وحده ما يُسمى «الزوّار» في التقرير الإداري.</li><li><strong>زواحف البحث.</strong> حافظ على تحديث خريطة الموقع وعلى سرعة الصفحات المهمة وارتباطها بروابط. فالزحف الجيد إلى موقعك لا يزال تذكرة الدخول إلى أن يُعثر عليك.</li><li><strong>زواحف التدريب.</strong> اتخذ قرارك عن قصد. فالسماح لها قد يساعد النماذج المستقبلية على وصفك. وحجبها يحمي المحتوى الذي تبيعه. دوّن القرار، مع سببه والمسؤول عنه.</li><li><strong>الوكلاء الفوريون.</strong> ضع الأسعار والتوافر والمواصفات والسياسات بنص عادي على الصفحة. فالوكيل الذي لا يجد الإجابة سيأخذها من غيرك.</li><li><strong>التكرار المهدِر.</strong> اسأل مطوّرك عن تاريخ Last-Modified. <a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">يذكر Unite.AI</a> أن 16% فقط من الصفحات المرسلة إلى الزواحف من خادم الناشر نفسه كانت تحمله. والتاريخ الدقيق يخبر الزاحف بأن شيئًا لم يتغير.</li></ul>
+<p>يمكنك تنفيذ الخطوة الأولى هذا الأسبوع. اطلب ممن يدير موقعك سجلات شهر واحد من الخادم أو من CDN، مصنّفة في تلك المجموعات الخمس. ولكثير من الفرق، ستكون هذه أول صورة صادقة لجمهورها.</p>
+<h2 id="faq">الأسئلة الشائعة</h2>
+<div class="faq"><details><summary>ما حصة الروبوتات من زيارات الويب في 2026؟</summary><p>تقول Cloudflare إن الروبوتات أرسلت نحو 60% من طلبات صفحات الويب على شبكتها في 2026. وهذا يعدّ الطلبات لا الزوّار، ويصف شبكة Cloudflare لا الإنترنت كله.</p></details><details><summary>ما الفرق بين زاحف تدريب الذكاء الاصطناعي ووكيل الذكاء الاصطناعي؟</summary><p>يجمع زاحف التدريب الصفحات لبناء نموذج. أما الوكيل الفوري فيجلب صفحة لأن شخصًا طرح سؤالًا للتو. وفي نوفمبر، شكّلت زواحف التدريب نحو 18% من طلبات الروبوتات الموثّقة على شبكة Cloudflare، والوكلاء الفوريون نحو 1%.</p></details><details><summary>هل ينبغي أن أحجب زواحف الذكاء الاصطناعي عن موقعي؟</summary><p>يتوقف ذلك على الغرض من محتواك. فإذا أردت أن يعرف مساعدو الذكاء الاصطناعي علامتك التجارية ويصفوها، فقد يعمل الحجب ضدك. وإذا كنت تبيع المحتوى نفسه، فقد يكون الحجب منطقيًا. قرّر لكل نوع من الزواحف على حدة، لا لجميع الروبوتات دفعة واحدة.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">المصادر</h2><ol><li translate="no"><a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare Publishes Top Internet Trends for 2026</a> — Cloudflare (Business Wire), 16 December 2026</li><li translate="no"><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">Cloudflare Radar 2026: Bots Outnumber Humans</a> — InfoQ, 26 December 2026</li><li translate="no"><a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network</a> — Unite.AI, 16 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>البروفيسور Aleks Farseev</b> هو المؤسس والرئيس التنفيذي لـ SOMIN.ai وأستاذ زائر في الذكاء الاصطناعي في NUS وINSEAD. تغطي أبحاثه المحكّمة تنميط المستخدمين من مصادر متعددة، والتوصية المراعية للشخصية، والذكاء الاصطناعي القابل للتفسير في التسويق.</p>
+<p class="links"><a href="/ar/">عن Aleks</a><a href="/ar/#publications">المنشورات</a><a href="/ar/blog/">المزيد من أخبار الذكاء الاصطناعي</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">تابع القراءة</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">المزيد من أخبار الذكاء الاصطناعي بشرح مبسّط</h2></div>
+    <div class="cards-3"><a class="pcard" href="/ar/blog/ai-answer-ads-wpp-media-forecast-2027/"><span class="meta">البحث بالذكاء الاصطناعي · 7 ديسمبر 2026</span><h3>الإعلانات في إجابات الذكاء الاصطناعي: قراءة في توقعات WPP Media لعام 2027</h3><p>تتوقع WPP Media أن تنمو الإعلانات داخل إجابات الذكاء الاصطناعي من 9.8 مليار دولار في 2026 إلى 22.9 مليار دولار في 2027. ما الذي يشمله هذا الرقم، وكيف تخطط ميزانية في ضوئه.</p><span class="go">اقرأ ←</span></a><a class="pcard" href="/ar/blog/adobe-ai-traffic-retail-conversion-2026/"><span class="meta">البحث بالذكاء الاصطناعي · 29 أكتوبر 2026</span><h3>Adobe: زيارات الذكاء الاصطناعي تحقق الآن تحويلًا أفضل من غيرها</h3><p>تقول Adobe إن الزيارات المحالة من الذكاء الاصطناعي إلى متاجر التجزئة الأمريكية حققت تحويلًا أفضل بنسبة 90% من غيرها في سبتمبر. لماذا أصبحت إجابات الذكاء الاصطناعي قناة، وماذا تفعل.</p><span class="go">اقرأ ←</span></a><a class="pcard" href="/ar/blog/google-ai-mode-ads-singapore-expansion/"><span class="meta">البحث بالذكاء الاصطناعي · 28 أكتوبر 2026</span><h3>إعلانات Google AI Mode تصل إلى سنغافورة وغيرها</h3><p>توسّع Google الإعلانات في AI Mode إلى عشر أسواق، منها سنغافورة وماليزيا والفلبين. إليك ما يتغير حين يكون الإعلان داخل الإجابة.</p><span class="go">اقرأ ←</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">رئيس تنفيذي في الذكاء الاصطناعي التوليدي، وأستاذ في الذكاء الاصطناعي، ومتحدث رئيسي، وعازف أكورديون. يصل بين البحث العميق والتسويق في الواقع العملي، من سنغافورة إلى العالم.</p>
+      </div>
+      <div>
+        <h6>استكشف</h6>
+        <ul>
+          <li><a href="/ar/">الرئيسية</a></li>
+          <li><a href="/ar/blog/">مدونة أخبار الذكاء الاصطناعي</a></li>
+          <li><a href="/ar/#research">الأبحاث</a></li>
+          <li><a href="/ar/#publications">المنشورات</a></li>
+          <li><a href="/ar/#connect">تواصل</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>في أماكن أخرى</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>الآراء الواردة تعبّر عني شخصيًا. والحقائق الإخبارية مرتبطة بمصادرها.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

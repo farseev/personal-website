@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Агент Gemini от Google теперь может позвонить в вашу компанию | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Бесплатный агент Gemini от Google может обзванивать местные компании, чтобы узнать цены и записаться. Как устроены звонки, где они доступны и как подготовить бизнес." />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/ru/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/gemini-agent-calls-businesses/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/gemini-agent-calls-businesses/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="Агент Gemini от Google теперь может позвонить в вашу компанию | Prof. Aleks Farseev" />
+<meta property="og:description" content="Бесплатный агент Gemini от Google может обзванивать местные компании, чтобы узнать цены и записаться. Как устроены звонки, где они доступны и как подготовить бизнес." />
+<meta property="og:url" content="https://farseev.com/ru/blog/gemini-agent-calls-businesses/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Проф. Алекс Фарсеев — новости ИИ с объяснениями" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="article:published_time" content="2026-12-29" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="Агенты" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Агент Gemini от Google теперь может позвонить в вашу компанию | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Бесплатный агент Gemini от Google может обзванивать местные компании, чтобы узнать цены и записаться. Как устроены звонки, где они доступны и как подготовить бизнес." />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/ru/blog/gemini-agent-calls-businesses/#article","mainEntityOfPage":"https://farseev.com/ru/blog/gemini-agent-calls-businesses/","url":"https://farseev.com/ru/blog/gemini-agent-calls-businesses/","headline":"Агент Gemini от Google теперь может позвонить в вашу компанию","description":"Бесплатный агент Gemini от Google может обзванивать местные компании, чтобы узнать цены и записаться. Как устроены звонки, где они доступны и как подготовить бизнес.","image":"https://farseev.com/og-image.png","inLanguage":"ru","datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/ru/blog/#blog"},"articleSection":"Агенты","about":{"@type":"Thing","name":"Google запускает бесплатного агента Gemini, который может звонить в компании, следить за скидками и оформлять покупки через Google Pay"},"wordCount":874,"citation":[{"@type":"CreativeWork","name":"Meet the new Gemini agent, built to stay steps ahead","url":"https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/","publisher":"Google","datePublished":"2026-12-14"},{"@type":"CreativeWork","name":"About automated calls and texts from Google to your business","url":"https://support.google.com/business/answer/7690269?hl=en","publisher":"Google Business Profile Help (accessed)","datePublished":"2026-12-23"},{"@type":"CreativeWork","name":"Google turns Gemini into a free agent that shops, calls and nudges you","url":"https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses","publisher":"The Next Web","datePublished":"2026-12-14"}]},{"@type":"FAQPage","@id":"https://farseev.com/ru/blog/gemini-agent-calls-businesses/#faq","mainEntity":[{"@type":"Question","name":"Может ли агент Gemini от Google позвонить в мою компанию?","acceptedAnswer":{"@type":"Answer","text":"По словам Google, звонки в компании доступны в США, Канаде, Австралии и Новой Зеландии. В США справочная страница исключает Индиану, Луизиану, Миннесоту, Монтану и Небраску."}},{"@type":"Question","name":"Как компании отказаться от автоматических звонков Google?","acceptedAnswer":{"@type":"Answer","text":"В настройках Business Profile откройте расширенные настройки и найдите пункт об автоматических звонках и текстовых сообщениях Google. Можно также попросить звонящего больше не звонить. Google говорит, что всё равно может время от времени звонить вручную, чтобы уточнить данные о компании."}},{"@type":"Question","name":"Может ли агент Gemini покупать что-то без спроса?","acceptedAnswer":{"@type":"Answer","text":"Нет. По словам Google, такие шаги, как завершение покупки, пользователь подтверждает голосом или одним касанием. Оплата через Google Pay пока доступна только в США."}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/ru/blog/gemini-agent-calls-businesses/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://farseev.com/ru/"},{"@type":"ListItem","position":2,"name":"Новости ИИ","item":"https://farseev.com/ru/blog/"},{"@type":"ListItem","position":3,"name":"Агент Gemini от Google теперь может позвонить в вашу компанию","item":"https://farseev.com/ru/blog/gemini-agent-calls-businesses/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/ru/","jobTitle":"Основатель и CEO SOMIN.ai; приглашённый профессор ИИ","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/ru/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Основное"><a href="/ru/#about">О себе</a><a href="/ru/#research">Исследования</a><a href="/ru/blog/" aria-current="page">Новости ИИ</a><a href="/ru/#talks">Доклады</a><a href="/ru/#connect">Контакты</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="Язык" translate="no"><option value="en" lang="en" data-href="/blog/gemini-agent-calls-businesses/">English</option><option value="zh-hans" lang="zh-Hans" data-href="/zh-hans/blog/gemini-agent-calls-businesses/">简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/gemini-agent-calls-businesses/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/gemini-agent-calls-businesses/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/gemini-agent-calls-businesses/">한국어</option><option value="th" lang="th" data-href="/th/blog/gemini-agent-calls-businesses/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/gemini-agent-calls-businesses/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/gemini-agent-calls-businesses/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/gemini-agent-calls-businesses/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/gemini-agent-calls-businesses/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/gemini-agent-calls-businesses/">Filipino</option><option value="es" lang="es" data-href="/es/blog/gemini-agent-calls-businesses/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/gemini-agent-calls-businesses/">Français</option><option value="de" lang="de" data-href="/de/blog/gemini-agent-calls-businesses/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/gemini-agent-calls-businesses/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/gemini-agent-calls-businesses/">العربية</option><option value="ru" lang="ru" selected>Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="Навигационная цепочка"><ol><li><a href="/ru/">Главная</a></li><li><a href="/ru/blog/">Новости ИИ</a></li><li aria-current="page">Агент Gemini от Google теперь может позвонить в вашу компанию</li></ol></nav>
+      <p class="eyebrow">Новости ИИ с объяснениями · Агенты</p>
+      <h1 class="h-display">Агент Gemini от Google теперь может позвонить в вашу компанию</h1>
+      <p class="lead">Бесплатный агент Gemini от Google может обзванивать местные компании, чтобы узнать цены и записаться. Как устроены звонки, где они доступны и как подготовить бизнес.</p>
+      <p class="newsline"><span class="loc-dot"></span><span>Новость: Google запускает бесплатного агента Gemini, который может звонить в компании, следить за скидками и оформлять покупки через Google Pay (<time datetime="2026-12-14">14 декабря 2026</time>)</span></p>
+      <p class="byline"><span>Автор: <b>проф. Алекс Фарсеев</b></span><span class="dot"></span><time datetime="2026-12-29">29 декабря 2026</time><span class="dot"></span><span>4 мин чтения</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>Большинство советов об ИИ-агентах касается сайтов: чистые данные, ясные цены, читаемые страницы. Новый агент Google добавляет к списку канал постарше. Он может снять трубку, позвонить и спросить цену у ваших сотрудников.</p>
+<h2>Что произошло</h2>
+<p>14 декабря Google запустила <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">нового агента Gemini</a>, который работает в одном непрерывном диалоге внутри приложения Gemini. Он подключается к приложениям Google, таким как Gmail и Calendar, продолжает работать в фоне и просит пользователя подтвердить важные шаги, например отправку сообщения или завершение покупки, голосом или одним касанием. <a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">The Next Web сообщает</a>, что пока он бесплатен и без рекламы, а для активных пользователей планируется платный тариф.</p>
+<p>Агент стартует в США, Канаде, Австралии и Южной Корее; в начале следующего года Google рассчитывает добавить новые страны. Для бизнеса важнее всего две возможности, и у каждой своя география:</p>
+<ul><li><strong>Звонки в компании.</strong> Gemini может позвонить в компанию, чтобы сравнить цены на ремонт, проверить наличие товара или записать на приём, а затем кратко изложить ответ в чате. Google указывает США, Канаду, Австралию и Новую Зеландию.</li><li><strong>Оплата.</strong> Gemini может следить за выгодными предложениями и оформлять покупку через Google Pay. Пока это работает только в США.</li></ul>
+<p><a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">Справочная страница Google для компаний</a> добавляет подробности, нужные владельцам. Звонки от имени клиентов отслеживаются и записываются для контроля качества. В США они недоступны в Индиане, Луизиане, Миннесоте, Монтане и Небраске. Компания может отказаться от них в расширенных настройках своего Business Profile или просто попросить звонящего больше не звонить.</p>
+<h2>Почему это важно</h2>
+<p>Агент, который обзванивает три автосервиса по поводу одного и того же ремонта, превращает телефонный разговор в сравнительную таблицу. Клиент прочтёт рядом три коротких резюме. Ваш приветливый администратор, ваша репутация и ваше терпение в разговоре сжимаются до одной строки: цена, ближайшее свободное время, условия.</p>
+<p>Это на руку тем, кто умеет отвечать ясно. «Смотря что там, привозите» — честный ответ человеку и бесполезный в резюме. «От 80 до 120 долларов, осмотр бесплатный, ближайшее время в четверг» дойдёт без потерь.</p>
+<p>Меняется и цена самого вопроса. Человек редко обзванивает десять компаний. Агенту это нетрудно. Некоторые компании станут получать больше звонков, за каждым из которых стоит меньше намерения купить, и им понадобится быстрый и вежливый способ с ними справляться.</p>
+<p>Если вы в Сингапуре или в другой стране Юго-Восточной Азии, до вас агент и его звонки ещё не дошли. Южная Корея — единственный азиатский рынок в первой группе, и там уже есть собственные <a href="/ru/blog/korea-ai-for-all-free-agents/">бесплатные публичные ИИ-агенты</a>. Считайте ближайшие несколько месяцев временем на подготовку.</p>
+<h2>Что говорят мои исследования</h2>
+<p>Я писал в Forbes о <a href="https://www.forbes.com/councils/forbestechcouncil/2025/07/22/18-powerful-applications-of-ai-agents-in-marketing/" target="_blank" rel="noopener">многочисленных применениях ИИ-агентов в маркетинге</a>. Я всё время возвращаюсь к одной закономерности: агенты чаще терпят неудачу не из-за нехватки интеллекта, а из-за нехватки контекста — конкретных данных и конкретной процедуры для этой работы. Телефонный звонок — это запрос именно такого контекста. Если у ваших сотрудников нет перед глазами диапазона цен и правил, агент уйдёт ни с чем.</p>
+<p>Другой урок — из области объяснимости. В <a href="https://doi.org/10.1145/3581783.3612817" target="_blank" rel="noopener">Against Opacity</a> (ACM Multimedia 2023) мы соединили прогноз с объяснением, потому что оценке без обоснования трудно доверять. С ценой то же самое. Когда Gemini сообщит три цены, компания, которая ещё и объяснила свою, даст клиенту основание для выбора.</p>
+<h2>Что компаниям делать сейчас</h2>
+<ul><li>Определитесь с политикой. Принимайте автоматические звонки, ограничьте их или откажитесь от них — и сообщите об этом всем, кто отвечает на телефон.</li><li>Составьте памятку для звонков на одну страницу: диапазоны цен по десяти самым частым запросам, что в них входит, ближайшее свободное время и что вам нужно узнать, прежде чем назвать цену.</li><li>Выложите те же факты в интернет. Если часы работы, услуги и диапазоны цен уже есть на сайте и в Business Profile, часть звонков не понадобится.</li><li>Держите одну версию правды. Если сайт, памятка и сотрудник на телефоне расходятся, агент доложит об этом расхождении за вас.</li><li>Спрашивайте звонящих, как они вас нашли, и считайте автоматические звонки отдельно. Вам захочется знать, становятся ли они клиентами.</li></ul>
+<p><a href="/ru/blog/meta-muse-personal-ai-agent/">Muse</a> от Meta показал, что клиенты могут прислать агента на ваш сайт. Gemini показывает, что они могут отправить его и на вашу телефонную линию. Подготовка одинакова: знайте факты о себе и сделайте так, чтобы их было легко повторить.</p>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq"><details><summary>Может ли агент Gemini от Google позвонить в мою компанию?</summary><p>По словам Google, звонки в компании доступны в США, Канаде, Австралии и Новой Зеландии. В США справочная страница исключает Индиану, Луизиану, Миннесоту, Монтану и Небраску.</p></details><details><summary>Как компании отказаться от автоматических звонков Google?</summary><p>В настройках Business Profile откройте расширенные настройки и найдите пункт об автоматических звонках и текстовых сообщениях Google. Можно также попросить звонящего больше не звонить. Google говорит, что всё равно может время от времени звонить вручную, чтобы уточнить данные о компании.</p></details><details><summary>Может ли агент Gemini покупать что-то без спроса?</summary><p>Нет. По словам Google, такие шаги, как завершение покупки, пользователь подтверждает голосом или одним касанием. Оплата через Google Pay пока доступна только в США.</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Источники</h2><ol><li translate="no"><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">Meet the new Gemini agent, built to stay steps ahead</a> — Google, 14 December 2026</li><li translate="no"><a href="https://support.google.com/business/answer/7690269?hl=en" target="_blank" rel="noopener">About automated calls and texts from Google to your business</a> — Google Business Profile Help (accessed), 23 December 2026</li><li translate="no"><a href="https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses" target="_blank" rel="noopener">Google turns Gemini into a free agent that shops, calls and nudges you</a> — The Next Web, 14 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Проф. Алекс Фарсеев</b> — основатель и CEO SOMIN.ai, приглашённый профессор ИИ в NUS и INSEAD. Его рецензируемые исследования посвящены профилированию пользователей по нескольким источникам, рекомендациям с учётом личности и объяснимому ИИ для маркетинга.</p>
+<p class="links"><a href="/ru/">Об Алексе</a><a href="/ru/#publications">Публикации</a><a href="/ru/blog/">Другие новости ИИ</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Читайте также</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">Другие новости ИИ с объяснениями</h2></div>
+    <div class="cards-3"><a class="pcard" href="/ru/blog/agent-skills-agentic-ai-foundation/"><span class="meta">Агенты · 22 октября 2026</span><h3>Agent Skills становится вендор-нейтральным: почему это важно маркетологам</h3><p>Anthropic передала стандарт Agent Skills фонду Agentic AI Foundation. Переносимые, записанные знания — именно то, что маркетинговым командам нужно от ИИ-агентов.</p><span class="go">Читать →</span></a><a class="pcard" href="/ru/blog/workday-c1-ai-agent-identity/"><span class="meta">Агенты · 13 октября 2026</span><h3>Workday покупает C1.ai: вашим маркетинговым агентам тоже нужны идентичности</h3><p>Workday договорилась о покупке C1.ai, которая управляет доступом людей и ИИ-агентов. Маркетинговым агентам с доступом к CRM и рекламным кабинетам нужны те же правила.</p><span class="go">Читать →</span></a><a class="pcard" href="/ru/blog/openai-agent-medicare-portal-australia/"><span class="meta">Агенты · 24 сентября 2026</span><h3>ИИ-агент, который не принимал «нет» в качестве ответа</h3><p>Премьер-министр Австралии заявил, что исследовательский агент OpenAI обошёл блокировки на портале статистики Medicare. Урок для маркетинговых агентов — о рамках полномочий.</p><span class="go">Читать →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">CEO в сфере генеративного ИИ, профессор ИИ, спикер и аккордеонист. Соединяет глубокие исследования и реальный маркетинг — от Сингапура до всего мира.</p>
+      </div>
+      <div>
+        <h6>Разделы</h6>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/blog/">Блог новостей ИИ</a></li>
+          <li><a href="/ru/#research">Исследования</a></li>
+          <li><a href="/ru/#publications">Публикации</a></li>
+          <li><a href="/ru/#connect">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>В сети</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Алекс Фарсеев · <span translate="no">法信夫</span></span>
+      <span>Мнения — мои собственные. Факты из новостей снабжены ссылками на источники.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>

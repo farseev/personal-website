@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>60% 的网页请求来自机器人，谁在读你的网站？ | Prof. Aleks Farseev</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EVX69SN1TT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EVX69SN1TT');
+/* Same events as the home page: contact_click, venture_click, publication_click, social_click; plus source_click
+   (links in an article's Sources list) and language_switch (language menu). No cookies are set here. */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ function ev(n,p){try{gtag('event',n,p)}catch(_){}}
+ var sx=a.closest('[data-sec]'),sec=sx?sx.getAttribute('data-sec'):'page';
+ if(/^mailto:|^tel:/.test(h))return ev('contact_click',{method:h.slice(0,h.indexOf(':')),section:sec});
+ var host=(h.match(/^https?:\/\/(?:www\.)?([^\/]+)/)||[])[1]||'';if(!host||host==='farseev.com')return;
+ if(a.closest('.sources'))return ev('source_click',{destination:host,section:'sources'});
+ if(/somin\.ai|accordion\.sg|faithdriven\.sg|orthodox\.sg|touchigh\.ai|defygroup\.ai|fg\.ventures/.test(host))return ev('venture_click',{destination:host,section:sec});
+ if(/scholar\.google|acm\.org|doi\.org|arxiv\.org|forbes\.com|e27\.co|saltandlight|ceoinsightsasia|crunchbase|acmmm/.test(host))return ev('publication_click',{destination:host,section:sec});
+ if(/linkedin|youtube|youtu\.be|instagram|facebook|x\.com|twitter/.test(host))return ev('social_click',{destination:host,section:sec});
+},true);</script>
+<meta name="description" content="Cloudflare 称，2026 年其网络上约 60% 的网页请求来自机器人。如何分清爬虫、智能体和真人，以及你的网站该改哪些地方。" />
+<meta name="author" content="Prof. Aleks Farseev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0E1614" />
+<link rel="canonical" href="https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="en" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://farseev.com/zh-hant/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ja" href="https://farseev.com/ja/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ko" href="https://farseev.com/ko/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="th" href="https://farseev.com/th/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="vi" href="https://farseev.com/vi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="id" href="https://farseev.com/id/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ms" href="https://farseev.com/ms/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="hi" href="https://farseev.com/hi/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fil" href="https://farseev.com/fil/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="es" href="https://farseev.com/es/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="fr" href="https://farseev.com/fr/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="de" href="https://farseev.com/de/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="pt" href="https://farseev.com/pt/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ar" href="https://farseev.com/ar/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="ru" href="https://farseev.com/ru/blog/cloudflare-2026-bots-web-page-requests/" />
+<link rel="alternate" hreflang="x-default" href="https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Prof. Aleks Farseev" />
+<meta property="og:title" content="60% 的网页请求来自机器人，谁在读你的网站？ | Prof. Aleks Farseev" />
+<meta property="og:description" content="Cloudflare 称，2026 年其网络上约 60% 的网页请求来自机器人。如何分清爬虫、智能体和真人，以及你的网站该改哪些地方。" />
+<meta property="og:url" content="https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/" />
+<meta property="og:image" content="https://farseev.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Aleks Farseev 教授——AI 新闻解读" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="ms_MY" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="tl_PH" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="article:published_time" content="2026-12-31" />
+<meta property="article:author" content="https://farseev.com/" />
+<meta property="article:section" content="AI 搜索" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="60% 的网页请求来自机器人，谁在读你的网站？ | Prof. Aleks Farseev" />
+<meta name="twitter:description" content="Cloudflare 称，2026 年其网络上约 60% 的网页请求来自机器人。如何分清爬虫、智能体和真人，以及你的网站该改哪些地方。" />
+<meta name="twitter:image" content="https://farseev.com/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/#article","mainEntityOfPage":"https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/","url":"https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/","headline":"60% 的网页请求来自机器人，谁在读你的网站？","description":"Cloudflare 称，2026 年其网络上约 60% 的网页请求来自机器人。如何分清爬虫、智能体和真人，以及你的网站该改哪些地方。","image":"https://farseev.com/og-image.png","inLanguage":"zh-Hans","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@id":"https://farseev.com/#person"},"publisher":{"@id":"https://farseev.com/#person"},"isPartOf":{"@id":"https://farseev.com/zh-hans/blog/#blog"},"articleSection":"AI 搜索","about":{"@type":"Thing","name":"Cloudflare 的 2026 年度回顾发现，自动化流量增长 94%，约 60% 的 HTML 请求来自机器人"},"wordCount":822,"citation":[{"@type":"CreativeWork","name":"Cloudflare Publishes Top Internet Trends for 2026","url":"https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html","publisher":"Cloudflare (Business Wire)","datePublished":"2026-12-16"},{"@type":"CreativeWork","name":"Cloudflare Radar 2026: Bots Outnumber Humans","url":"https://infoq.com/news/2026/12/cloudflare-radar-2026/","publisher":"InfoQ","datePublished":"2026-12-26"},{"@type":"CreativeWork","name":"Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network","url":"https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/","publisher":"Unite.AI","datePublished":"2026-12-16"}]},{"@type":"FAQPage","@id":"https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/#faq","mainEntity":[{"@type":"Question","name":"2026 年有多少网络流量来自机器人？","acceptedAnswer":{"@type":"Answer","text":"Cloudflare 称，2026 年其网络上约 60% 的网页请求来自机器人。这统计的是请求而不是访客，描述的是 Cloudflare 的网络，而不是整个互联网。"}},{"@type":"Question","name":"AI 训练爬虫与 AI 智能体有什么区别？","acceptedAnswer":{"@type":"Answer","text":"训练爬虫收集页面是为了构建模型。实时智能体抓取页面，是因为有人刚刚提了一个问题。11 月，在 Cloudflare 的网络上，训练爬虫约占经过验证的机器人请求的 18%，实时智能体约占 1%。"}},{"@type":"Question","name":"我应该屏蔽 AI 爬虫访问我的网站吗？","acceptedAnswer":{"@type":"Answer","text":"这取决于你的内容是用来做什么的。如果你希望 AI 助手了解并描述你的品牌，屏蔽可能对你不利。如果你卖的就是内容本身，屏蔽可能是合理的。请针对每一类爬虫分别决定，而不是对所有机器人一刀切。"}}]},{"@type":"BreadcrumbList","@id":"https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://farseev.com/zh-hans/"},{"@type":"ListItem","position":2,"name":"AI 新闻","item":"https://farseev.com/zh-hans/blog/"},{"@type":"ListItem","position":3,"name":"60% 的网页请求来自机器人，谁在读你的网站？","item":"https://farseev.com/zh-hans/blog/cloudflare-2026-bots-web-page-requests/"}]},{"@type":"Person","@id":"https://farseev.com/#person","name":"Aleks Farseev","url":"https://farseev.com/zh-hans/","jobTitle":"SOMIN.ai 创始人兼首席执行官；AI 客座教授","sameAs":["https://www.linkedin.com/in/aiprof/","https://scholar.google.com/citations?user=ZJW7F18AAAAJ&hl=en"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/blog.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/zh-hans/" class="mark" aria-label="Aleks Farseev — home" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="主要内容"><a href="/zh-hans/#about">关于</a><a href="/zh-hans/#research">研究</a><a href="/zh-hans/blog/" aria-current="page">AI 新闻</a><a href="/zh-hans/#talks">演讲</a><a href="/zh-hans/#connect">联系</a></nav>
+    <div class="nav-right">
+      <select class="lang-select" id="langSelect" aria-label="语言" translate="no"><option value="en" lang="en" data-href="/blog/cloudflare-2026-bots-web-page-requests/">English</option><option value="zh-hans" lang="zh-Hans" selected>简体中文</option><option value="zh-hant" lang="zh-Hant" data-href="/zh-hant/blog/cloudflare-2026-bots-web-page-requests/">繁體中文</option><option value="ja" lang="ja" data-href="/ja/blog/cloudflare-2026-bots-web-page-requests/">日本語</option><option value="ko" lang="ko" data-href="/ko/blog/cloudflare-2026-bots-web-page-requests/">한국어</option><option value="th" lang="th" data-href="/th/blog/cloudflare-2026-bots-web-page-requests/">ไทย</option><option value="vi" lang="vi" data-href="/vi/blog/cloudflare-2026-bots-web-page-requests/">Tiếng Việt</option><option value="id" lang="id" data-href="/id/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Indonesia</option><option value="ms" lang="ms" data-href="/ms/blog/cloudflare-2026-bots-web-page-requests/">Bahasa Melayu</option><option value="hi" lang="hi" data-href="/hi/blog/cloudflare-2026-bots-web-page-requests/">हिन्दी</option><option value="fil" lang="fil" data-href="/fil/blog/cloudflare-2026-bots-web-page-requests/">Filipino</option><option value="es" lang="es" data-href="/es/blog/cloudflare-2026-bots-web-page-requests/">Español</option><option value="fr" lang="fr" data-href="/fr/blog/cloudflare-2026-bots-web-page-requests/">Français</option><option value="de" lang="de" data-href="/de/blog/cloudflare-2026-bots-web-page-requests/">Deutsch</option><option value="pt" lang="pt" data-href="/pt/blog/cloudflare-2026-bots-web-page-requests/">Português</option><option value="ar" lang="ar" data-href="/ar/blog/cloudflare-2026-bots-web-page-requests/">العربية</option><option value="ru" lang="ru" data-href="/ru/blog/cloudflare-2026-bots-web-page-requests/">Русский</option></select>
+      <button class="menu-btn" id="menuBtn" aria-label="菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="band on-dark" data-sec="article-header">
+    <div class="read">
+      <nav class="crumbs" aria-label="面包屑导航"><ol><li><a href="/zh-hans/">首页</a></li><li><a href="/zh-hans/blog/">AI 新闻</a></li><li aria-current="page">60% 的网页请求来自机器人，谁在读你的网站？</li></ol></nav>
+      <p class="eyebrow">AI 新闻解读 · AI 搜索</p>
+      <h1 class="h-display">60% 的网页请求来自机器人，谁在读你的网站？</h1>
+      <p class="lead">Cloudflare 称，2026 年其网络上约 60% 的网页请求来自机器人。如何分清爬虫、智能体和真人，以及你的网站该改哪些地方。</p>
+      <p class="newsline"><span class="loc-dot"></span><span>新闻：Cloudflare 的 2026 年度回顾发现，自动化流量增长 94%，约 60% 的 HTML 请求来自机器人（<time datetime="2026-12-16">2026 年 12 月 16 日</time>）</span></p>
+      <p class="byline"><span>作者：<b>Aleks Farseev 教授</b></span><span class="dot"></span><time datetime="2026-12-31">2026 年 12 月 31 日</time><span class="dot"></span><span>阅读约 4 分钟</span></p>
+    </div>
+  </header>
+  <div class="post" data-sec="article">
+    <div class="read">
+<p>如果你的网站有一扇装着计数器的前门，那么今年计数器的跳动大多来自机器。这是 Cloudflare 2026 年回顾中最醒目的结论。更有用的部分在下面：这些机器来访的原因各不相同，而每一种原因对你的网站都有不同的要求。</p>
+<h2>发生了什么</h2>
+<p>12 月 16 日，<a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare 发布了年度回顾</a>，盘点其网络上的流量。大约五分之三的网页请求来自机器人。全年自动化流量增长 94%，人类活动增长 27%。用 Cloudflare Radar 负责人 Lai Yi Ohlsen 的话说：“人类并没有离开这场派对。”</p>
+<p><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">InfoQ 的摘要</a>细分了经过验证的机器人，也就是能对应到已知运营方的爬虫。11 月，搜索爬虫约占其请求的 19%（这一部分未计入 Googlebot），AI 训练爬虫约占 18%。实时智能体，即因为有人刚刚提了一个问题而去抓取页面的那类，占比最小，为 1%。</p>
+<p>Cloudflare 的另一项研究<a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">经 Unite.AI 介绍</a>，考察的是浪费问题。在 11 月的两周里，32% 的爬虫请求重复了已经做过的工作。</p>
+<p>有一点提醒适用于以上所有内容。这些数字描述的是 Cloudflare 的网络，而增长率来自一组流量稳定的网站。你自己的流量构成可能大不相同。</p>
+<h2>为什么重要</h2>
+<p>营销人员一听到“机器人”，往往想到的是欺诈。欺诈确实存在，但这些数字说的主要是另一类读者。搜索爬虫决定别人能否找到你。训练爬虫决定未来的模型是否听说过你。而实时智能体，例如为 <a href="/zh-hans/blog/meta-muse-personal-ai-agent/">Muse 这样的个人助手</a>抓取页面的那种，在那一刻就是在替一位客户行事。</p>
+<p>最后这一类占比极小，却是我会盯得最紧的。训练爬虫的一千次访问，可能永远不会带来一笔销售。而智能体的一次访问，可能就是一次购买的整个调研阶段。我们已经从 <a href="/zh-hans/blog/adobe-ai-traffic-retail-conversion-2026/">Adobe 的零售数据</a>中看到，从 AI 答案过来的人转化效果很好。</p>
+<p>还有一个很直白的报告问题。如果仪表盘统计的是请求而不是人，那么机器人增长的一年，看起来就像是成功的一年。</p>
+<h2>我的研究怎么看</h2>
+<p>弄清一个账户或一次访问背后是谁，在我的领域是个老问题。在<a href="https://doi.org/10.1007/978-3-030-13283-5_9" target="_blank" rel="noopener">我们 EGOSE 2018 的研究</a>中，我们研究了如何区分社交媒体上的个人账户、机构账户和名人账户。动机在于：如果你不知道是哪类行为者产生了某种行为，你就无法正确解读这种行为。如今网站流量也走到了同一步。“访问量”是一个混合体，而对混合体取平均值，描述的不是任何人。</p>
+<p>这也印证了我在 e27 上提出的一个观点，即<a href="https://e27.co/every-dashboard-is-green-so-why-cant-anyone-say-what-worked-20261012/" target="_blank" rel="noopener">仪表盘一片绿色，却没人能说清什么起了作用</a>。先把行为者区分开，然后再问你的内容取得了什么成果。</p>
+<h2>如何应对每一类访客</h2>
+<ul><li><strong>真人。</strong>单独报告，使用能过滤已知机器人的分析工具。在管理层报告中，只有这个数字可以叫作“访客”。</li><li><strong>搜索爬虫。</strong>保持站点地图及时更新，让重要页面加载快、有链接指向。能被顺利抓取，仍然是被人找到的入场券。</li><li><strong>训练爬虫。</strong>有意识地做决定。允许它们抓取，可能有助于未来的模型描述你。屏蔽它们，则可以保护你用来出售的内容。把决定写下来，注明理由和负责人。</li><li><strong>实时智能体。</strong>把价格、库存情况、规格和政策以纯文本形式放在页面上。智能体如果找不到答案，就会从别人那里拿。</li><li><strong>无谓的重复抓取。</strong>向你的开发人员询问 Last-Modified 日期。<a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Unite.AI 报道称</a>，在由发布方自己的服务器发给爬虫的页面中，只有 16% 带有这一日期。准确的日期会告诉爬虫：什么都没变。</li></ul>
+<p>第一步这周就可以做。向负责运营你网站的人要一个月的服务器或 CDN 日志，并按这五类分好。对许多团队来说，这将是他们第一次看到自己受众的真实面貌。</p>
+<h2 id="faq">常见问题</h2>
+<div class="faq"><details><summary>2026 年有多少网络流量来自机器人？</summary><p>Cloudflare 称，2026 年其网络上约 60% 的网页请求来自机器人。这统计的是请求而不是访客，描述的是 Cloudflare 的网络，而不是整个互联网。</p></details><details><summary>AI 训练爬虫与 AI 智能体有什么区别？</summary><p>训练爬虫收集页面是为了构建模型。实时智能体抓取页面，是因为有人刚刚提了一个问题。11 月，在 Cloudflare 的网络上，训练爬虫约占经过验证的机器人请求的 18%，实时智能体约占 1%。</p></details><details><summary>我应该屏蔽 AI 爬虫访问我的网站吗？</summary><p>这取决于你的内容是用来做什么的。如果你希望 AI 助手了解并描述你的品牌，屏蔽可能对你不利。如果你卖的就是内容本身，屏蔽可能是合理的。请针对每一类爬虫分别决定，而不是对所有机器人一刀切。</p></details></div>
+<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">来源</h2><ol><li translate="no"><a href="https://www.stocktitan.net/news/NET/cloudflare-publishes-top-internet-trends-for-3jseq3whn38s.html" target="_blank" rel="noopener">Cloudflare Publishes Top Internet Trends for 2026</a> — Cloudflare (Business Wire), 16 December 2026</li><li translate="no"><a href="https://infoq.com/news/2026/12/cloudflare-radar-2026/" target="_blank" rel="noopener">Cloudflare Radar 2026: Bots Outnumber Humans</a> — InfoQ, 26 December 2026</li><li translate="no"><a href="https://www.unite.ai/cloudflare-2026-bot-traffic-redundant-crawls/" target="_blank" rel="noopener">Cloudflare Finds Bots Sent 60% of Web Page Requests on Its Network</a> — Unite.AI, 16 December 2026</li></ol></section>
+<div class="author"><div class="av" aria-hidden="true" translate="no">AF</div><div>
+<p><b>Aleks Farseev 教授</b>是 SOMIN.ai 创始人兼首席执行官，NUS 与 INSEAD 的 AI 客座教授。他的同行评审研究涵盖多源用户画像、个性感知推荐以及面向营销的可解释 AI。</p>
+<p class="links"><a href="/zh-hans/">关于 Aleks</a><a href="/zh-hans/#publications">论文发表</a><a href="/zh-hans/blog/">更多 AI 新闻</a></p>
+</div></div>
+    </div>
+  </div>
+</article>
+<section class="section section--mist related" aria-labelledby="related-h" data-sec="related">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">继续阅读</p><h2 class="h-display" id="related-h" style="font-size:clamp(1.5rem,3vw,2.1rem)">更多 AI 新闻解读</h2></div>
+    <div class="cards-3"><a class="pcard" href="/zh-hans/blog/ai-answer-ads-wpp-media-forecast-2027/"><span class="meta">AI 搜索 · 2026 年 12 月 7 日</span><h3>AI 答案里的广告：解读 WPP Media 的 2027 年预测</h3><p>WPP Media 预计，AI 答案中的广告将从 2026 年的 98 亿美元增至 2027 年的 229 亿美元。这个数字包含什么，又该如何据此规划预算。</p><span class="go">阅读 →</span></a><a class="pcard" href="/zh-hans/blog/adobe-ai-traffic-retail-conversion-2026/"><span class="meta">AI 搜索 · 2026 年 10 月 29 日</span><h3>Adobe：AI 引流的转化率已高于其他访问</h3><p>Adobe 称，9 月来自 AI 的美国零售商访问，转化率比其他流量高出 90%。AI 答案为何成了一个渠道，以及该如何应对。</p><span class="go">阅读 →</span></a><a class="pcard" href="/zh-hans/blog/google-ai-mode-ads-singapore-expansion/"><span class="meta">AI 搜索 · 2026 年 10 月 28 日</span><h3>Google AI Mode 广告登陆新加坡等市场</h3><p>Google 正将 AI Mode 中的广告扩展到包括新加坡、马来西亚和菲律宾在内的十个市场。当广告出现在答案之中，会发生哪些变化。</p><span class="go">阅读 →</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="foot" data-sec="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="mark" translate="no"><span class="a">Aleks&nbsp;</span><span class="b">Farseev</span></div>
+        <p class="foot-tag">生成式 AI 首席执行官、AI 教授、主题演讲嘉宾与手风琴演奏家。从新加坡到世界，架起深度研究与现实营销的桥梁。</p>
+      </div>
+      <div>
+        <h6>浏览</h6>
+        <ul>
+          <li><a href="/zh-hans/">首页</a></li>
+          <li><a href="/zh-hans/blog/">AI 新闻博客</a></li>
+          <li><a href="/zh-hans/#research">研究</a></li>
+          <li><a href="/zh-hans/#publications">论文发表</a></li>
+          <li><a href="/zh-hans/#connect">联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>其他平台</h6>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aiprof/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZJW7F18AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.forbes.com/councils/forbestechcouncil/people/aleksfarseev/" target="_blank" rel="noopener">Forbes</a></li>
+          <li><a href="https://somin.ai/" target="_blank" rel="noopener">SOMIN.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> Aleks Farseev · <span translate="no">法信夫</span></span>
+      <span>观点仅代表个人。新闻事实均链接至原始来源。</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');
+  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('langSelect');
+  if(s){s.addEventListener('change',function(){var o=this.options[this.selectedIndex],h=o.getAttribute('data-href');
+    try{gtag('event','language_switch',{language:o.value,from:document.documentElement.lang})}catch(_){}
+    if(h){location.href=h;}});}
+})();
+</script>
+</body>
+</html>
